@@ -1,19 +1,19 @@
 # Organisation activity snapshot
 
-Updated 28 Nov 2026 09:24 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 29 Nov 2026 09:21 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1008 |
-| PRs merged | 863 |
-| Distinct linked issues resolved | 801 |
+| PRs opened | 1033 |
+| PRs merged | 887 |
+| Distinct linked issues resolved | 840 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
 public organisation PR, with its latest closure at or after that merge. Each issue counts once.
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-11-29 to 2026-11-28 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-11-30 to 2026-11-29 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the six latest events from the same complete collection.
@@ -23,19 +23,19 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-11-24 · Linked issue resolved · [Jerome-Group/academic-os#544: Reconcile a recorded curation destination without rewriting history](https://github.com/Jerome-Group/academic-os/issues/544)
-- 2026-11-24 · PR merged · [Jerome-Group/academic-os#545: fix(curation): reconcile a historical destination omission](https://github.com/Jerome-Group/academic-os/pull/545)
-- 2026-11-24 · PR opened · [Jerome-Group/academic-os#545: fix(curation): reconcile a historical destination omission](https://github.com/Jerome-Group/academic-os/pull/545)
-- 2026-11-24 · Issue opened · [Jerome-Group/academic-os#544: Reconcile a recorded curation destination without rewriting history](https://github.com/Jerome-Group/academic-os/issues/544)
-- 2026-11-24 · Linked issue resolved · [Jerome-Group/academic-os#542: Make the morning curation handoff deterministic](https://github.com/Jerome-Group/academic-os/issues/542)
-- 2026-11-24 · PR merged · [Jerome-Group/academic-os#543: fix(curation): make morning file delivery accountable](https://github.com/Jerome-Group/academic-os/pull/543)
+- 2026-11-29 · Linked issue resolved · [Jerome-Group/academic-os#610: Make full verification work in the installed repair sandbox](https://github.com/Jerome-Group/academic-os/issues/610)
+- 2026-11-29 · PR merged · [Jerome-Group/academic-os#611: Exercise native and Operations fixtures within the repair sandbox](https://github.com/Jerome-Group/academic-os/pull/611)
+- 2026-11-29 · PR opened · [Jerome-Group/academic-os#611: Exercise native and Operations fixtures within the repair sandbox](https://github.com/Jerome-Group/academic-os/pull/611)
+- 2026-11-29 · Issue opened · [Jerome-Group/academic-os#610: Make full verification work in the installed repair sandbox](https://github.com/Jerome-Group/academic-os/issues/610)
+- 2026-11-29 · Linked issue resolved · [Jerome-Group/academic-os#602: Bound recovery verification by observed fixture progress](https://github.com/Jerome-Group/academic-os/issues/602)
+- 2026-11-29 · Linked issue resolved · [Jerome-Group/academic-os#601: Use owned command completion evidence in native proof](https://github.com/Jerome-Group/academic-os/issues/601)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 229 |
-| Codex / OpenAI | 529 |
+| Codex / OpenAI | 553 |
 | Both | 2 |
 | Other / mixed | 3 |
 | Unassisted | 1 |
