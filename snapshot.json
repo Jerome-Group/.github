@@ -11,20 +11,20 @@
     "Jerome-Group/syrax"
   ],
   "counts": [
-    1044,
-    898,
-    851
+    1089,
+    942,
+    895
   ],
   "assistance": {
     "Claude": 229,
-    "Codex / OpenAI": 564,
+    "Codex / OpenAI": 608,
     "Both": 2,
     "Other / mixed": 3,
     "Unassisted": 1,
     "Undeclared": 99
   },
-  "start": "2025-12-01",
-  "end": "2026-11-30",
+  "start": "2025-12-02",
+  "end": "2026-12-01",
   "days": {
     "2026-07-25": 27,
     "2026-07-26": 45,
@@ -132,57 +132,58 @@
     "2026-11-24": 17,
     "2026-11-28": 86,
     "2026-11-29": 80,
-    "2026-11-30": 8
+    "2026-11-30": 28,
+    "2026-12-01": 158
   },
   "recent": [
     {
-      "date": "2026-11-30T03:31:02Z",
+      "date": "2026-12-01T17:19:24Z",
       "action": "Linked issue resolved",
-      "title": "Use the finals legend throughout the worked specimen",
-      "url": "https://github.com/Jerome-Group/academic-os/issues/633",
+      "title": "Retain confirmed Finder mount artifacts in native migration plans",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/722",
       "repository": "Jerome-Group/academic-os",
-      "number": 633
+      "number": 722
     },
     {
-      "date": "2026-11-30T03:31:00Z",
+      "date": "2026-12-01T17:19:21Z",
       "action": "PR merged",
-      "title": "Use finals legend roles and inline native mathematics",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/634",
+      "title": "fix(migration): archive exact Finder mount artifacts",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/723",
       "repository": "Jerome-Group/academic-os",
-      "number": 634
+      "number": 723
     },
     {
-      "date": "2026-11-30T03:28:46Z",
+      "date": "2026-12-01T17:13:15Z",
       "action": "PR opened",
-      "title": "Use finals legend roles and inline native mathematics",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/634",
+      "title": "fix(migration): archive exact Finder mount artifacts",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/723",
       "repository": "Jerome-Group/academic-os",
-      "number": 634
+      "number": 723
     },
     {
-      "date": "2026-11-30T03:14:46Z",
-      "action": "Issue opened",
-      "title": "Use the finals legend throughout the worked specimen",
-      "url": "https://github.com/Jerome-Group/academic-os/issues/633",
-      "repository": "Jerome-Group/academic-os",
-      "number": 633
-    },
-    {
-      "date": "2026-11-30T03:13:22Z",
+      "date": "2026-12-01T17:03:32Z",
       "action": "Linked issue resolved",
-      "title": "Match the canonical cheatsheet to the three approved finals",
-      "url": "https://github.com/Jerome-Group/academic-os/issues/631",
+      "title": "Restore copied learn skill access to selected Module records",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/717",
       "repository": "Jerome-Group/academic-os",
-      "number": 631
+      "number": 717
     },
     {
-      "date": "2026-11-30T03:13:20Z",
+      "date": "2026-12-01T17:03:30Z",
       "action": "PR merged",
-      "title": "Match the dense cheatsheet to the finals layout",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/632",
+      "title": "fix(learn): read Source Maps from the copied skill",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/721",
       "repository": "Jerome-Group/academic-os",
-      "number": 632
+      "number": 721
+    },
+    {
+      "date": "2026-12-01T17:02:58Z",
+      "action": "Issue opened",
+      "title": "Retain confirmed Finder mount artifacts in native migration plans",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/722",
+      "repository": "Jerome-Group/academic-os",
+      "number": 722
     }
   ],
-  "updated": "30 Nov 2026 10:31 UTC"
+  "updated": "01 Dec 2026 18:02 UTC"
 }

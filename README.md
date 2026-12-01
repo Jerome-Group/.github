@@ -1,19 +1,19 @@
 # Organisation activity snapshot
 
-Updated 30 Nov 2026 10:31 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 01 Dec 2026 18:02 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1044 |
-| PRs merged | 898 |
-| Distinct linked issues resolved | 851 |
+| PRs opened | 1089 |
+| PRs merged | 942 |
+| Distinct linked issues resolved | 895 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
 public organisation PR, with its latest closure at or after that merge. Each issue counts once.
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-01 to 2026-11-30 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-02 to 2026-12-01 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the six latest events from the same complete collection.
@@ -23,19 +23,19 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-11-30 · Linked issue resolved · [Jerome-Group/academic-os#633: Use the finals legend throughout the worked specimen](https://github.com/Jerome-Group/academic-os/issues/633)
-- 2026-11-30 · PR merged · [Jerome-Group/academic-os#634: Use finals legend roles and inline native mathematics](https://github.com/Jerome-Group/academic-os/pull/634)
-- 2026-11-30 · PR opened · [Jerome-Group/academic-os#634: Use finals legend roles and inline native mathematics](https://github.com/Jerome-Group/academic-os/pull/634)
-- 2026-11-30 · Issue opened · [Jerome-Group/academic-os#633: Use the finals legend throughout the worked specimen](https://github.com/Jerome-Group/academic-os/issues/633)
-- 2026-11-30 · Linked issue resolved · [Jerome-Group/academic-os#631: Match the canonical cheatsheet to the three approved finals](https://github.com/Jerome-Group/academic-os/issues/631)
-- 2026-11-30 · PR merged · [Jerome-Group/academic-os#632: Match the dense cheatsheet to the finals layout](https://github.com/Jerome-Group/academic-os/pull/632)
+- 2026-12-01 · Linked issue resolved · [Jerome-Group/academic-os#722: Retain confirmed Finder mount artifacts in native migration plans](https://github.com/Jerome-Group/academic-os/issues/722)
+- 2026-12-01 · PR merged · [Jerome-Group/academic-os#723: fix(migration): archive exact Finder mount artifacts](https://github.com/Jerome-Group/academic-os/pull/723)
+- 2026-12-01 · PR opened · [Jerome-Group/academic-os#723: fix(migration): archive exact Finder mount artifacts](https://github.com/Jerome-Group/academic-os/pull/723)
+- 2026-12-01 · Linked issue resolved · [Jerome-Group/academic-os#717: Restore copied learn skill access to selected Module records](https://github.com/Jerome-Group/academic-os/issues/717)
+- 2026-12-01 · PR merged · [Jerome-Group/academic-os#721: fix(learn): read Source Maps from the copied skill](https://github.com/Jerome-Group/academic-os/pull/721)
+- 2026-12-01 · Issue opened · [Jerome-Group/academic-os#722: Retain confirmed Finder mount artifacts in native migration plans](https://github.com/Jerome-Group/academic-os/issues/722)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 229 |
-| Codex / OpenAI | 564 |
+| Codex / OpenAI | 608 |
 | Both | 2 |
 | Other / mixed | 3 |
 | Unassisted | 1 |
