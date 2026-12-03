@@ -57,8 +57,6 @@ From limits and derivatives to multivariable and vector calculus, with interacti
 
 **[Syrax](https://github.com/Jerome-Group/syrax)** — A personal chatbot system built around open-source agent tooling, with its setup and runtime configuration.
 
-**[F1 Analytics](https://github.com/Jerome-Group/f1-analytics)** — A live Formula 1 session dashboard, fed by a self-hosted OpenF1 instance.
-
 ## Shared standards
 
 **[.github](https://github.com/Jerome-Group/.github)** holds the organisation's contribution guidelines,
