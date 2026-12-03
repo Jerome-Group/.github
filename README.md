@@ -1,7 +1,6 @@
 # `.github`
 
-The Jerome Group organisation's public face, its default community health files, and the
-conformance check every repository calls. GitHub serves the health files here to **every**
+The Jerome Group organisation's public profile and default community health files. GitHub serves the health files here to **every**
 repository the organisation owns that has not committed its own copy of a given file — private
 repositories included; only this repository has to be public for that to work.
 
