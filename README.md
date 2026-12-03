@@ -1,12 +1,12 @@
 # Organisation activity snapshot
 
-Updated 03 Dec 2026 15:09 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 03 Dec 2026 15:26 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1104 |
-| PRs merged | 963 |
-| Distinct linked issues resolved | 923 |
+| PRs opened | 1113 |
+| PRs merged | 964 |
+| Distinct linked issues resolved | 924 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
 public organisation PR, with its latest closure at or after that merge. Each issue counts once.
@@ -23,19 +23,19 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-12-03 · PR merged · [Jerome-Group/calculator#122: Move Calculator guidance into runtime and verification docs](https://github.com/Jerome-Group/calculator/pull/122)
-- 2026-12-03 · PR opened · [Jerome-Group/calculator#122: Move Calculator guidance into runtime and verification docs](https://github.com/Jerome-Group/calculator/pull/122)
-- 2026-12-03 · PR merged · [Jerome-Group/calculator#121: Make Calculator agent verification rules explicit](https://github.com/Jerome-Group/calculator/pull/121)
-- 2026-12-03 · PR opened · [Jerome-Group/calculator#121: Make Calculator agent verification rules explicit](https://github.com/Jerome-Group/calculator/pull/121)
-- 2026-12-03 · PR opened · [Jerome-Group/calculator#120: chore(deps): Bump next from 16.4.2 to 16.4.6](https://github.com/Jerome-Group/calculator/pull/120)
-- 2026-12-03 · PR opened · [Jerome-Group/calculator#119: chore(deps-dev): Bump @vitejs/plugin-rsc from 0.5.36 to 0.5.39](https://github.com/Jerome-Group/calculator/pull/119)
+- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#92: build(deps-dev): Bump @biomejs/biome from 2.5.15 to 2.6.9](https://github.com/Jerome-Group/numbertheory/pull/92)
+- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#91: build(deps-dev): Bump @cloudflare/vite-plugin from 1.64.0 to 1.70.2](https://github.com/Jerome-Group/numbertheory/pull/91)
+- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#90: build(deps-dev): Bump terser from 5.51.2 to 5.51.4](https://github.com/Jerome-Group/numbertheory/pull/90)
+- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#89: build(deps-dev): Bump wrangler from 4.151.1 to 4.169.1](https://github.com/Jerome-Group/numbertheory/pull/89)
+- 2026-12-03 · PR opened · [Jerome-Group/ntulearn#357: Adopt the repository-owned Poteto workflow](https://github.com/Jerome-Group/ntulearn/pull/357)
+- 2026-12-03 · Issue opened · [Jerome-Group/ntulearn#356: Move engineering guidance and checks into the repository](https://github.com/Jerome-Group/ntulearn/issues/356)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 201 |
-| Codex / OpenAI | 663 |
+| Codex / OpenAI | 664 |
 | Both | 2 |
 | Other / mixed | 3 |
 | Unassisted | 1 |
@@ -52,5 +52,4 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 - [Jerome-Group/calculus](https://github.com/Jerome-Group/calculus)
 - [Jerome-Group/ntulearn](https://github.com/Jerome-Group/ntulearn)
 - [Jerome-Group/numbertheory](https://github.com/Jerome-Group/numbertheory)
-- [Jerome-Group/poteto-starter-proof-public](https://github.com/Jerome-Group/poteto-starter-proof-public)
 - [Jerome-Group/syrax](https://github.com/Jerome-Group/syrax)
