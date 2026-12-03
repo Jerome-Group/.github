@@ -60,4 +60,4 @@ From limits and derivatives to multivariable and vector calculus, with interacti
 ## Shared standards
 
 **[.github](https://github.com/Jerome-Group/.github)** holds the organisation's contribution guidelines,
-community policies, and shared conformance workflow.
+community policies and support information.
