@@ -1,19 +1,19 @@
 # Organisation activity snapshot
 
-Updated 03 Dec 2026 15:26 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 04 Dec 2026 02:30 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1113 |
-| PRs merged | 964 |
-| Distinct linked issues resolved | 924 |
+| PRs opened | 1130 |
+| PRs merged | 972 |
+| Distinct linked issues resolved | 930 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
 public organisation PR, with its latest closure at or after that merge. Each issue counts once.
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-04 to 2026-12-03 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-05 to 2026-12-04 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the six latest events from the same complete collection.
@@ -23,19 +23,19 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#92: build(deps-dev): Bump @biomejs/biome from 2.5.15 to 2.6.9](https://github.com/Jerome-Group/numbertheory/pull/92)
-- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#91: build(deps-dev): Bump @cloudflare/vite-plugin from 1.64.0 to 1.70.2](https://github.com/Jerome-Group/numbertheory/pull/91)
-- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#90: build(deps-dev): Bump terser from 5.51.2 to 5.51.4](https://github.com/Jerome-Group/numbertheory/pull/90)
-- 2026-12-03 · PR opened · [Jerome-Group/numbertheory#89: build(deps-dev): Bump wrangler from 4.151.1 to 4.169.1](https://github.com/Jerome-Group/numbertheory/pull/89)
-- 2026-12-03 · PR opened · [Jerome-Group/ntulearn#357: Adopt the repository-owned Poteto workflow](https://github.com/Jerome-Group/ntulearn/pull/357)
-- 2026-12-03 · Issue opened · [Jerome-Group/ntulearn#356: Move engineering guidance and checks into the repository](https://github.com/Jerome-Group/ntulearn/issues/356)
+- 2026-12-03 · Linked issue resolved · [Jerome-Group/calculus#290: Move engineering guidance and checks into the repository](https://github.com/Jerome-Group/calculus/issues/290)
+- 2026-12-03 · PR merged · [Jerome-Group/calculus#291: Adopt the repository-owned Poteto workflow](https://github.com/Jerome-Group/calculus/pull/291)
+- 2026-12-03 · PR merged · [Jerome-Group/academic-os#842: Place Academic OS decisions with their operational owners](https://github.com/Jerome-Group/academic-os/pull/842)
+- 2026-12-03 · PR opened · [Jerome-Group/academic-os#842: Place Academic OS decisions with their operational owners](https://github.com/Jerome-Group/academic-os/pull/842)
+- 2026-12-03 · PR merged · [Jerome-Group/academic-os#841: Retire inherited Conformance from Academic OS](https://github.com/Jerome-Group/academic-os/pull/841)
+- 2026-12-03 · PR opened · [Jerome-Group/academic-os#841: Retire inherited Conformance from Academic OS](https://github.com/Jerome-Group/academic-os/pull/841)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 201 |
-| Codex / OpenAI | 664 |
+| Codex / OpenAI | 672 |
 | Both | 2 |
 | Other / mixed | 3 |
 | Unassisted | 1 |

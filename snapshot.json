@@ -10,20 +10,20 @@
     "Jerome-Group/syrax"
   ],
   "counts": [
-    1113,
-    964,
-    924
+    1130,
+    972,
+    930
   ],
   "assistance": {
     "Claude": 201,
-    "Codex / OpenAI": 664,
+    "Codex / OpenAI": 672,
     "Both": 2,
     "Other / mixed": 3,
     "Unassisted": 1,
     "Undeclared": 93
   },
-  "start": "2025-12-04",
-  "end": "2026-12-03",
+  "start": "2025-12-05",
+  "end": "2026-12-04",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -126,57 +126,57 @@
     "2026-11-30": 28,
     "2026-12-01": 158,
     "2026-12-02": 222,
-    "2026-12-03": 36
+    "2026-12-03": 69
   },
   "recent": [
     {
-      "date": "2026-12-03T15:25:17Z",
-      "action": "PR opened",
-      "title": "build(deps-dev): Bump @biomejs/biome from 2.5.15 to 2.6.9",
-      "url": "https://github.com/Jerome-Group/numbertheory/pull/92",
-      "repository": "Jerome-Group/numbertheory",
-      "number": 92
-    },
-    {
-      "date": "2026-12-03T15:24:36Z",
-      "action": "PR opened",
-      "title": "build(deps-dev): Bump @cloudflare/vite-plugin from 1.64.0 to 1.70.2",
-      "url": "https://github.com/Jerome-Group/numbertheory/pull/91",
-      "repository": "Jerome-Group/numbertheory",
-      "number": 91
-    },
-    {
-      "date": "2026-12-03T15:24:06Z",
-      "action": "PR opened",
-      "title": "build(deps-dev): Bump terser from 5.51.2 to 5.51.4",
-      "url": "https://github.com/Jerome-Group/numbertheory/pull/90",
-      "repository": "Jerome-Group/numbertheory",
-      "number": 90
-    },
-    {
-      "date": "2026-12-03T15:23:58Z",
-      "action": "PR opened",
-      "title": "build(deps-dev): Bump wrangler from 4.151.1 to 4.169.1",
-      "url": "https://github.com/Jerome-Group/numbertheory/pull/89",
-      "repository": "Jerome-Group/numbertheory",
-      "number": 89
-    },
-    {
-      "date": "2026-12-03T15:23:23Z",
-      "action": "PR opened",
-      "title": "Adopt the repository-owned Poteto workflow",
-      "url": "https://github.com/Jerome-Group/ntulearn/pull/357",
-      "repository": "Jerome-Group/ntulearn",
-      "number": 357
-    },
-    {
-      "date": "2026-12-03T15:23:18Z",
-      "action": "Issue opened",
+      "date": "2026-12-03T18:09:00Z",
+      "action": "Linked issue resolved",
       "title": "Move engineering guidance and checks into the repository",
-      "url": "https://github.com/Jerome-Group/ntulearn/issues/356",
-      "repository": "Jerome-Group/ntulearn",
-      "number": 356
+      "url": "https://github.com/Jerome-Group/calculus/issues/290",
+      "repository": "Jerome-Group/calculus",
+      "number": 290
+    },
+    {
+      "date": "2026-12-03T18:08:58Z",
+      "action": "PR merged",
+      "title": "Adopt the repository-owned Poteto workflow",
+      "url": "https://github.com/Jerome-Group/calculus/pull/291",
+      "repository": "Jerome-Group/calculus",
+      "number": 291
+    },
+    {
+      "date": "2026-12-03T16:37:06Z",
+      "action": "PR merged",
+      "title": "Place Academic OS decisions with their operational owners",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/842",
+      "repository": "Jerome-Group/academic-os",
+      "number": 842
+    },
+    {
+      "date": "2026-12-03T16:35:25Z",
+      "action": "PR opened",
+      "title": "Place Academic OS decisions with their operational owners",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/842",
+      "repository": "Jerome-Group/academic-os",
+      "number": 842
+    },
+    {
+      "date": "2026-12-03T16:26:18Z",
+      "action": "PR merged",
+      "title": "Retire inherited Conformance from Academic OS",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/841",
+      "repository": "Jerome-Group/academic-os",
+      "number": 841
+    },
+    {
+      "date": "2026-12-03T16:24:58Z",
+      "action": "PR opened",
+      "title": "Retire inherited Conformance from Academic OS",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/841",
+      "repository": "Jerome-Group/academic-os",
+      "number": 841
     }
   ],
-  "updated": "03 Dec 2026 15:26 UTC"
+  "updated": "04 Dec 2026 02:30 UTC"
 }
