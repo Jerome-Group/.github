@@ -1,9 +1,8 @@
 name: Refresh organisation profile
 
 on:
-  schedule:
-    - cron: '41 1 * * *'
-  workflow_dispatch:
+  repository_dispatch:
+    types: [org-profile-refresh]
 
 permissions:
   contents: read
@@ -23,9 +22,11 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - name: Collect and render public organisation activity
+      - name: Collect public activity and render the organisation profile
         env:
           GH_TOKEN: ${{ github.token }}
+          ORG_SOURCE_LINES: ${{ toJSON(github.event.client_payload.source_lines) }}
+          TMPDIR: ${{ runner.temp }}
         run: python3 -B profile/scripts/dashboard.py "$RUNNER_TEMP/profile-data"
       - name: Publish complete snapshot
         run: |
@@ -35,10 +36,13 @@ jobs:
             git checkout --orphan profile-data
             git rm -rf .
           fi
-          cp "$RUNNER_TEMP/profile-data/"* .
+          payloads="counters.svg calendar.svg activity.svg assistance.svg languages.svg world.svg world-mobile.svg README.md snapshot.json"
+          for name in $payloads; do
+            cp "$RUNNER_TEMP/profile-data/$name" "$name"
+          done
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add counters.svg calendar.svg activity.svg assistance.svg README.md snapshot.json
+          git add -- $payloads
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh public organisation activity' -m 'Assisted-by: none'
             git push origin HEAD:profile-data
