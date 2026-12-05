@@ -1,19 +1,19 @@
 # Organisation activity snapshot
 
-Updated 04 Dec 2026 15:46 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 05 Dec 2026 12:17 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1132 |
-| PRs merged | 973 |
-| Distinct linked issues resolved | 930 |
+| PRs opened | 1133 |
+| PRs merged | 974 |
+| Distinct linked issues resolved | 931 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
 public organisation PR, with its latest closure at or after that merge. Each issue counts once.
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-05 to 2026-12-04 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-06 to 2026-12-05 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -23,15 +23,15 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-12-04 · PR merged · [Jerome-Group/academic-os#844: refactor(verification): own the pull request gate in Academic OS](https://github.com/Jerome-Group/academic-os/pull/844)
-- 2026-12-04 · PR opened · [Jerome-Group/academic-os#844: refactor(verification): own the pull request gate in Academic OS](https://github.com/Jerome-Group/academic-os/pull/844)
+- 2026-12-04 · Linked issue resolved · [Jerome-Group/academic-os#845: Document configured Operations client verification](https://github.com/Jerome-Group/academic-os/issues/845)
+- 2026-12-04 · PR merged · [Jerome-Group/academic-os#846: Verify task access from the configured project client](https://github.com/Jerome-Group/academic-os/pull/846)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 201 |
-| Codex / OpenAI | 672 |
+| Codex / OpenAI | 673 |
 | Both | 2 |
 | Other / mixed | 3 |
 | Unassisted | 1 |
@@ -53,20 +53,20 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 13 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-04T15:46:17Z.
+Collected 2026-12-05T12:17:00Z.
 
-2,133,007 code lines across 5,198 classified files.
-26,528 comment lines and 60,247 blank lines.
+2,175,358 code lines across 5,213 classified files.
+26,398 comment lines and 60,340 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
-| JSON | 1,288,521 | 0 | 9 | 970 |
+| JSON | 1,330,034 | 0 | 9 | 996 |
 | TypeScript | 438,517 | 7,478 | 15,986 | 1,965 |
 | JavaScript | 165,818 | 1,772 | 3,894 | 631 |
-| Python | 131,670 | 15,037 | 20,749 | 531 |
-| Markdown | 50,756 | 2 | 14,171 | 663 |
+| Python | 132,311 | 14,907 | 20,822 | 526 |
+| Markdown | 50,873 | 2 | 14,180 | 657 |
 | CSS | 23,078 | 273 | 779 | 49 |
-| TLA+ | 8,479 | 22 | 1,246 | 126 |
+| TLA+ | 8,559 | 22 | 1,257 | 126 |
 | YAML | 8,115 | 309 | 1,651 | 37 |
 | C++ | 4,344 | 1 | 49 | 10 |
 | Text | 3,840 | 0 | 874 | 34 |
