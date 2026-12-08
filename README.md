@@ -1,10 +1,10 @@
 # Organisation activity snapshot
 
-Updated 07 Dec 2026 13:51 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 08 Dec 2026 14:42 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 1133 |
+| PRs opened | 1134 |
 | PRs merged | 974 |
 | Distinct linked issues resolved | 931 |
 
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-08 to 2026-12-07 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-09 to 2026-12-08 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -23,8 +23,8 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
+- 2026-12-08 · PR opened · [Jerome-Group/syrax#363: Bump oxlint from 1.83.0 to 1.96.0](https://github.com/Jerome-Group/syrax/pull/363)
 - 2026-12-04 · Linked issue resolved · [Jerome-Group/academic-os#845: Document configured Operations client verification](https://github.com/Jerome-Group/academic-os/issues/845)
-- 2026-12-04 · PR merged · [Jerome-Group/academic-os#846: Verify task access from the configured project client](https://github.com/Jerome-Group/academic-os/pull/846)
 
 ## Declared assistance
 
@@ -53,7 +53,7 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 13 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-07T13:51:13Z.
+Collected 2026-12-08T14:41:17Z.
 
 2,175,358 code lines across 5,213 classified files.
 26,398 comment lines and 60,340 blank lines.
