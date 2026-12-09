@@ -10,7 +10,7 @@
     "Jerome-Group/syrax"
   ],
   "counts": [
-    1134,
+    1139,
     974,
     931
   ],
@@ -22,8 +22,8 @@
     "Unassisted": 1,
     "Undeclared": 94
   },
-  "start": "2025-12-09",
-  "end": "2026-12-08",
+  "start": "2025-12-10",
+  "end": "2026-12-09",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -128,7 +128,8 @@
     "2026-12-02": 222,
     "2026-12-03": 69,
     "2026-12-04": 7,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 5
   },
   "merge_months": {
     "2025-12": 0,
@@ -149,24 +150,24 @@
     "Issue opened": 1131,
     "Linked issue resolved": 931,
     "PR merged": 974,
-    "PR opened": 1134
+    "PR opened": 1139
   },
   "recent": [
     {
-      "date": "2026-12-08T08:23:39Z",
+      "date": "2026-12-09T14:33:28Z",
       "action": "PR opened",
-      "title": "Bump oxlint from 1.83.0 to 1.96.0",
-      "url": "https://github.com/Jerome-Group/syrax/pull/363",
-      "repository": "Jerome-Group/syrax",
-      "number": 363
+      "title": "Bump actions/setup-node from 7.1.0 to 7.2.0",
+      "url": "https://github.com/Jerome-Group/calculus/pull/292",
+      "repository": "Jerome-Group/calculus",
+      "number": 292
     },
     {
-      "date": "2026-12-04T18:39:03Z",
-      "action": "Linked issue resolved",
-      "title": "Document configured Operations client verification",
-      "url": "https://github.com/Jerome-Group/academic-os/issues/845",
-      "repository": "Jerome-Group/academic-os",
-      "number": 845
+      "date": "2026-12-09T08:23:16Z",
+      "action": "PR opened",
+      "title": "Bump actions/setup-node from 7.0.0 to 7.2.0",
+      "url": "https://github.com/Jerome-Group/syrax/pull/364",
+      "repository": "Jerome-Group/syrax",
+      "number": 364
     }
   ],
   "source_lines": {
@@ -360,7 +361,7 @@
       "comment": 26398,
       "files": 5213
     },
-    "updated": "2026-12-08T14:41:17Z"
+    "updated": "2026-12-09T17:01:29Z"
   },
-  "updated": "08 Dec 2026 14:42 UTC"
+  "updated": "09 Dec 2026 17:02 UTC"
 }
