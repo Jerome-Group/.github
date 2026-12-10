@@ -10,20 +10,20 @@
     "Jerome-Group/syrax"
   ],
   "counts": [
-    1139,
-    974,
-    931
+    1141,
+    975,
+    932
   ],
   "assistance": {
     "Claude": 201,
-    "Codex / OpenAI": 673,
+    "Codex / OpenAI": 674,
     "Both": 2,
     "Other / mixed": 3,
     "Unassisted": 1,
     "Undeclared": 94
   },
-  "start": "2025-12-10",
-  "end": "2026-12-09",
+  "start": "2025-12-11",
+  "end": "2026-12-10",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -129,7 +129,8 @@
     "2026-12-03": 69,
     "2026-12-04": 7,
     "2026-12-08": 1,
-    "2026-12-09": 5
+    "2026-12-09": 6,
+    "2026-12-10": 4
   },
   "merge_months": {
     "2025-12": 0,
@@ -144,30 +145,30 @@
     "2026-09": 202,
     "2026-10": 317,
     "2026-11": 99,
-    "2026-12": 108
+    "2026-12": 109
   },
   "event_kinds": {
-    "Issue opened": 1131,
-    "Linked issue resolved": 931,
-    "PR merged": 974,
-    "PR opened": 1139
+    "Issue opened": 1132,
+    "Linked issue resolved": 932,
+    "PR merged": 975,
+    "PR opened": 1141
   },
   "recent": [
     {
-      "date": "2026-12-09T14:33:28Z",
-      "action": "PR opened",
-      "title": "Bump actions/setup-node from 7.1.0 to 7.2.0",
-      "url": "https://github.com/Jerome-Group/calculus/pull/292",
-      "repository": "Jerome-Group/calculus",
-      "number": 292
+      "date": "2026-12-10T08:57:22Z",
+      "action": "Linked issue resolved",
+      "title": "Migrate Research project metadata to JSON and support optional NTULearn imports",
+      "url": "https://github.com/Jerome-Group/academic-os/issues/847",
+      "repository": "Jerome-Group/academic-os",
+      "number": 847
     },
     {
-      "date": "2026-12-09T08:23:16Z",
-      "action": "PR opened",
-      "title": "Bump actions/setup-node from 7.0.0 to 7.2.0",
-      "url": "https://github.com/Jerome-Group/syrax/pull/364",
-      "repository": "Jerome-Group/syrax",
-      "number": 364
+      "date": "2026-12-10T08:57:21Z",
+      "action": "PR merged",
+      "title": "Select JSON Research metadata and support optional NTULearn imports",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/848",
+      "repository": "Jerome-Group/academic-os",
+      "number": 848
     }
   ],
   "source_lines": {
@@ -252,9 +253,9 @@
       },
       "JSON": {
         "blank": 9,
-        "code": 1330034,
+        "code": 1330110,
         "comment": 0,
-        "files": 996
+        "files": 998
       },
       "Java": {
         "blank": 1,
@@ -263,10 +264,10 @@
         "files": 1
       },
       "JavaScript": {
-        "blank": 3894,
-        "code": 165818,
-        "comment": 1772,
-        "files": 631
+        "blank": 3897,
+        "code": 165881,
+        "comment": 1773,
+        "files": 633
       },
       "MSBuild script": {
         "blank": 0,
@@ -275,10 +276,10 @@
         "files": 1
       },
       "Markdown": {
-        "blank": 14180,
-        "code": 50873,
+        "blank": 14293,
+        "code": 51289,
         "comment": 2,
-        "files": 657
+        "files": 662
       },
       "Python": {
         "blank": 20822,
@@ -299,10 +300,10 @@
         "files": 26
       },
       "TLA+": {
-        "blank": 1257,
-        "code": 8559,
+        "blank": 1269,
+        "code": 8620,
         "comment": 22,
-        "files": 126
+        "files": 128
       },
       "TOML": {
         "blank": 13,
@@ -323,10 +324,10 @@
         "files": 34
       },
       "TypeScript": {
-        "blank": 15986,
-        "code": 438517,
+        "blank": 16035,
+        "code": 440159,
         "comment": 7478,
-        "files": 1965
+        "files": 1970
       },
       "XML": {
         "blank": 47,
@@ -348,7 +349,7 @@
       },
       "zsh": {
         "blank": 11,
-        "code": 58,
+        "code": 59,
         "comment": 0,
         "files": 2
       }
@@ -356,12 +357,12 @@
     "repository_count": 13,
     "schema": 1,
     "totals": {
-      "blank": 60340,
-      "code": 2175358,
-      "comment": 26398,
-      "files": 5213
+      "blank": 60517,
+      "code": 2177617,
+      "comment": 26399,
+      "files": 5229
     },
-    "updated": "2026-12-09T17:01:29Z"
+    "updated": "2026-12-10T18:36:01Z"
   },
-  "updated": "09 Dec 2026 17:02 UTC"
+  "updated": "10 Dec 2026 18:36 UTC"
 }
