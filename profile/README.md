@@ -8,20 +8,12 @@
 <details>
 <summary>Text edition, links and sources</summary>
 
-[Website](https://jeromegroup.org) · [Contributing](https://github.com/Jerome-Group/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/Jerome-Group/.github/blob/main/SECURITY.md)
+[Website](https://jeromegroup.org) · [Contributing](https://github.com/Jerome-Group/.github/blob/main/CONTRIBUTING.md) · [Code of Conduct](https://github.com/Jerome-Group/.github/blob/main/CODE_OF_CONDUCT.md) · [Security](https://github.com/Jerome-Group/.github/blob/main/SECURITY.md)
 
 ## Software
 
 - [Academic OS](https://github.com/Jerome-Group/academic-os). Module and research folders, tasks, calendars and data behind an academic dashboard.
 - [NTULearn Sync](https://github.com/Jerome-Group/ntulearn). Course pages, announcements and attachments imported into local module folders.
-
-## How we work
-
-Open focused pull requests and review local evidence for the exact change. Pass the repository’s required checks and resolve review comments before an explicit squash. Disclose AI assistance in authored commits and PRs. Keep credentials and private data out of repositories.
-
-[.github](https://github.com/Jerome-Group/.github) holds our shared contribution guidelines and community policies.
-[Code of Conduct](https://github.com/Jerome-Group/.github/blob/main/CODE_OF_CONDUCT.md).
-Report vulnerabilities privately to security@jeromegroup.org.
 
 ## Organisation activity
 

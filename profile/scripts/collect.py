@@ -47,13 +47,16 @@ def repositories(api=graphql):
         pageInfo {{ hasNextPage endCursor }} nodes {{ {REPOSITORY} }}
       }}
     }} }}"""
-    return list(
+    inventory = list(
         pages(
             lambda cursor: api(query, **({"cursor": cursor} if cursor else {}))[
                 "organization"
             ]["repositories"]
         )
     )
+    if not all(public_repository(repository) for repository in inventory):
+        raise ValueError("Non-public or external repository in public inventory")
+    return inventory
 
 
 def records(repository, connection, api):
@@ -87,8 +90,6 @@ def collect(api=graphql):
     selected = repositories(api)
     issues, pulls = [], []
     for repository in selected:
-        if not public_repository(repository):
-            raise ValueError("Non-public or external repository in public inventory")
         for connection, target in [("issues", issues), ("pullRequests", pulls)]:
             for item in records(repository, connection, api):
                 item["repository"] = repository

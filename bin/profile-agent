@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Drive and verify the public Jerome-Group profile from this checkout."""
+
+import argparse
+import datetime as dt
+import hashlib
+import json
+import re
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import time
+import xml.etree.ElementTree as ET
+
+sys.dont_write_bytecode = True
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [
+    str(ROOT / "profile/scripts"),
+    str(ROOT / "profile/verification"),
+    str(ROOT / "profile/checks"),
+]
+import community_files as community  # noqa: E402
+from repo_profile import read_profile  # noqa: E402
+import dashboard  # noqa: E402
+
+PROFILE = json.loads((ROOT / "profile/verification/schema.json").read_text())
+PAYLOADS = {
+    "README.md",
+    "snapshot.json",
+    "activity.svg",
+    "assistance.svg",
+    "calendar.svg",
+    "counters.svg",
+    "languages.svg",
+    "world.svg",
+    "world-mobile.svg",
+}
+
+
+def git(*args):
+    return subprocess.check_output(["git", "--no-replace-objects", *args], cwd=ROOT)
+
+
+def preview(output):
+    if output.exists():
+        raise ValueError(f"Preview requires a new output directory: {output}")
+    now = dt.datetime(2026, 1, 2, tzinfo=dt.timezone.utc)
+    repo = {
+        "nameWithOwner": "Jerome-Group/example",
+        "isPrivate": False,
+        "owner": {"login": "Jerome-Group"},
+    }
+    issue = {
+        "id": "example",
+        "createdAt": now.isoformat(),
+        "repository": repo,
+        "number": 1,
+        "title": "Synthetic activity",
+        "url": "https://github.com/Jerome-Group/example/issues/1",
+    }
+    row = {"code": 7, "files": 1, "blank": 0, "comment": 2}
+    aggregate = dashboard.validate_source_lines(
+        {
+            "schema": 1,
+            "updated": "2026-01-02T00:00:00Z",
+            "repository_count": 1,
+            "by_language": {"Python": row},
+            "totals": row,
+        }
+    )
+    output.mkdir(parents=True)
+    dashboard.render_snapshot(output, ([repo], [issue], []), aggregate, now)
+    return inspect(output)
+
+
+def inspect(output):
+    names = {path.name for path in output.iterdir()}
+    if names != PAYLOADS:
+        raise ValueError(f"Unexpected snapshot inventory: {sorted(names ^ PAYLOADS)}")
+    snapshot = json.loads((output / "snapshot.json").read_bytes())
+    source = dashboard.validate_source_lines(snapshot["source_lines"])
+    for name in sorted(PAYLOADS):
+        if (
+            name.endswith(".svg")
+            and ET.parse(output / name).getroot().tag
+            != "{http://www.w3.org/2000/svg}svg"
+        ):
+            raise ValueError(f"Expected SVG in {name}")
+    if "## Languages and code lines" not in (output / "README.md").read_text():
+        raise ValueError("Missing source-count section in snapshot text edition")
+    return {
+        "payloads": sorted(names),
+        "repositories": snapshot["repositories"],
+        "recent": snapshot["recent"],
+        "source_totals": source["totals"],
+    }
+
+
+def repository_check(base, output, template_tree):
+    if Path(git("rev-parse", "--show-toplevel").decode().strip()).resolve() != ROOT:
+        raise ValueError("Verify from a standalone checkout of the public source tree")
+    head = git("rev-parse", "HEAD").decode().strip()
+    tree = git("rev-parse", "HEAD^{tree}").decode().strip()
+    if git("status", "--porcelain", "--untracked-files=all"):
+        raise ValueError("Verification requires a clean checkout")
+    if (
+        not re.fullmatch(r"[0-9a-f]{40}|[0-9a-f]{64}", base)
+        or git("cat-file", "-t", base).strip() != b"commit"
+    ):
+        raise ValueError("Use the exact trusted public base commit")
+    git("merge-base", "--is-ancestor", base, head)
+    if not git("ls-tree", base, "--", "bin/check-template").startswith(b"100755 blob "):
+        raise ValueError("Missing executable guard in the protected base")
+    if template_tree is not None and template_tree != PROFILE["starter_tree"]:
+        raise ValueError(
+            "Approved upgrade tree differs from the repository's declared starter"
+        )
+    output = output.resolve()
+    if output.is_relative_to(ROOT) or output.exists():
+        raise ValueError("Choose a new proof directory outside the checkout")
+    output.mkdir(parents=True)
+    guard = git("show", f"{base}:bin/check-template")
+    args = [sys.executable, "-I", "-B", "-", "--base", base, "--head", head]
+    if template_tree:
+        args += ["--template-tree", template_tree]
+    checks = {}
+
+    def run(name, command, stdin=None):
+        started = time.monotonic()
+        result = subprocess.run(
+            command,
+            cwd=ROOT,
+            input=stdin,
+            stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT,
+            check=False,
+            timeout=180,
+        )
+        (output / (name + ".log")).write_bytes(result.stdout)
+        checks[name] = {
+            "exit": result.returncode,
+            "sha256": hashlib.sha256(result.stdout).hexdigest(),
+            "seconds": round(time.monotonic() - started, 3),
+        }
+
+    run("template", args, guard)
+    with tempfile.TemporaryDirectory(prefix="profile-check-") as temp:
+        run(
+            "preview",
+            [str(ROOT / "bin/profile-agent"), "preview", str(Path(temp) / "snapshot")],
+        )
+    for owner in PROFILE["subsystems"]:
+        run(owner, [str(ROOT / "bin/profile-agent"), "suite", owner])
+    unchanged = git("rev-parse", "HEAD").decode().strip() == head and not git(
+        "status", "--porcelain"
+    )
+    report = {
+        "proof_version": 1,
+        "head": head,
+        "base": base,
+        "tree": tree,
+        "template_guard": {
+            "code_source": base,
+            "code_sha256": hashlib.sha256(guard).hexdigest(),
+            "baseline": template_tree or base,
+            "approved_upgrade_tree": template_tree,
+            "license_source": base,
+        },
+        "checks": checks,
+        "passed": unchanged and all(row["exit"] == 0 for row in checks.values()),
+    }
+    (output / "report.json").write_text(json.dumps(report, indent=2) + "\n")
+    return report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    actions = parser.add_subparsers(dest="action", required=True)
+    for name in ("schema", "features", "community"):
+        actions.add_parser(name)
+    features = {
+        Path(area["journey"]).stem: area["journey"]
+        for area in PROFILE["subsystems"].values()
+    }
+    actions.add_parser("feature").add_argument("name", choices=features)
+    for name in ("preview", "inspect"):
+        actions.add_parser(name).add_argument("directory", type=Path)
+    actions.add_parser("suite").add_argument("owner", choices=PROFILE["subsystems"])
+    verify = actions.add_parser("verify")
+    verify.add_argument("--base", required=True)
+    verify.add_argument("--output", type=Path, required=True)
+    verify.add_argument(
+        "--template-tree", help="independently approved tree for a baseline upgrade"
+    )
+    args = parser.parse_args()
+    if args.action in ("schema", "verify"):
+        read_profile(ROOT, PROFILE)
+        chart = PROFILE["subsystems"][PROFILE["important_flows"]["refresh"]][
+            "formal"
+        ].get("chart")
+        if not chart:
+            raise ValueError(
+                "The public refresh flow requires its executable statechart"
+            )
+
+    if args.action == "feature":
+        sys.stdout.write((ROOT / features[args.name]).read_text())
+        return 0
+    if args.action == "schema":
+        result = PROFILE
+    elif args.action == "features":
+        result = features
+    elif args.action == "preview":
+        result = preview(args.directory)
+    elif args.action == "inspect":
+        result = inspect(args.directory)
+    elif args.action == "community":
+        result = community.routes(ROOT)
+    elif args.action == "suite":
+        return subprocess.call(
+            [
+                sys.executable,
+                "-B",
+                str(ROOT / "profile/checks/formal.py"),
+                "--owner",
+                args.owner,
+            ],
+            cwd=ROOT,
+        )
+    else:
+        result = repository_check(args.base, args.output, args.template_tree)
+    print(json.dumps(result, indent=2))
+    return int(result.get("passed", True) is False)
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+        sys.exit(f"Profile verification failed: {error}")

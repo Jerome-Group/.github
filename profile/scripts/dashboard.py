@@ -413,10 +413,7 @@ snapshot and its timestamp. Historical snapshots contain information public when
     return result + source_markdown(snapshot["source_lines"])
 
 
-def main():
-    source = load_source_lines()
-    collected = collect()
-    now = dt.datetime.now(dt.timezone.utc)
+def render_snapshot(output, collected, source, now):
     snapshot = summarize(*collected, now.date())
     snapshot["source_lines"] = source
     updated = now.strftime("%d %b %Y %H:%M UTC")
@@ -432,10 +429,16 @@ def main():
         "README.md": markdown(snapshot, updated),
         "snapshot.json": json.dumps(snapshot, indent=2) + "\n",
     }
-    output = Path(sys.argv[1])
     output.mkdir(parents=True, exist_ok=True)
     for name, content in files.items():
         (output / name).write_text(content, encoding="utf-8")
+
+
+def main():
+    source = load_source_lines()
+    render_snapshot(
+        Path(sys.argv[1]), collect(), source, dt.datetime.now(dt.timezone.utc)
+    )
 
 
 if __name__ == "__main__":

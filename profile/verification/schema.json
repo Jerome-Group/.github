@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "proof_version": 1,
+  "profile": "formal",
+  "starter_tree": "48eed5ae9d9356af362f65fa46bd9d99dd890f3a",
+  "subsystems": {
+    "public-activity": {
+      "journey": ".agents/skills/verify/features/refresh.md",
+      "behavior": [
+        "bin/profile-agent",
+        "suite",
+        "public-activity"
+      ],
+      "formal": {
+        "skill": ".agents/skills/public-activity/SKILL.md",
+        "bindings": ".agents/skills/public-activity/source.sha256",
+        "suite": "profile/checks/formal.py",
+        "controls": [
+          "profile/checks/public_activity.py"
+        ]
+      }
+    },
+    "profile-rendering": {
+      "journey": ".agents/skills/verify/features/refresh.md",
+      "behavior": [
+        "bin/profile-agent",
+        "suite",
+        "profile-rendering"
+      ],
+      "formal": {
+        "skill": ".agents/skills/profile-rendering/SKILL.md",
+        "bindings": ".agents/skills/profile-rendering/source.sha256",
+        "suite": "profile/checks/formal.py",
+        "controls": [
+          "profile/checks/profile_rendering.py"
+        ]
+      }
+    },
+    "snapshot-publication": {
+      "journey": ".agents/skills/verify/features/refresh.md",
+      "behavior": [
+        "bin/profile-agent",
+        "suite",
+        "snapshot-publication"
+      ],
+      "formal": {
+        "skill": ".agents/skills/snapshot-publication/SKILL.md",
+        "bindings": ".agents/skills/snapshot-publication/source.sha256",
+        "suite": "profile/checks/formal.py",
+        "controls": [
+          "profile/checks/snapshot_publication.py"
+        ],
+        "chart": ".agents/skills/snapshot-publication/chart.mmd"
+      }
+    },
+    "community-files": {
+      "journey": ".agents/skills/verify/features/community.md",
+      "behavior": [
+        "bin/profile-agent",
+        "community"
+      ],
+      "formal": {
+        "skill": ".agents/skills/community-files/SKILL.md",
+        "bindings": ".agents/skills/community-files/source.sha256",
+        "suite": "profile/checks/formal.py",
+        "controls": [
+          "profile/checks/community_files.py"
+        ]
+      }
+    }
+  },
+  "capabilities": {
+    "cli": "bin/profile-agent",
+    "feature_map": ".agents/skills/verify/features/README.md",
+    "verify_skill": ".agents/skills/verify/SKILL.md"
+  },
+  "important_flows": {
+    "refresh": "snapshot-publication"
+  }
+}

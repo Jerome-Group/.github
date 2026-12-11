@@ -6,22 +6,10 @@ public workflow. Private names, revisions and files stay with the private
 collector. The public workflow adds public activity, generates nine payloads
 and publishes them together on `profile-data`.
 
-```mermaid
-stateDiagram-v2
-    [*] --> Collecting
-    Collecting --> Failed: inventory changed or collector rejects data
-    Collecting --> Downloading: stable public inventory
-    Downloading --> Failed: archive failure or invalid aggregate
-    Downloading --> Rendering: aggregate covers the organisation
-    Rendering --> Failed: render fails
-    Rendering --> Checking: files rendered
-    Checking --> Failed: a required output is missing
-    Checking --> Staged: all nine files copied
-    Staged --> Failed: GitHub push fails
-    Staged --> Published: complete tree pushed
-    Failed --> Collecting: retry, previous tree intact
-    Published --> Collecting: next refresh
-```
+The [public workflow statechart](../.agents/skills/snapshot-publication/chart.mmd)
+starts when the public repository receives the aggregate. Run
+`bin/profile-agent suite snapshot-publication` to replay its success,
+failure and retry paths against an isolated Git remote.
 
 A collection or publication failure leaves the previous snapshot available.
 The bounded model checks that each published snapshot uses public activity,

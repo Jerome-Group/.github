@@ -1,0 +1,16 @@
+stateDiagram-v2
+    [*] --> Validating: dispatch
+    Published --> Validating: next refresh
+    Unchanged --> Validating: next refresh
+    Failed --> Validating: retry
+    Validating --> Failed: invalid aggregate
+    Validating --> Collecting: aggregate accepted
+    Collecting --> Failed: inventory changed
+    Collecting --> Rendering: collection complete
+    Rendering --> Failed: render rejected
+    Rendering --> Checking: nine files rendered
+    Checking --> Failed: missing payload
+    Checking --> Staged: files staged
+    Staged --> Failed: push refused
+    Staged --> Published: remote advanced
+    Staged --> Unchanged: identical tree

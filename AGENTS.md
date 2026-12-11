@@ -86,6 +86,13 @@ repo's recorded LICENSE choice, including absence before a choice.
 Run the template guard using protected-base code and bytes. Review shared
 baseline and license changes explicitly before applying them.
 
+During adoption, start a fresh AGENTS.md by copying the complete approved
+template file verbatim. Read the old AGENTS.md only to extract every
+instruction genuinely specific to this repository. Add those instructions
+only inside the copy's existing repository-specific section. Review agent
+instruction files at every level and their linked guides. Delete inherited
+common rules from local content.
+
 Read the [local engineering guide](docs/engineering.md) for the first
 runnable change, verification evidence, or template guard commands. Normal
 product work starts in this checkout and uses its own tools and guidance.
@@ -98,9 +105,13 @@ product work starts in this checkout and uses its own tools and guidance.
 This repository's main branch publishes the reviewed public profile and
 community files. Read the [profile page](profile/README.md) and its
 [snapshot lifecycle](profile/lifecycle.md) to inspect the authored source
-and the generated results. Use the local files and tools for inspection.
+and the generated results.
 
 Propose authored edits in the org repository's `dot-github/` directory.
 Keep the generated `profile-data` branch separate from authored publication.
 Check the generated ref before and after an authored update.
+
+Use `bin/profile-agent features` for the public journeys and
+`bin/profile-agent schema` for their owners. The [verify skill](.agents/skills/verify/SKILL.md)
+drives a synthetic refresh and checks the published checkout.
 <!-- repository-specific:end -->
