@@ -1,11 +1,11 @@
 # Organisation activity snapshot
 
-Updated 11 Dec 2026 11:06 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 11 Dec 2026 19:53 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 555 |
-| PRs merged | 535 |
+| PRs opened | 556 |
+| PRs merged | 536 |
 | Distinct linked issues resolved | 550 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
@@ -23,15 +23,15 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-12-11 · PR merged · [Jerome-Group/academic-os#850: test(verification): register supplemental formal cases](https://github.com/Jerome-Group/academic-os/pull/850)
-- 2026-12-11 · PR opened · [Jerome-Group/academic-os#850: test(verification): register supplemental formal cases](https://github.com/Jerome-Group/academic-os/pull/850)
+- 2026-12-11 · PR merged · [Jerome-Group/academic-os#851: Adopt repo-owned Academic OS verification](https://github.com/Jerome-Group/academic-os/pull/851)
+- 2026-12-11 · PR opened · [Jerome-Group/academic-os#851: Adopt repo-owned Academic OS verification](https://github.com/Jerome-Group/academic-os/pull/851)
 
 ## Declared assistance
 
 | Merged PR category | Count |
 | --- | ---: |
 | Claude | 105 |
-| Codex / OpenAI | 407 |
+| Codex / OpenAI | 408 |
 | Both | 2 |
 | Other / mixed | 0 |
 | Unassisted | 1 |
@@ -48,23 +48,23 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 8 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-11T11:06:29Z.
+Collected 2026-12-11T19:52:41Z.
 
-1,545,254 code lines across 3,856 classified files.
-22,253 comment lines and 47,546 blank lines.
+1,588,400 code lines across 3,885 classified files.
+22,377 comment lines and 48,551 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
-| JSON | 975,693 | 0 | 9 | 895 |
-| TypeScript | 298,871 | 4,946 | 12,659 | 1,374 |
-| Python | 129,643 | 14,059 | 19,925 | 493 |
-| JavaScript | 73,999 | 1,559 | 2,044 | 282 |
-| Markdown | 40,358 | 14 | 10,331 | 496 |
-| TLA+ | 8,078 | 13 | 1,185 | 125 |
-| CSS | 5,697 | 256 | 618 | 29 |
+| JSON | 1,014,131 | 0 | 9 | 899 |
+| TypeScript | 299,215 | 4,946 | 12,667 | 1,375 |
+| Python | 132,013 | 14,107 | 20,260 | 504 |
+| JavaScript | 74,228 | 1,559 | 2,052 | 283 |
+| Markdown | 42,260 | 90 | 10,985 | 510 |
+| TLA+ | 8,067 | 13 | 1,185 | 124 |
+| CSS | 5,565 | 256 | 618 | 29 |
 | C++ | 4,344 | 1 | 49 | 10 |
 | TeX | 2,927 | 122 | 130 | 26 |
-| Bourne Shell | 1,520 | 463 | 209 | 26 |
+| Bourne Shell | 1,526 | 463 | 209 | 25 |
 | Text | 836 | 0 | 119 | 25 |
 | C | 678 | 1 | 22 | 4 |
 | YAML | 624 | 250 | 86 | 22 |

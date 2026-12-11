@@ -5,13 +5,13 @@
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    555,
-    535,
+    556,
+    536,
     550
   ],
   "assistance": {
     "Claude": 105,
-    "Codex / OpenAI": 407,
+    "Codex / OpenAI": 408,
     "Both": 2,
     "Other / mixed": 0,
     "Unassisted": 1,
@@ -103,7 +103,7 @@
     "2026-12-04": 7,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 4
+    "2026-12-11": 6
   },
   "merge_months": {
     "2025-12": 0,
@@ -118,30 +118,30 @@
     "2026-09": 25,
     "2026-10": 157,
     "2026-11": 95,
-    "2026-12": 104
+    "2026-12": 105
   },
   "event_kinds": {
     "Issue opened": 656,
     "Linked issue resolved": 550,
-    "PR merged": 535,
-    "PR opened": 555
+    "PR merged": 536,
+    "PR opened": 556
   },
   "recent": [
     {
-      "date": "2026-12-11T09:20:19Z",
+      "date": "2026-12-11T19:40:15Z",
       "action": "PR merged",
-      "title": "test(verification): register supplemental formal cases",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/850",
+      "title": "Adopt repo-owned Academic OS verification",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
       "repository": "Jerome-Group/academic-os",
-      "number": 850
+      "number": 851
     },
     {
-      "date": "2026-12-11T05:52:00Z",
+      "date": "2026-12-11T12:56:59Z",
       "action": "PR opened",
-      "title": "test(verification): register supplemental formal cases",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/850",
+      "title": "Adopt repo-owned Academic OS verification",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
       "repository": "Jerome-Group/academic-os",
-      "number": 850
+      "number": 851
     }
   ],
   "source_lines": {
@@ -154,9 +154,9 @@
       },
       "Bourne Shell": {
         "blank": 209,
-        "code": 1520,
+        "code": 1526,
         "comment": 463,
-        "files": 26
+        "files": 25
       },
       "C": {
         "blank": 22,
@@ -184,7 +184,7 @@
       },
       "CSS": {
         "blank": 618,
-        "code": 5697,
+        "code": 5565,
         "comment": 256,
         "files": 29
       },
@@ -214,9 +214,9 @@
       },
       "JSON": {
         "blank": 9,
-        "code": 975693,
+        "code": 1014131,
         "comment": 0,
-        "files": 895
+        "files": 899
       },
       "Java": {
         "blank": 1,
@@ -225,10 +225,10 @@
         "files": 1
       },
       "JavaScript": {
-        "blank": 2044,
-        "code": 73999,
+        "blank": 2052,
+        "code": 74228,
         "comment": 1559,
-        "files": 282
+        "files": 283
       },
       "MSBuild script": {
         "blank": 0,
@@ -237,16 +237,16 @@
         "files": 1
       },
       "Markdown": {
-        "blank": 10331,
-        "code": 40358,
-        "comment": 14,
-        "files": 496
+        "blank": 10985,
+        "code": 42260,
+        "comment": 90,
+        "files": 510
       },
       "Python": {
-        "blank": 19925,
-        "code": 129643,
-        "comment": 14059,
-        "files": 493
+        "blank": 20260,
+        "code": 132013,
+        "comment": 14107,
+        "files": 504
       },
       "SVG": {
         "blank": 1,
@@ -256,9 +256,9 @@
       },
       "TLA+": {
         "blank": 1185,
-        "code": 8078,
+        "code": 8067,
         "comment": 13,
-        "files": 125
+        "files": 124
       },
       "TeX": {
         "blank": 130,
@@ -273,10 +273,10 @@
         "files": 25
       },
       "TypeScript": {
-        "blank": 12659,
-        "code": 298871,
+        "blank": 12667,
+        "code": 299215,
         "comment": 4946,
-        "files": 1374
+        "files": 1375
       },
       "XML": {
         "blank": 25,
@@ -306,12 +306,12 @@
     "repository_count": 8,
     "schema": 1,
     "totals": {
-      "blank": 47546,
-      "code": 1545254,
-      "comment": 22253,
-      "files": 3856
+      "blank": 48551,
+      "code": 1588400,
+      "comment": 22377,
+      "files": 3885
     },
-    "updated": "2026-12-11T11:06:29Z"
+    "updated": "2026-12-11T19:52:41Z"
   },
-  "updated": "11 Dec 2026 11:06 UTC"
+  "updated": "11 Dec 2026 19:53 UTC"
 }
