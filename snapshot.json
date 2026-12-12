@@ -5,20 +5,20 @@
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    556,
-    536,
-    550
+    572,
+    551,
+    551
   ],
   "assistance": {
     "Claude": 105,
-    "Codex / OpenAI": 408,
+    "Codex / OpenAI": 409,
     "Both": 2,
     "Other / mixed": 0,
     "Unassisted": 1,
-    "Undeclared": 20
+    "Undeclared": 34
   },
-  "start": "2025-12-12",
-  "end": "2026-12-11",
+  "start": "2025-12-13",
+  "end": "2026-12-12",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -103,7 +103,8 @@
     "2026-12-04": 7,
     "2026-12-09": 1,
     "2026-12-10": 4,
-    "2026-12-11": 6
+    "2026-12-11": 8,
+    "2026-12-12": 30
   },
   "merge_months": {
     "2025-12": 0,
@@ -118,51 +119,45 @@
     "2026-09": 25,
     "2026-10": 157,
     "2026-11": 95,
-    "2026-12": 105
+    "2026-12": 120
   },
   "event_kinds": {
     "Issue opened": 656,
-    "Linked issue resolved": 550,
-    "PR merged": 536,
-    "PR opened": 556
+    "Linked issue resolved": 551,
+    "PR merged": 551,
+    "PR opened": 572
   },
   "recent": [
     {
-      "date": "2026-12-11T19:40:15Z",
-      "action": "PR merged",
-      "title": "Adopt repo-owned Academic OS verification",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
+      "date": "2026-12-12T18:32:57Z",
+      "action": "PR opened",
+      "title": "feat(gallery): organize supplied lessons with linked recordings and text",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/861",
       "repository": "Jerome-Group/academic-os",
-      "number": 851
+      "number": 861
     },
     {
-      "date": "2026-12-11T12:56:59Z",
-      "action": "PR opened",
-      "title": "Adopt repo-owned Academic OS verification",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/851",
+      "date": "2026-12-12T17:56:17Z",
+      "action": "PR merged",
+      "title": "feat(academic): file verified imports and keep morning maintenance local",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/860",
       "repository": "Jerome-Group/academic-os",
-      "number": 851
+      "number": 860
     }
   ],
   "source_lines": {
     "by_language": {
       "Bourne Again Shell": {
-        "blank": 61,
-        "code": 408,
-        "comment": 214,
+        "blank": 59,
+        "code": 396,
+        "comment": 159,
         "files": 6
       },
       "Bourne Shell": {
-        "blank": 209,
-        "code": 1526,
-        "comment": 463,
-        "files": 25
-      },
-      "C": {
-        "blank": 22,
-        "code": 678,
-        "comment": 1,
-        "files": 4
+        "blank": 195,
+        "code": 1426,
+        "comment": 383,
+        "files": 26
       },
       "C#": {
         "blank": 10,
@@ -170,65 +165,41 @@
         "comment": 0,
         "files": 1
       },
-      "C++": {
-        "blank": 49,
-        "code": 4344,
-        "comment": 1,
-        "files": 10
-      },
-      "C/C++ Header": {
-        "blank": 15,
-        "code": 479,
-        "comment": 3,
-        "files": 5
-      },
       "CSS": {
-        "blank": 618,
-        "code": 5565,
-        "comment": 256,
-        "files": 29
+        "blank": 4,
+        "code": 462,
+        "comment": 0,
+        "files": 2
       },
       "Dockerfile": {
-        "blank": 6,
-        "code": 42,
-        "comment": 55,
-        "files": 5
-      },
-      "Go": {
-        "blank": 13,
-        "code": 144,
-        "comment": 3,
-        "files": 1
+        "blank": 3,
+        "code": 34,
+        "comment": 29,
+        "files": 4
       },
       "HTML": {
-        "blank": 0,
-        "code": 92,
-        "comment": 7,
+        "blank": 4,
+        "code": 138,
+        "comment": 1,
         "files": 2
       },
       "INI": {
-        "blank": 17,
-        "code": 77,
+        "blank": 14,
+        "code": 61,
         "comment": 0,
         "files": 4
       },
       "JSON": {
-        "blank": 9,
-        "code": 1014131,
+        "blank": 0,
+        "code": 14327,
         "comment": 0,
-        "files": 899
-      },
-      "Java": {
-        "blank": 1,
-        "code": 36,
-        "comment": 0,
-        "files": 1
+        "files": 93
       },
       "JavaScript": {
-        "blank": 2052,
-        "code": 74228,
-        "comment": 1559,
-        "files": 283
+        "blank": 334,
+        "code": 13232,
+        "comment": 278,
+        "files": 73
       },
       "MSBuild script": {
         "blank": 0,
@@ -237,28 +208,28 @@
         "files": 1
       },
       "Markdown": {
-        "blank": 10985,
-        "code": 42260,
-        "comment": 90,
-        "files": 510
+        "blank": 3362,
+        "code": 10816,
+        "comment": 110,
+        "files": 265
       },
       "Python": {
-        "blank": 20260,
-        "code": 132013,
-        "comment": 14107,
-        "files": 504
+        "blank": 12480,
+        "code": 72754,
+        "comment": 7571,
+        "files": 299
       },
       "SVG": {
-        "blank": 1,
-        "code": 16,
+        "blank": 0,
+        "code": 14,
         "comment": 0,
-        "files": 5
+        "files": 6
       },
       "TLA+": {
-        "blank": 1185,
-        "code": 8067,
+        "blank": 688,
+        "code": 4243,
         "comment": 13,
-        "files": 124
+        "files": 60
       },
       "TeX": {
         "blank": 130,
@@ -267,38 +238,38 @@
         "files": 26
       },
       "Text": {
-        "blank": 119,
-        "code": 836,
+        "blank": 60,
+        "code": 327,
         "comment": 0,
-        "files": 25
+        "files": 12
       },
       "TypeScript": {
-        "blank": 12667,
-        "code": 299215,
-        "comment": 4946,
-        "files": 1375
+        "blank": 5057,
+        "code": 106458,
+        "comment": 172,
+        "files": 599
       },
       "XML": {
-        "blank": 25,
-        "code": 427,
-        "comment": 140,
+        "blank": 15,
+        "code": 475,
+        "comment": 85,
         "files": 11
       },
       "YAML": {
-        "blank": 86,
-        "code": 624,
-        "comment": 250,
-        "files": 22
+        "blank": 47,
+        "code": 541,
+        "comment": 164,
+        "files": 20
       },
       "diff": {
         "blank": 0,
-        "code": 72,
-        "comment": 147,
-        "files": 5
+        "code": 29,
+        "comment": 143,
+        "files": 4
       },
       "zsh": {
         "blank": 11,
-        "code": 59,
+        "code": 55,
         "comment": 0,
         "files": 2
       }
@@ -306,12 +277,12 @@
     "repository_count": 8,
     "schema": 1,
     "totals": {
-      "blank": 48551,
-      "code": 1588400,
-      "comment": 22377,
-      "files": 3885
+      "blank": 22473,
+      "code": 228849,
+      "comment": 9230,
+      "files": 1516
     },
-    "updated": "2026-12-11T19:52:41Z"
+    "updated": "2026-12-12T18:34:32Z"
   },
-  "updated": "11 Dec 2026 19:53 UTC"
+  "updated": "12 Dec 2026 18:34 UTC"
 }
