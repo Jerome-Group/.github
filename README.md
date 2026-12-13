@@ -1,11 +1,11 @@
 # Organisation activity snapshot
 
-Updated 12 Dec 2026 18:34 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 13 Dec 2026 18:03 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 572 |
-| PRs merged | 551 |
+| PRs opened | 577 |
+| PRs merged | 557 |
 | Distinct linked issues resolved | 551 |
 
 A linked resolution is a currently closed public organisation issue referenced by a merged
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-13 to 2026-12-12 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-14 to 2026-12-13 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -23,8 +23,8 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
-- 2026-12-12 · PR opened · [Jerome-Group/academic-os#861: feat(gallery): organize supplied lessons with linked recordings and text](https://github.com/Jerome-Group/academic-os/pull/861)
-- 2026-12-12 · PR merged · [Jerome-Group/academic-os#860: feat(academic): file verified imports and keep morning maintenance local](https://github.com/Jerome-Group/academic-os/pull/860)
+- 2026-12-12 · PR merged · [Jerome-Group/ntulearn#372: fix(media): include attached players and standalone clips in the private library](https://github.com/Jerome-Group/ntulearn/pull/372)
+- 2026-12-12 · PR opened · [Jerome-Group/ntulearn#372: fix(media): include attached players and standalone clips in the private library](https://github.com/Jerome-Group/ntulearn/pull/372)
 
 ## Declared assistance
 
@@ -35,7 +35,7 @@ snapshot and its timestamp. Historical snapshots contain information public when
 | Both | 2 |
 | Other / mixed | 0 |
 | Unassisted | 1 |
-| Undeclared | 34 |
+| Undeclared | 40 |
 
 Each merged PR counts once, using only Assisted-by entries in its final contiguous trailer block. Claude/Anthropic names map to Claude; Codex/OpenAI/GPT and o1/o3/o4 names map to Codex / OpenAI. Both means both families were declared. Other / mixed covers other models and contradictory declarations. Unassisted requires explicit none; missing trailers are Undeclared, including unlabelled bot PRs. Percentages use all merged public PRs as the denominator. PR bodies can be edited retrospectively. This is model-family attribution, not proof of the application used, effort, code volume or authorship share. Commit trailers are not counted separately.
 
@@ -48,33 +48,33 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 8 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-12T18:34:32Z.
+Collected 2026-12-13T18:02:40Z.
 
-228,849 code lines across 1,516 classified files.
-9,230 comment lines and 22,473 blank lines.
+225,429 code lines across 1,503 classified files.
+3,388 comment lines and 17,697 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
-| TypeScript | 106,458 | 172 | 5,057 | 599 |
-| Python | 72,754 | 7,571 | 12,480 | 299 |
-| JSON | 14,327 | 0 | 0 | 93 |
-| JavaScript | 13,232 | 278 | 334 | 73 |
-| Markdown | 10,816 | 110 | 3,362 | 265 |
-| TLA+ | 4,243 | 13 | 688 | 60 |
+| TypeScript | 109,224 | 172 | 5,163 | 610 |
+| Python | 54,464 | 2,070 | 7,434 | 257 |
+| JavaScript | 24,247 | 369 | 395 | 113 |
+| Markdown | 11,544 | 110 | 3,479 | 265 |
+| JSON | 11,453 | 0 | 0 | 86 |
+| TLA+ | 3,746 | 10 | 691 | 53 |
+| CSS | 3,652 | 0 | 9 | 4 |
 | TeX | 2,927 | 122 | 130 | 26 |
-| Bourne Shell | 1,426 | 383 | 195 | 26 |
-| YAML | 541 | 164 | 47 | 20 |
-| XML | 475 | 85 | 15 | 11 |
-| CSS | 462 | 0 | 4 | 2 |
-| Bourne Again Shell | 396 | 159 | 59 | 6 |
-| Text | 327 | 0 | 60 | 12 |
-| HTML | 138 | 1 | 4 | 2 |
+| Bourne Shell | 1,218 | 126 | 159 | 21 |
+| diff | 674 | 235 | 55 | 5 |
+| YAML | 519 | 98 | 44 | 19 |
+| HTML | 488 | 4 | 4 | 3 |
+| Bourne Again Shell | 402 | 31 | 42 | 6 |
+| XML | 311 | 41 | 9 | 7 |
+| Text | 269 | 0 | 46 | 12 |
 | C# | 126 | 0 | 10 | 1 |
 | INI | 61 | 0 | 14 | 4 |
 | zsh | 55 | 0 | 11 | 2 |
-| Dockerfile | 34 | 29 | 3 | 4 |
-| diff | 29 | 143 | 0 | 4 |
-| SVG | 14 | 0 | 0 | 6 |
+| SVG | 21 | 0 | 0 | 6 |
+| Dockerfile | 20 | 0 | 2 | 2 |
 | MSBuild script | 8 | 0 | 0 | 1 |
 
 Counts use the default branches of every Jerome-Group repository. cloc

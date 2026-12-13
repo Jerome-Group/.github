@@ -5,8 +5,8 @@
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    572,
-    551,
+    577,
+    557,
     551
   ],
   "assistance": {
@@ -15,10 +15,10 @@
     "Both": 2,
     "Other / mixed": 0,
     "Unassisted": 1,
-    "Undeclared": 34
+    "Undeclared": 40
   },
-  "start": "2025-12-13",
-  "end": "2026-12-12",
+  "start": "2025-12-14",
+  "end": "2026-12-13",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -104,7 +104,7 @@
     "2026-12-09": 1,
     "2026-12-10": 4,
     "2026-12-11": 8,
-    "2026-12-12": 30
+    "2026-12-12": 41
   },
   "merge_months": {
     "2025-12": 0,
@@ -119,45 +119,45 @@
     "2026-09": 25,
     "2026-10": 157,
     "2026-11": 95,
-    "2026-12": 120
+    "2026-12": 126
   },
   "event_kinds": {
     "Issue opened": 656,
     "Linked issue resolved": 551,
-    "PR merged": 551,
-    "PR opened": 572
+    "PR merged": 557,
+    "PR opened": 577
   },
   "recent": [
     {
-      "date": "2026-12-12T18:32:57Z",
-      "action": "PR opened",
-      "title": "feat(gallery): organize supplied lessons with linked recordings and text",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/861",
-      "repository": "Jerome-Group/academic-os",
-      "number": 861
+      "date": "2026-12-12T20:43:23Z",
+      "action": "PR merged",
+      "title": "fix(media): include attached players and standalone clips in the private library",
+      "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
+      "repository": "Jerome-Group/ntulearn",
+      "number": 372
     },
     {
-      "date": "2026-12-12T17:56:17Z",
-      "action": "PR merged",
-      "title": "feat(academic): file verified imports and keep morning maintenance local",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/860",
-      "repository": "Jerome-Group/academic-os",
-      "number": 860
+      "date": "2026-12-12T20:34:36Z",
+      "action": "PR opened",
+      "title": "fix(media): include attached players and standalone clips in the private library",
+      "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
+      "repository": "Jerome-Group/ntulearn",
+      "number": 372
     }
   ],
   "source_lines": {
     "by_language": {
       "Bourne Again Shell": {
-        "blank": 59,
-        "code": 396,
-        "comment": 159,
+        "blank": 42,
+        "code": 402,
+        "comment": 31,
         "files": 6
       },
       "Bourne Shell": {
-        "blank": 195,
-        "code": 1426,
-        "comment": 383,
-        "files": 26
+        "blank": 159,
+        "code": 1218,
+        "comment": 126,
+        "files": 21
       },
       "C#": {
         "blank": 10,
@@ -166,22 +166,22 @@
         "files": 1
       },
       "CSS": {
-        "blank": 4,
-        "code": 462,
+        "blank": 9,
+        "code": 3652,
+        "comment": 0,
+        "files": 4
+      },
+      "Dockerfile": {
+        "blank": 2,
+        "code": 20,
         "comment": 0,
         "files": 2
       },
-      "Dockerfile": {
-        "blank": 3,
-        "code": 34,
-        "comment": 29,
-        "files": 4
-      },
       "HTML": {
         "blank": 4,
-        "code": 138,
-        "comment": 1,
-        "files": 2
+        "code": 488,
+        "comment": 4,
+        "files": 3
       },
       "INI": {
         "blank": 14,
@@ -191,15 +191,15 @@
       },
       "JSON": {
         "blank": 0,
-        "code": 14327,
+        "code": 11453,
         "comment": 0,
-        "files": 93
+        "files": 86
       },
       "JavaScript": {
-        "blank": 334,
-        "code": 13232,
-        "comment": 278,
-        "files": 73
+        "blank": 395,
+        "code": 24247,
+        "comment": 369,
+        "files": 113
       },
       "MSBuild script": {
         "blank": 0,
@@ -208,28 +208,28 @@
         "files": 1
       },
       "Markdown": {
-        "blank": 3362,
-        "code": 10816,
+        "blank": 3479,
+        "code": 11544,
         "comment": 110,
         "files": 265
       },
       "Python": {
-        "blank": 12480,
-        "code": 72754,
-        "comment": 7571,
-        "files": 299
+        "blank": 7434,
+        "code": 54464,
+        "comment": 2070,
+        "files": 257
       },
       "SVG": {
         "blank": 0,
-        "code": 14,
+        "code": 21,
         "comment": 0,
         "files": 6
       },
       "TLA+": {
-        "blank": 688,
-        "code": 4243,
-        "comment": 13,
-        "files": 60
+        "blank": 691,
+        "code": 3746,
+        "comment": 10,
+        "files": 53
       },
       "TeX": {
         "blank": 130,
@@ -238,34 +238,34 @@
         "files": 26
       },
       "Text": {
-        "blank": 60,
-        "code": 327,
+        "blank": 46,
+        "code": 269,
         "comment": 0,
         "files": 12
       },
       "TypeScript": {
-        "blank": 5057,
-        "code": 106458,
+        "blank": 5163,
+        "code": 109224,
         "comment": 172,
-        "files": 599
+        "files": 610
       },
       "XML": {
-        "blank": 15,
-        "code": 475,
-        "comment": 85,
-        "files": 11
+        "blank": 9,
+        "code": 311,
+        "comment": 41,
+        "files": 7
       },
       "YAML": {
-        "blank": 47,
-        "code": 541,
-        "comment": 164,
-        "files": 20
+        "blank": 44,
+        "code": 519,
+        "comment": 98,
+        "files": 19
       },
       "diff": {
-        "blank": 0,
-        "code": 29,
-        "comment": 143,
-        "files": 4
+        "blank": 55,
+        "code": 674,
+        "comment": 235,
+        "files": 5
       },
       "zsh": {
         "blank": 11,
@@ -277,12 +277,12 @@
     "repository_count": 8,
     "schema": 1,
     "totals": {
-      "blank": 22473,
-      "code": 228849,
-      "comment": 9230,
-      "files": 1516
+      "blank": 17697,
+      "code": 225429,
+      "comment": 3388,
+      "files": 1503
     },
-    "updated": "2026-12-12T18:34:32Z"
+    "updated": "2026-12-13T18:02:40Z"
   },
-  "updated": "12 Dec 2026 18:34 UTC"
+  "updated": "13 Dec 2026 18:03 UTC"
 }
