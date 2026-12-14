@@ -1,6 +1,6 @@
 # Organisation activity snapshot
 
-Updated 13 Dec 2026 18:03 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 14 Dec 2026 19:41 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-14 to 2026-12-13 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-15 to 2026-12-14 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -48,27 +48,27 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 8 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-13T18:02:40Z.
+Collected 2026-12-14T19:41:17Z.
 
-225,429 code lines across 1,503 classified files.
-3,388 comment lines and 17,697 blank lines.
+234,951 code lines across 1,527 classified files.
+3,569 comment lines and 18,739 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
 | TypeScript | 109,224 | 172 | 5,163 | 610 |
-| Python | 54,464 | 2,070 | 7,434 | 257 |
+| Python | 62,867 | 2,252 | 8,388 | 274 |
 | JavaScript | 24,247 | 369 | 395 | 113 |
-| Markdown | 11,544 | 110 | 3,479 | 265 |
-| JSON | 11,453 | 0 | 0 | 86 |
-| TLA+ | 3,746 | 10 | 691 | 53 |
+| JSON | 11,950 | 0 | 0 | 88 |
+| Markdown | 11,934 | 110 | 3,524 | 268 |
+| TLA+ | 3,951 | 10 | 733 | 55 |
 | CSS | 3,652 | 0 | 9 | 4 |
 | TeX | 2,927 | 122 | 130 | 26 |
-| Bourne Shell | 1,218 | 126 | 159 | 21 |
+| Bourne Shell | 1,234 | 128 | 160 | 21 |
 | diff | 674 | 235 | 55 | 5 |
 | YAML | 519 | 98 | 44 | 19 |
 | HTML | 488 | 4 | 4 | 3 |
-| Bourne Again Shell | 402 | 31 | 42 | 6 |
-| XML | 311 | 41 | 9 | 7 |
+| Bourne Again Shell | 431 | 32 | 43 | 6 |
+| XML | 293 | 37 | 8 | 7 |
 | Text | 269 | 0 | 46 | 12 |
 | C# | 126 | 0 | 10 | 1 |
 | INI | 61 | 0 | 14 | 4 |
