@@ -1,10 +1,10 @@
 # Organisation activity snapshot
 
-Updated 20 Dec 2026 09:35 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 21 Dec 2026 10:54 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
-| PRs opened | 577 |
+| PRs opened | 578 |
 | PRs merged | 557 |
 | Distinct linked issues resolved | 551 |
 
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-21 to 2026-12-20 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-22 to 2026-12-21 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -23,8 +23,8 @@ snapshot and its timestamp. Historical snapshots contain information public when
 
 ## Recent activity
 
+- 2026-12-21 · PR opened · [Jerome-Group/ntulearn#373: build(deps): bump the routine-npm group with 3 updates](https://github.com/Jerome-Group/ntulearn/pull/373)
 - 2026-12-12 · PR merged · [Jerome-Group/ntulearn#372: fix(media): include attached players and standalone clips in the private library](https://github.com/Jerome-Group/ntulearn/pull/372)
-- 2026-12-12 · PR opened · [Jerome-Group/ntulearn#372: fix(media): include attached players and standalone clips in the private library](https://github.com/Jerome-Group/ntulearn/pull/372)
 
 ## Declared assistance
 
@@ -47,35 +47,37 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 
 ## Languages and code lines
 
-8 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-20T09:34:38Z.
+9 Jerome-Group repositories · all authors · cloc 2.10.
+Collected 2026-12-21T10:54:00Z.
 
-240,247 code lines across 1,521 classified files.
-3,604 comment lines and 19,291 blank lines.
+245,969 code lines across 1,572 classified files.
+3,659 comment lines and 19,948 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
 | TypeScript | 109,224 | 172 | 5,163 | 610 |
-| Python | 67,617 | 2,320 | 8,860 | 274 |
+| Python | 69,812 | 2,354 | 9,153 | 285 |
 | JavaScript | 24,247 | 369 | 395 | 113 |
-| Markdown | 12,362 | 110 | 3,572 | 268 |
-| JSON | 12,021 | 0 | 0 | 88 |
-| TLA+ | 4,239 | 14 | 773 | 55 |
+| Markdown | 12,935 | 121 | 3,779 | 284 |
+| JSON | 12,176 | 0 | 0 | 92 |
+| TLA+ | 4,255 | 14 | 773 | 56 |
 | CSS | 3,652 | 0 | 9 | 4 |
 | TeX | 2,927 | 122 | 130 | 26 |
+| Lua | 1,939 | 0 | 92 | 7 |
 | Bourne Shell | 1,237 | 128 | 160 | 21 |
+| C# | 897 | 10 | 74 | 9 |
 | diff | 674 | 235 | 55 | 5 |
 | YAML | 519 | 98 | 44 | 19 |
 | HTML | 488 | 4 | 4 | 3 |
-| Bourne Again Shell | 453 | 32 | 43 | 6 |
+| Bourne Again Shell | 478 | 32 | 43 | 7 |
 | Text | 269 | 0 | 46 | 12 |
-| C# | 126 | 0 | 10 | 1 |
 | INI | 61 | 0 | 14 | 4 |
 | zsh | 55 | 0 | 11 | 2 |
+| MSBuild script | 41 | 0 | 0 | 3 |
 | XML | 27 | 0 | 0 | 1 |
 | SVG | 21 | 0 | 0 | 6 |
 | Dockerfile | 20 | 0 | 2 | 2 |
-| MSBuild script | 8 | 0 | 0 | 1 |
+| Swift | 15 | 0 | 1 | 1 |
 
 Counts use the default branches of every Jerome-Group repository. cloc
 classifies physical lines in source, configuration, and documentation.

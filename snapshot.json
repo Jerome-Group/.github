@@ -5,7 +5,7 @@
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    577,
+    578,
     557,
     551
   ],
@@ -17,8 +17,8 @@
     "Unassisted": 1,
     "Undeclared": 40
   },
-  "start": "2025-12-21",
-  "end": "2026-12-20",
+  "start": "2025-12-22",
+  "end": "2026-12-21",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -104,7 +104,8 @@
     "2026-12-09": 1,
     "2026-12-10": 4,
     "2026-12-11": 8,
-    "2026-12-12": 41
+    "2026-12-12": 41,
+    "2026-12-21": 1
   },
   "merge_months": {
     "2025-12": 0,
@@ -125,20 +126,20 @@
     "Issue opened": 656,
     "Linked issue resolved": 551,
     "PR merged": 557,
-    "PR opened": 577
+    "PR opened": 578
   },
   "recent": [
     {
-      "date": "2026-12-12T20:43:23Z",
-      "action": "PR merged",
-      "title": "fix(media): include attached players and standalone clips in the private library",
-      "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
+      "date": "2026-12-21T06:27:50Z",
+      "action": "PR opened",
+      "title": "build(deps): bump the routine-npm group with 3 updates",
+      "url": "https://github.com/Jerome-Group/ntulearn/pull/373",
       "repository": "Jerome-Group/ntulearn",
-      "number": 372
+      "number": 373
     },
     {
-      "date": "2026-12-12T20:34:36Z",
-      "action": "PR opened",
+      "date": "2026-12-12T20:43:23Z",
+      "action": "PR merged",
       "title": "fix(media): include attached players and standalone clips in the private library",
       "url": "https://github.com/Jerome-Group/ntulearn/pull/372",
       "repository": "Jerome-Group/ntulearn",
@@ -149,9 +150,9 @@
     "by_language": {
       "Bourne Again Shell": {
         "blank": 43,
-        "code": 453,
+        "code": 478,
         "comment": 32,
-        "files": 6
+        "files": 7
       },
       "Bourne Shell": {
         "blank": 160,
@@ -160,10 +161,10 @@
         "files": 21
       },
       "C#": {
-        "blank": 10,
-        "code": 126,
-        "comment": 0,
-        "files": 1
+        "blank": 74,
+        "code": 897,
+        "comment": 10,
+        "files": 9
       },
       "CSS": {
         "blank": 9,
@@ -191,9 +192,9 @@
       },
       "JSON": {
         "blank": 0,
-        "code": 12021,
+        "code": 12176,
         "comment": 0,
-        "files": 88
+        "files": 92
       },
       "JavaScript": {
         "blank": 395,
@@ -201,23 +202,29 @@
         "comment": 369,
         "files": 113
       },
+      "Lua": {
+        "blank": 92,
+        "code": 1939,
+        "comment": 0,
+        "files": 7
+      },
       "MSBuild script": {
         "blank": 0,
-        "code": 8,
+        "code": 41,
         "comment": 0,
-        "files": 1
+        "files": 3
       },
       "Markdown": {
-        "blank": 3572,
-        "code": 12362,
-        "comment": 110,
-        "files": 268
+        "blank": 3779,
+        "code": 12935,
+        "comment": 121,
+        "files": 284
       },
       "Python": {
-        "blank": 8860,
-        "code": 67617,
-        "comment": 2320,
-        "files": 274
+        "blank": 9153,
+        "code": 69812,
+        "comment": 2354,
+        "files": 285
       },
       "SVG": {
         "blank": 0,
@@ -225,11 +232,17 @@
         "comment": 0,
         "files": 6
       },
+      "Swift": {
+        "blank": 1,
+        "code": 15,
+        "comment": 0,
+        "files": 1
+      },
       "TLA+": {
         "blank": 773,
-        "code": 4239,
+        "code": 4255,
         "comment": 14,
-        "files": 55
+        "files": 56
       },
       "TeX": {
         "blank": 130,
@@ -274,15 +287,15 @@
         "files": 2
       }
     },
-    "repository_count": 8,
+    "repository_count": 9,
     "schema": 1,
     "totals": {
-      "blank": 19291,
-      "code": 240247,
-      "comment": 3604,
-      "files": 1521
+      "blank": 19948,
+      "code": 245969,
+      "comment": 3659,
+      "files": 1572
     },
-    "updated": "2026-12-20T09:34:38Z"
+    "updated": "2026-12-21T10:54:00Z"
   },
-  "updated": "20 Dec 2026 09:35 UTC"
+  "updated": "21 Dec 2026 10:54 UTC"
 }
