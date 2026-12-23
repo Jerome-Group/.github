@@ -1,6 +1,6 @@
 # Organisation activity snapshot
 
-Updated 22 Dec 2026 10:31 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 23 Dec 2026 10:29 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-23 to 2026-12-22 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-24 to 2026-12-23 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -48,7 +48,7 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 10 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-22T10:30:35Z.
+Collected 2026-12-23T10:28:39Z.
 
 258,235 code lines across 1,712 classified files.
 3,785 comment lines and 21,622 blank lines.
