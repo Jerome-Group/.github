@@ -1,6 +1,6 @@
 # Organisation activity snapshot
 
-Updated 24 Dec 2026 10:42 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 25 Dec 2026 10:49 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-25 to 2026-12-24 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-26 to 2026-12-25 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -48,20 +48,20 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 11 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-24T10:41:55Z.
+Collected 2026-12-25T10:49:11Z.
 
-266,111 code lines across 1,753 classified files.
-3,810 comment lines and 21,989 blank lines.
+266,476 code lines across 1,753 classified files.
+3,815 comment lines and 22,018 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
 | TypeScript | 109,224 | 172 | 5,163 | 610 |
-| Python | 79,981 | 2,483 | 10,623 | 360 |
+| Python | 80,309 | 2,488 | 10,650 | 360 |
 | JavaScript | 24,331 | 369 | 397 | 115 |
-| Markdown | 14,177 | 143 | 4,247 | 331 |
-| JSON | 12,516 | 0 | 0 | 98 |
+| Markdown | 14,205 | 143 | 4,249 | 331 |
+| JSON | 12,519 | 0 | 0 | 98 |
 | CSV | 5,476 | 0 | 0 | 6 |
-| TLA+ | 4,294 | 14 | 776 | 57 |
+| TLA+ | 4,300 | 14 | 776 | 57 |
 | Lua | 3,729 | 0 | 154 | 39 |
 | CSS | 3,652 | 0 | 9 | 4 |
 | TeX | 2,927 | 122 | 130 | 26 |
