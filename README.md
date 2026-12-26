@@ -1,6 +1,6 @@
 # Organisation activity snapshot
 
-Updated 25 Dec 2026 10:49 UTC. Public Jerome-Group repositories; all contributors, including bots.
+Updated 26 Dec 2026 10:20 UTC. Public Jerome-Group repositories; all contributors, including bots.
 
 | All-time metric | Count |
 | --- | ---: |
@@ -13,7 +13,7 @@ public organisation PR, with its latest closure at or after that merge. Each iss
 This measures linkage, not causal proof or who clicked Close. Links and reopened issues can
 change historical totals. Deleted records and repositories no longer public are excluded.
 
-The calendar spans 2025-12-26 to 2026-12-25 inclusive, in UTC. Each issue opening,
+The calendar spans 2025-12-27 to 2026-12-26 inclusive, in UTC. Each issue opening,
 PR opening, PR merge and distinct linked resolution counts as one event. It is not GitHub's
 personal contribution calendar; commits, reviews and comments are not included.
 Recent activity shows the two latest events from the same complete collection.
@@ -48,34 +48,34 @@ Each merged PR counts once, using only Assisted-by entries in its final contiguo
 ## Languages and code lines
 
 11 Jerome-Group repositories · all authors · cloc 2.10.
-Collected 2026-12-25T10:49:11Z.
+Collected 2026-12-26T10:20:07Z.
 
-266,476 code lines across 1,753 classified files.
-3,815 comment lines and 22,018 blank lines.
+274,607 code lines across 1,771 classified files.
+3,900 comment lines and 22,297 blank lines.
 
 | Language | Code | Comment | Blank | Files |
 | --- | ---: | ---: | ---: | ---: |
 | TypeScript | 109,224 | 172 | 5,163 | 610 |
-| Python | 80,309 | 2,488 | 10,650 | 360 |
+| Python | 82,479 | 2,573 | 10,835 | 366 |
 | JavaScript | 24,331 | 369 | 397 | 115 |
-| Markdown | 14,205 | 143 | 4,249 | 331 |
-| JSON | 12,519 | 0 | 0 | 98 |
+| JSON | 17,669 | 0 | 0 | 100 |
+| Markdown | 14,367 | 143 | 4,283 | 334 |
 | CSV | 5,476 | 0 | 0 | 6 |
-| TLA+ | 4,300 | 14 | 776 | 57 |
+| TLA+ | 4,339 | 14 | 783 | 58 |
 | Lua | 3,729 | 0 | 154 | 39 |
 | CSS | 3,652 | 0 | 9 | 4 |
 | TeX | 2,927 | 122 | 130 | 26 |
+| C# | 1,382 | 10 | 122 | 14 |
 | Bourne Shell | 1,237 | 128 | 160 | 21 |
-| C# | 897 | 10 | 74 | 9 |
-| HTML | 853 | 4 | 5 | 7 |
+| HTML | 976 | 4 | 10 | 8 |
 | diff | 674 | 235 | 55 | 5 |
 | YAML | 598 | 98 | 44 | 21 |
-| Swift | 537 | 0 | 36 | 4 |
+| Swift | 538 | 0 | 36 | 4 |
 | Bourne Again Shell | 512 | 32 | 43 | 9 |
 | Text | 271 | 0 | 46 | 13 |
 | INI | 61 | 0 | 14 | 4 |
 | zsh | 55 | 0 | 11 | 2 |
-| MSBuild script | 41 | 0 | 0 | 3 |
+| MSBuild script | 42 | 0 | 0 | 3 |
 | XML | 27 | 0 | 0 | 1 |
 | SVG | 21 | 0 | 0 | 6 |
 | Dockerfile | 20 | 0 | 2 | 2 |
