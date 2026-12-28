@@ -5,8 +5,8 @@
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    602,
-    580,
+    628,
+    607,
     551
   ],
   "assistance": {
@@ -15,10 +15,10 @@
     "Both": 2,
     "Other / mixed": 0,
     "Unassisted": 1,
-    "Undeclared": 63
+    "Undeclared": 90
   },
-  "start": "2025-12-28",
-  "end": "2026-12-27",
+  "start": "2025-12-29",
+  "end": "2026-12-28",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -107,7 +107,7 @@
     "2026-12-12": 41,
     "2026-12-21": 2,
     "2026-12-26": 20,
-    "2026-12-27": 26
+    "2026-12-27": 79
   },
   "merge_months": {
     "2025-12": 0,
@@ -122,57 +122,57 @@
     "2026-09": 25,
     "2026-10": 157,
     "2026-11": 95,
-    "2026-12": 149
+    "2026-12": 176
   },
   "event_kinds": {
     "Issue opened": 656,
     "Linked issue resolved": 551,
-    "PR merged": 580,
-    "PR opened": 602
+    "PR merged": 607,
+    "PR opened": 628
   },
   "recent": [
     {
-      "date": "2026-12-27T10:13:17Z",
-      "action": "PR opened",
-      "title": "perf(learn): start from selected sources and explain the missing step",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/885",
+      "date": "2026-12-27T19:49:11Z",
+      "action": "PR merged",
+      "title": "test(cheatsheet): check the preparation steps within their section",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/911",
       "repository": "Jerome-Group/academic-os",
-      "number": 885
+      "number": 911
     },
     {
-      "date": "2026-12-27T10:06:23Z",
-      "action": "PR merged",
-      "title": "perf(verification): exercise one Calendar journey in capability recovery",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/884",
+      "date": "2026-12-27T19:46:59Z",
+      "action": "PR opened",
+      "title": "test(cheatsheet): check the preparation steps within their section",
+      "url": "https://github.com/Jerome-Group/academic-os/pull/911",
       "repository": "Jerome-Group/academic-os",
-      "number": 884
+      "number": 911
     }
   ],
   "source_lines": {
     "by_language": {
       "Bourne Again Shell": {
         "blank": 44,
-        "code": 513,
+        "code": 514,
         "comment": 32,
         "files": 9
       },
       "Bourne Shell": {
-        "blank": 165,
-        "code": 1339,
+        "blank": 173,
+        "code": 1496,
         "comment": 115,
-        "files": 26
+        "files": 28
       },
       "C#": {
-        "blank": 122,
-        "code": 1416,
+        "blank": 129,
+        "code": 1531,
         "comment": 10,
         "files": 14
       },
       "CSS": {
-        "blank": 9,
-        "code": 3652,
+        "blank": 10,
+        "code": 3962,
         "comment": 0,
-        "files": 4
+        "files": 6
       },
       "CSV": {
         "blank": 0,
@@ -188,7 +188,7 @@
       },
       "HTML": {
         "blank": 10,
-        "code": 976,
+        "code": 1004,
         "comment": 4,
         "files": 8
       },
@@ -200,15 +200,15 @@
       },
       "JSON": {
         "blank": 0,
-        "code": 18797,
+        "code": 19135,
         "comment": 0,
-        "files": 102
+        "files": 101
       },
       "JavaScript": {
-        "blank": 572,
-        "code": 28641,
-        "comment": 378,
-        "files": 125
+        "blank": 666,
+        "code": 31667,
+        "comment": 410,
+        "files": 137
       },
       "Lua": {
         "blank": 154,
@@ -218,21 +218,21 @@
       },
       "MSBuild script": {
         "blank": 0,
-        "code": 42,
+        "code": 43,
         "comment": 0,
         "files": 3
       },
       "Markdown": {
-        "blank": 4708,
-        "code": 17119,
+        "blank": 5180,
+        "code": 20642,
         "comment": 154,
-        "files": 359
+        "files": 373
       },
       "Python": {
-        "blank": 11894,
-        "code": 91947,
-        "comment": 2995,
-        "files": 397
+        "blank": 17871,
+        "code": 150906,
+        "comment": 3557,
+        "files": 536
       },
       "SVG": {
         "blank": 0,
@@ -241,20 +241,20 @@
         "files": 7
       },
       "Swift": {
-        "blank": 68,
-        "code": 854,
+        "blank": 70,
+        "code": 882,
         "comment": 0,
         "files": 6
       },
       "TLA+": {
-        "blank": 831,
-        "code": 4659,
-        "comment": 14,
-        "files": 59
+        "blank": 890,
+        "code": 5013,
+        "comment": 15,
+        "files": 60
       },
       "TOML": {
         "blank": 7,
-        "code": 25,
+        "code": 28,
         "comment": 0,
         "files": 1
       },
@@ -271,10 +271,10 @@
         "files": 13
       },
       "TypeScript": {
-        "blank": 6218,
-        "code": 141061,
-        "comment": 157,
-        "files": 667
+        "blank": 6456,
+        "code": 149697,
+        "comment": 158,
+        "files": 680
       },
       "XML": {
         "blank": 0,
@@ -296,7 +296,7 @@
       },
       "zsh": {
         "blank": 18,
-        "code": 141,
+        "code": 152,
         "comment": 0,
         "files": 2
       }
@@ -304,12 +304,12 @@
     "repository_count": 12,
     "schema": 1,
     "totals": {
-      "blank": 25112,
-      "code": 325033,
-      "comment": 4314,
-      "files": 1908
+      "blank": 31970,
+      "code": 400523,
+      "comment": 4910,
+      "files": 2090
     },
-    "updated": "2026-12-27T10:31:13Z"
+    "updated": "2026-12-28T11:54:20Z"
   },
-  "updated": "27 Dec 2026 10:31 UTC"
+  "updated": "28 Dec 2026 11:54 UTC"
 }
