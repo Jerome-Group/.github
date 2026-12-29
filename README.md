@@ -1,19 +1,19 @@
 # Jerome Queck · Jerome Group
 
-Updated 29 Dec 2026, 22:35:19 UTC · 30 Dec 2026, 06:35:19 SGT
+Updated 29 Dec 2026, 22:44:03 UTC · 30 Dec 2026, 06:44:03 SGT
 
 [Website](https://jeromegroup.org/) · [LinkedIn](https://www.linkedin.com/in/jeromequeck) · [Instagram](https://www.instagram.com/jeromequeck/) · [X](https://x.com/jeromeq2004)
 
 ## Projects
 
 - [Academic OS](https://github.com/Jerome-Group/academic-os) · Coursework, research and deadlines in one place. 440 merged PRs · 0 stars
-- [Formalith](https://github.com/Jerome-Group/formalith) · Read papers, test ideas and write proofs on Mac. 11 merged PRs · 0 stars
+- [Formalith](https://github.com/Jerome-Group/formalith) · Read papers, test ideas and write proofs on Mac. 12 merged PRs · 0 stars
 - [NTULearn](https://github.com/Jerome-Group/ntulearn) · Sync course files, recordings and transcripts. 188 merged PRs · 0 stars
 - [Alperin’s weight conjecture](https://github.com/jerome-queck/alperins-weight-conjecture) · A proof in Lean 4 for finite groups. 5 merged PRs · 0 stars
 
 ## Pull requests
 
-**2,441 merged** across 29 public and private repositories owned by jerome-queck and Jerome-Group. Includes all authors. Excludes forks and work in other owners’ repositories.
+**2,445 merged** across 29 public and private repositories owned by jerome-queck and Jerome-Group. Includes all authors. Excludes forks and work in other owners’ repositories.
 
 ### Merge clock
 
@@ -26,29 +26,29 @@ The current UTC month is partial.
 | 2026-09 | 341 |
 | 2026-10 | 473 |
 | 2026-11 | 281 |
-| 2026-12 | 861 |
+| 2026-12 | 865 |
 
 ## Languages
 
-**2,132,827 code lines** on the same repositories’ default branches. Counts use cloc 2.10. They include classified markup, data and configuration, exclude comments and blank lines, skip known generated and dependency directories, and count duplicates. All authors are included.
+**2,126,728 code lines** on the same repositories’ default branches. Counts use cloc 2.10. They include classified markup, data and configuration, exclude comments and blank lines, skip known generated and dependency directories, and count duplicates. All authors are included.
 
 | Language | Code lines |
 | --- | ---: |
-| JSON | 1,029,260 |
-| Python | 464,403 |
+| JSON | 1,029,204 |
+| Python | 459,602 |
 | TypeScript | 173,789 |
-| Markdown | 147,207 |
+| Markdown | 146,408 |
 | Lean | 117,350 |
-| JavaScript | 41,602 |
-| Swift | 38,579 |
-| Text | 33,111 |
+| JavaScript | 41,172 |
+| Swift | 38,972 |
+| Text | 32,885 |
 | TeX | 29,581 |
 | HTML | 10,123 |
-| TLA+ | 9,965 |
+| TLA+ | 9,924 |
 | Bourne Shell | 7,469 |
 | CSV | 5,944 |
-| YAML | 4,874 |
-| CSS | 4,527 |
+| YAML | 4,786 |
+| CSS | 4,529 |
 | ANTLR Grammar | 3,947 |
 | Lua | 3,729 |
 | C# | 1,531 |
@@ -57,8 +57,8 @@ The current UTC month is partial.
 | Go | 680 |
 | diff | 674 |
 | TOML | 579 |
-| SVG | 362 |
 | Dockerfile | 350 |
+| SVG | 309 |
 | C | 213 |
 | Rust | 188 |
 | zsh | 176 |
@@ -89,6 +89,6 @@ The current UTC month is partial.
 
 ### [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
 
-1 merged · 40,498 stars
+1 merged · 40,499 stars
 
 [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737)

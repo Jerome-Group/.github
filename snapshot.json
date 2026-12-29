@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-29T22:35:19Z",
-  "code_lines": 2132827,
+  "as_of": "2026-12-29T22:44:03Z",
+  "code_lines": 2126728,
   "languages": {
     "ANTLR Grammar": 3947,
     "Bourne Again Shell": 1297,
@@ -8,45 +8,45 @@
     "C": 213,
     "C#": 1531,
     "C++": 852,
-    "CSS": 4527,
+    "CSS": 4529,
     "CSV": 5944,
     "Dockerfile": 350,
     "Go": 680,
     "HTML": 10123,
     "INI": 58,
-    "JSON": 1029260,
+    "JSON": 1029204,
     "Java": 95,
-    "JavaScript": 41602,
+    "JavaScript": 41172,
     "Jupyter Notebook": 0,
     "Lean": 117350,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 147207,
+    "Markdown": 146408,
     "OCaml": 20,
-    "Python": 464403,
+    "Python": 459602,
     "Rust": 188,
     "SQL": 5,
-    "SVG": 362,
-    "Swift": 38579,
-    "TLA+": 9965,
+    "SVG": 309,
+    "Swift": 38972,
+    "TLA+": 9924,
     "TOML": 579,
     "TeX": 29581,
-    "Text": 33111,
+    "Text": 32885,
     "TypeScript": 173789,
     "XML": 161,
-    "YAML": 4874,
+    "YAML": 4786,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2441,
+  "merged": 2445,
   "months": {
     "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 281,
-    "2026-12": 861
+    "2026-12": 865
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -54,7 +54,7 @@
       "stars": 0
     },
     "Jerome-Group/formalith": {
-      "merged": 11,
+      "merged": 12,
       "stars": 0
     },
     "Jerome-Group/ntulearn": {
@@ -99,7 +99,7 @@
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40498
+      "stars": 40499
     }
   ],
   "version": 2
