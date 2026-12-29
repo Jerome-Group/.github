@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="1024" height="448" viewBox="0 0 4.00000000 1.75000000" preserveAspectRatio="none">
+<title>Light</title>
+<defs>
+<path id="bold76" d="M160 0V1440H430V253H1051V0Z"/>
+<path id="bold229" d="M160 1231V1470H430V1231ZM160 0V1080H430V0Z"/>
+<path id="bold221" d="M602 -510Q510 -510 427 -481Q344 -451 278 -399Q213 -346 172 -276L422 -155Q448 -203 497 -228Q546 -253 604 -253Q665 -253 719 -233Q774 -212 806 -171Q839 -130 837 -69V245H871V1080H1107V-73Q1107 -113 1104 -149Q1100 -184 1091 -219Q1065 -318 995 -383Q925 -447 823 -478Q721 -510 602 -510ZM578 -30Q429 -30 317 45Q205 120 142 249Q80 378 80 540Q80 705 143 833Q207 962 322 1036Q437 1110 592 1110Q745 1110 850 1035Q955 960 1009 831Q1063 702 1063 540Q1063 378 1009 249Q954 120 847 45Q739 -30 578 -30ZM621 211Q713 211 767 252Q822 293 846 367Q871 442 871 540Q871 638 846 713Q822 787 769 828Q717 869 631 869Q540 869 481 825Q423 780 394 705Q366 630 366 540Q366 449 393 374Q421 299 477 255Q533 211 621 211Z"/>
+<path id="bold226" d="M877 0V511Q877 548 872 606Q868 664 847 722Q826 780 778 818Q731 857 644 857Q608 857 568 846Q528 835 492 803Q457 772 435 710Q412 649 412 548L257 622Q257 750 309 862Q361 974 466 1043Q570 1112 729 1112Q855 1112 935 1069Q1015 1026 1060 960Q1104 895 1124 823Q1143 752 1147 693Q1151 633 1151 606V0ZM138 0V1440H379V699H412V0Z"/>
+<path id="bold294" d="M787 0Q676 -21 568 -18Q461 -16 377 20Q292 55 248 134Q209 208 207 284Q205 360 205 457V1380H475V473Q475 410 477 360Q478 309 497 279Q533 222 612 217Q691 212 787 225ZM20 871V1080H787V871Z"/>
+</defs>
+<style>@media (max-width:104px){#regular{display:none}#compact{display:inline}}</style>
+<g transform="translate(0.000000 0.000000)">
+<g id="regular">
+<rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#004740"/>
+<polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#986f32" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#986f32" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0.94500" cy="0.88900" r="0.19500" fill="#fcf4dc" opacity="1"/>
+<polyline points="0.94500,1.17700 0.94500,1.25600" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.14865,1.09265 1.20451,1.14851" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.23300,0.88900 1.31200,0.88900" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.14865,0.68535 1.20451,0.62949" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.94500,0.60100 0.94500,0.52200" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.74135,0.68535 0.68549,0.62949" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.65700,0.88900 0.57800,0.88900" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.74135,1.09265 0.68549,1.14851" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fcf4dc" transform="translate(1.603875 1.114000) scale(0.0003125000 -0.0003125000)" aria-label="Light"><use xlink:href="#bold76" x="0" y="0"/><use xlink:href="#bold229" x="1081" y="0"/><use xlink:href="#bold221" x="1671" y="0"/><use xlink:href="#bold226" x="2918" y="0"/><use xlink:href="#bold294" x="4189" y="0"/></g>
+<rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#004740"/>
+</g>
+<g id="compact" display="none">
+<rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#004740"/>
+<polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#986f32" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#986f32" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="0.94500" cy="0.88900" r="0.19500" fill="#fcf4dc" opacity="1"/>
+<polyline points="0.94500,1.17700 0.94500,1.25600" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.14865,1.09265 1.20451,1.14851" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.23300,0.88900 1.31200,0.88900" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1.14865,0.68535 1.20451,0.62949" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.94500,0.60100 0.94500,0.52200" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.74135,0.68535 0.68549,0.62949" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.65700,0.88900 0.57800,0.88900" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.74135,1.09265 0.68549,1.14851" fill="none" stroke="#fcf4dc" stroke-width="0.0480" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#fcf4dc" transform="translate(1.389414 1.174840) scale(0.0003970000 -0.0003970000)" aria-label="Light"><use xlink:href="#bold76" x="0" y="0"/><use xlink:href="#bold229" x="1081" y="0"/><use xlink:href="#bold221" x="1671" y="0"/><use xlink:href="#bold226" x="2918" y="0"/><use xlink:href="#bold294" x="4189" y="0"/></g>
+<rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#004740"/>
+</g>
+</g>
+</svg>

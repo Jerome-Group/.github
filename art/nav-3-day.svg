@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="1024" height="448" viewBox="0 0 4.00000000 1.75000000" preserveAspectRatio="none">
+<title>T · Text</title>
+<defs>
+<path id="sign22" d="M369 1400H1053Q1093 1400 1121 1409Q1149 1418 1171 1426Q1194 1435 1217 1435Q1257 1435 1277 1415Q1297 1395 1309 1347L1373 1029Q1381 994 1369 973Q1356 951 1328 945Q1301 940 1281 950Q1260 960 1246 989Q1193 1105 1154 1165Q1114 1226 1076 1248Q1038 1271 989 1271H899V198Q899 173 912 158Q926 143 950 135L1000 121Q1046 103 1046 58Q1046 0 975 0H448Q411 0 394 16Q376 31 376 58Q376 103 423 121L473 135Q498 143 511 158Q524 173 524 198V1271H434Q385 1271 347 1248Q309 1225 270 1164Q230 1104 177 989Q163 960 142 950Q122 940 95 945Q67 951 55 973Q42 994 49 1029L113 1347Q126 1395 146 1415Q166 1435 206 1435Q229 1435 251 1426Q273 1418 301 1409Q329 1400 369 1400Z"/>
+<path id="bold125" d="M475 0V1187H20V1440H1200V1187H745V0Z"/>
+<path id="bold202" d="M641 -30Q476 -30 349 41Q223 113 151 238Q80 364 80 526Q80 703 150 834Q220 965 343 1038Q466 1110 626 1110Q795 1110 914 1030Q1033 950 1090 805Q1147 660 1130 464H863V564Q863 729 810 802Q757 875 637 875Q498 875 432 790Q366 706 366 540Q366 388 432 305Q498 223 626 223Q706 223 763 258Q821 293 851 359L1121 282Q1060 134 929 52Q797 -30 641 -30ZM283 464V665H1000V464Z"/>
+<path id="bold324" d="M20 0 406 546 28 1080H346L564 759L777 1080H1095L717 546L1105 0H787L564 333L338 0Z"/>
+<path id="bold294" d="M787 0Q676 -21 568 -18Q461 -16 377 20Q292 55 248 134Q209 208 207 284Q205 360 205 457V1380H475V473Q475 410 477 360Q478 309 497 279Q533 222 612 217Q691 212 787 225ZM20 871V1080H787V871Z"/>
+</defs>
+<style>@media (max-width:104px){#regular{display:none}#compact{display:inline}}</style>
+<g transform="translate(0.000000 0.000000)">
+<g id="regular">
+<rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#fcf4dc"/>
+<polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#986f32" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#986f32" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#102b28" transform="translate(0.635004 1.194200) scale(0.0004360000 -0.0004360000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
+<g fill="#102b28" transform="translate(1.733406 1.114000) scale(0.0003125000 -0.0003125000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
+<rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#004740"/>
+</g>
+<g id="compact" display="none">
+<rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#fcf4dc"/>
+<polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#986f32" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#986f32" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#102b28" transform="translate(0.635004 1.194200) scale(0.0004360000 -0.0004360000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
+<g fill="#102b28" transform="translate(1.553971 1.174840) scale(0.0003970000 -0.0003970000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
+<rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#004740"/>
+</g>
+</g>
+</svg>

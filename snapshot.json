@@ -1,330 +1,106 @@
 {
-  "repositories": [
-    "Jerome-Group/.github",
-    "Jerome-Group/academic-os",
-    "Jerome-Group/formalith",
-    "Jerome-Group/ntulearn"
-  ],
-  "counts": [
-    639,
-    619,
-    553
-  ],
-  "assistance": {
-    "Claude": 105,
-    "Codex / OpenAI": 412,
-    "Both": 2,
-    "Other / mixed": 0,
-    "Unassisted": 1,
-    "Undeclared": 99
+  "as_of": "2026-12-29T22:35:19Z",
+  "code_lines": 2132827,
+  "languages": {
+    "ANTLR Grammar": 3947,
+    "Bourne Again Shell": 1297,
+    "Bourne Shell": 7469,
+    "C": 213,
+    "C#": 1531,
+    "C++": 852,
+    "CSS": 4527,
+    "CSV": 5944,
+    "Dockerfile": 350,
+    "Go": 680,
+    "HTML": 10123,
+    "INI": 58,
+    "JSON": 1029260,
+    "Java": 95,
+    "JavaScript": 41602,
+    "Jupyter Notebook": 0,
+    "Lean": 117350,
+    "Lua": 3729,
+    "MSBuild script": 43,
+    "Markdown": 147207,
+    "OCaml": 20,
+    "Python": 464403,
+    "Rust": 188,
+    "SQL": 5,
+    "SVG": 362,
+    "Swift": 38579,
+    "TLA+": 9965,
+    "TOML": 579,
+    "TeX": 29581,
+    "Text": 33111,
+    "TypeScript": 173789,
+    "XML": 161,
+    "YAML": 4874,
+    "diff": 674,
+    "make": 83,
+    "zsh": 176
   },
-  "start": "2025-12-30",
-  "end": "2026-12-29",
-  "days": {
-    "2026-08-10": 63,
-    "2026-08-11": 88,
-    "2026-08-12": 41,
-    "2026-08-13": 68,
-    "2026-08-14": 60,
-    "2026-08-15": 38,
-    "2026-08-16": 37,
-    "2026-08-17": 42,
-    "2026-08-18": 27,
-    "2026-08-19": 27,
-    "2026-08-20": 14,
-    "2026-08-21": 7,
-    "2026-08-22": 42,
-    "2026-08-23": 13,
-    "2026-08-24": 15,
-    "2026-08-25": 25,
-    "2026-08-26": 7,
-    "2026-08-27": 6,
-    "2026-08-28": 1,
-    "2026-08-29": 1,
-    "2026-08-30": 3,
-    "2026-08-31": 8,
-    "2026-09-01": 2,
-    "2026-09-02": 1,
-    "2026-09-03": 1,
-    "2026-09-04": 1,
-    "2026-09-05": 5,
-    "2026-09-06": 1,
-    "2026-09-07": 28,
-    "2026-09-08": 7,
-    "2026-09-10": 16,
-    "2026-09-14": 2,
-    "2026-09-19": 20,
-    "2026-09-21": 1,
-    "2026-09-22": 4,
-    "2026-09-26": 21,
-    "2026-09-27": 1,
-    "2026-09-28": 5,
-    "2026-09-29": 1,
-    "2026-09-30": 1,
-    "2026-10-01": 1,
-    "2026-10-02": 152,
-    "2026-10-03": 145,
-    "2026-10-04": 12,
-    "2026-10-05": 1,
-    "2026-10-10": 12,
-    "2026-10-11": 1,
-    "2026-10-12": 2,
-    "2026-10-14": 2,
-    "2026-10-17": 29,
-    "2026-10-18": 5,
-    "2026-10-19": 1,
-    "2026-10-22": 76,
-    "2026-10-23": 158,
-    "2026-10-24": 2,
-    "2026-10-25": 66,
-    "2026-10-26": 2,
-    "2026-10-27": 1,
-    "2026-10-31": 7,
-    "2026-11-01": 1,
-    "2026-11-02": 4,
-    "2026-11-03": 8,
-    "2026-11-05": 58,
-    "2026-11-06": 66,
-    "2026-11-09": 4,
-    "2026-11-10": 2,
-    "2026-11-12": 9,
-    "2026-11-13": 32,
-    "2026-11-14": 7,
-    "2026-11-16": 2,
-    "2026-11-21": 14,
-    "2026-11-22": 32,
-    "2026-11-23": 3,
-    "2026-11-24": 16,
-    "2026-11-28": 86,
-    "2026-11-29": 80,
-    "2026-11-30": 28,
-    "2026-12-01": 157,
-    "2026-12-02": 221,
-    "2026-12-03": 24,
-    "2026-12-04": 7,
-    "2026-12-09": 1,
-    "2026-12-10": 4,
-    "2026-12-11": 8,
-    "2026-12-12": 41,
-    "2026-12-21": 2,
-    "2026-12-26": 20,
-    "2026-12-27": 79,
-    "2026-12-28": 6,
-    "2026-12-29": 21
+  "merged": 2441,
+  "months": {
+    "2026-07": 89,
+    "2026-08": 396,
+    "2026-09": 341,
+    "2026-10": 473,
+    "2026-11": 281,
+    "2026-12": 861
   },
-  "merge_months": {
-    "2025-12": 0,
-    "2026-01": 0,
-    "2026-02": 0,
-    "2026-03": 0,
-    "2026-04": 0,
-    "2026-05": 0,
-    "2026-06": 0,
-    "2026-07": 0,
-    "2026-08": 154,
-    "2026-09": 25,
-    "2026-10": 157,
-    "2026-11": 95,
-    "2026-12": 188
+  "projects": {
+    "Jerome-Group/academic-os": {
+      "merged": 440,
+      "stars": 0
+    },
+    "Jerome-Group/formalith": {
+      "merged": 11,
+      "stars": 0
+    },
+    "Jerome-Group/ntulearn": {
+      "merged": 188,
+      "stars": 0
+    },
+    "jerome-queck/alperins-weight-conjecture": {
+      "merged": 5,
+      "stars": 0
+    }
   },
-  "event_kinds": {
-    "Issue opened": 658,
-    "Linked issue resolved": 553,
-    "PR merged": 619,
-    "PR opened": 639
-  },
-  "recent": [
+  "repositories": 29,
+  "upstream": [
     {
-      "date": "2026-12-29T04:28:35Z",
-      "action": "PR merged",
-      "title": "fix(mac): honor full screen on delayed activation",
-      "url": "https://github.com/Jerome-Group/formalith/pull/4",
-      "repository": "Jerome-Group/formalith",
-      "number": 4
+      "prs": [
+        130275,
+        189784,
+        189855,
+        189960,
+        189993,
+        190257,
+        190282,
+        190299,
+        191609,
+        192478,
+        192745,
+        196709
+      ],
+      "repo": "openclaw/openclaw",
+      "stars": 397044
     },
     {
-      "date": "2026-12-29T04:26:19Z",
-      "action": "PR opened",
-      "title": "fix(mac): honor full screen on delayed activation",
-      "url": "https://github.com/Jerome-Group/formalith/pull/4",
-      "repository": "Jerome-Group/formalith",
-      "number": 4
+      "prs": [
+        71474,
+        71484
+      ],
+      "repo": "freeCodeCamp/freeCodeCamp",
+      "stars": 460708
+    },
+    {
+      "prs": [
+        3737
+      ],
+      "repo": "vorssaint/vorssaint-utils",
+      "stars": 40498
     }
   ],
-  "source_lines": {
-    "by_language": {
-      "Bourne Again Shell": {
-        "blank": 58,
-        "code": 807,
-        "comment": 32,
-        "files": 14
-      },
-      "Bourne Shell": {
-        "blank": 176,
-        "code": 1515,
-        "comment": 115,
-        "files": 29
-      },
-      "C#": {
-        "blank": 129,
-        "code": 1531,
-        "comment": 10,
-        "files": 14
-      },
-      "CSS": {
-        "blank": 11,
-        "code": 4025,
-        "comment": 0,
-        "files": 7
-      },
-      "CSV": {
-        "blank": 0,
-        "code": 5476,
-        "comment": 0,
-        "files": 6
-      },
-      "Dockerfile": {
-        "blank": 2,
-        "code": 20,
-        "comment": 0,
-        "files": 2
-      },
-      "HTML": {
-        "blank": 10,
-        "code": 1056,
-        "comment": 4,
-        "files": 10
-      },
-      "INI": {
-        "blank": 14,
-        "code": 58,
-        "comment": 0,
-        "files": 4
-      },
-      "JSON": {
-        "blank": 0,
-        "code": 19317,
-        "comment": 0,
-        "files": 105
-      },
-      "JavaScript": {
-        "blank": 678,
-        "code": 31944,
-        "comment": 410,
-        "files": 139
-      },
-      "Lean": {
-        "blank": 2,
-        "code": 7,
-        "comment": 0,
-        "files": 1
-      },
-      "Lua": {
-        "blank": 154,
-        "code": 3729,
-        "comment": 0,
-        "files": 39
-      },
-      "MSBuild script": {
-        "blank": 0,
-        "code": 43,
-        "comment": 0,
-        "files": 3
-      },
-      "Markdown": {
-        "blank": 5472,
-        "code": 21689,
-        "comment": 165,
-        "files": 385
-      },
-      "Python": {
-        "blank": 18662,
-        "code": 160755,
-        "comment": 3637,
-        "files": 547
-      },
-      "Rust": {
-        "blank": 13,
-        "code": 188,
-        "comment": 0,
-        "files": 1
-      },
-      "SVG": {
-        "blank": 0,
-        "code": 56,
-        "comment": 0,
-        "files": 8
-      },
-      "Swift": {
-        "blank": 1885,
-        "code": 28284,
-        "comment": 25,
-        "files": 147
-      },
-      "TLA+": {
-        "blank": 905,
-        "code": 5068,
-        "comment": 15,
-        "files": 61
-      },
-      "TOML": {
-        "blank": 9,
-        "code": 41,
-        "comment": 0,
-        "files": 2
-      },
-      "TeX": {
-        "blank": 140,
-        "code": 3004,
-        "comment": 122,
-        "files": 27
-      },
-      "Text": {
-        "blank": 46,
-        "code": 271,
-        "comment": 0,
-        "files": 13
-      },
-      "TypeScript": {
-        "blank": 6477,
-        "code": 150483,
-        "comment": 158,
-        "files": 681
-      },
-      "XML": {
-        "blank": 0,
-        "code": 125,
-        "comment": 0,
-        "files": 5
-      },
-      "YAML": {
-        "blank": 44,
-        "code": 602,
-        "comment": 98,
-        "files": 22
-      },
-      "diff": {
-        "blank": 55,
-        "code": 674,
-        "comment": 235,
-        "files": 5
-      },
-      "zsh": {
-        "blank": 18,
-        "code": 152,
-        "comment": 0,
-        "files": 2
-      }
-    },
-    "repository_count": 13,
-    "schema": 1,
-    "totals": {
-      "blank": 34960,
-      "code": 440920,
-      "comment": 5026,
-      "files": 2279
-    },
-    "updated": "2026-12-29T11:21:09Z"
-  },
-  "updated": "29 Dec 2026 11:21 UTC"
+  "version": 2
 }
