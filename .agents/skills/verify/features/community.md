@@ -1,11 +1,6 @@
-# Find a community policy
+# Community policies
 
-Open the organisation profile's text edition or the repository README.
-Follow Contributing, Code of Conduct and Security from each entry page.
-Each link should resolve to the matching policy on public main.
-
-Run `bin/profile-agent community` to inspect the six routes and
-`bin/profile-agent suite community-files` to exercise one broken route at a
-time. Review `bin/profile-agent verify` for the protected comparison of
-shared policy bytes. GitHub serves these community defaults to eligible
-repositories. Individual repository overrides affect what their visitors see.
+Run `bin/profile-agent community` and
+`bin/profile-agent suite community-files`. Check that Contributing, Code of
+conduct and Security in the profile footer lead to the shared policies.
+Check local policy links on the shared repository index where present.

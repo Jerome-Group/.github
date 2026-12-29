@@ -1,0 +1,8 @@
+stateDiagram-v2
+    [*] --> Snapshot
+    Published --> Readable : readback
+    Snapshot --> Assembled : generate
+    Assembled --> Readable : validate
+    Assembled --> Rejected : reject
+    Rejected --> Assembled : regenerate
+    Readable --> [*]

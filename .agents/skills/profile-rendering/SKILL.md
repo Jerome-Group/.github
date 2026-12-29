@@ -1,14 +1,12 @@
 ---
 name: profile-rendering
-description: Check aggregate privacy, public activity totals and safe text across the nine profile payloads.
+description: Replay theme selection and direct GitHub links over full and partial rows.
 ---
 
-# Profile rendering
-
-Run `bin/profile-agent suite profile-rendering` from the published checkout. The direct command is `python3 -B profile/checks/formal.py --owner profile-rendering`.
-
-Seventeen aggregate inputs exercise required fields, aggregate-only rows, integer counts and per-language sums. The production renderer receives empty and populated synthetic collections with an excluded record. The oracle compares the public repository set, assisted-PR count, linked resolutions and language totals. It checks the Markdown title, all seven SVG documents, and linked text in both the 900- and 480-pixel worlds. Both renders must produce precisely nine payloads.
-
-Two source mutations admit unexpected aggregate fields and omit HTML escaping from Markdown titles. Each must fail its named property for the suite to pass. The fixed clock and input strings make these offline data and markup checks reproducible. Display geometry and browser font rendering require separate visual checks.
-
-[Source bindings](source.sha256) cover the production renderer, collector, assistance classifier, world and checks. Update the relevant digest after reviewing changes and replaying the contract.
+Run `bin/profile-agent suite profile-rendering`. Compare the [chart](chart.mmd)
+with the trace for one through seven contributions in each mode. Each case
+must reject a stale link, a shortened row and a missing caption, then
+recover on regeneration. Verify the current default README by regenerating it
+from its pull-request links. Reject anchor and caption disagreement. Check
+actual layout on GitHub separately. Rebind reviewed generator changes after
+replaying the suite.

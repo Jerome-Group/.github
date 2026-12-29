@@ -27,8 +27,6 @@ instructions in its designated section. Each project chooses its own license.
 
 ## Verify the public profile
 
-Use `bin/profile-agent features` to find the refresh and community journeys.
-The suites use Python 3.11 or newer, Git and Bash. `bin/profile-agent preview PATH` renders
-a synthetic snapshot into a new directory. Follow the
-[local verification skill](.agents/skills/verify/SKILL.md) for the checks
-and the public branch readback.
+Use `bin/profile-agent features` to find the [verification guide](.agents/skills/verify/SKILL.md)
+and the [refresh procedure](profile/lifecycle.md). The personal and organisation
+pages read the same [published record](https://github.com/Jerome-Group/.github/tree/profile-data).

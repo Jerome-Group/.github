@@ -1,0 +1,26 @@
+name: Verify profile
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Exercise public examples and replay controls
+        shell: bash
+        run: |
+          set -euo pipefail
+          bin/profile-agent schema
+          bin/profile-agent preview "$RUNNER_TEMP/example"
+          bin/profile-agent check-example "$RUNNER_TEMP/example"
+          bin/profile-agent suite community-files
+          bin/profile-agent suite public-records
+          bin/profile-agent suite profile-rendering

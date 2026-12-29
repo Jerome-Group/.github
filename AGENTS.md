@@ -102,16 +102,11 @@ product work starts in this checkout and uses its own tools and guidance.
 <!-- repository-specific:start -->
 ### Jerome-Group public profile
 
-This repository's main branch publishes the reviewed public profile and
-community files. Read the [profile page](profile/README.md) and its
-[snapshot lifecycle](profile/lifecycle.md) to inspect the authored source
-and the generated results.
+Propose changes to the organisation page and shared policies in the management
+repository’s `dot-github/` directory. Use the reviewed mirror publication
+procedure. Preserve the generated `profile-data` ref during source publication.
 
-Propose authored edits in the org repository's `dot-github/` directory.
-Keep the generated `profile-data` branch separate from authored publication.
-Check the generated ref before and after an authored update.
-
-Use `bin/profile-agent features` for the public journeys and
-`bin/profile-agent schema` for their owners. The [verify skill](.agents/skills/verify/SKILL.md)
-drives a synthetic refresh and checks the published checkout.
+Use `bin/profile-agent features`, `bin/profile-agent schema` and the
+[verify skill](.agents/skills/verify/SKILL.md) for both public journeys.
+Read the [refresh procedure](profile/lifecycle.md) before changing links.
 <!-- repository-specific:end -->

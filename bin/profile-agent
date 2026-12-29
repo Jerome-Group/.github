@@ -1,8 +1,7 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S python3 -B
 """Drive and verify the public Jerome-Group profile from this checkout."""
 
 import argparse
-import datetime as dt
 import hashlib
 import json
 import re
@@ -13,29 +12,16 @@ import tempfile
 import time
 import xml.etree.ElementTree as ET
 
-sys.dont_write_bytecode = True
-ROOT = Path(__file__).resolve().parents[1]
-sys.path[:0] = [
-    str(ROOT / "profile/scripts"),
-    str(ROOT / "profile/verification"),
-    str(ROOT / "profile/checks"),
-]
-import community_files as community  # noqa: E402
-from repo_profile import read_profile  # noqa: E402
-import dashboard  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "profile/checks"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "profile/verification"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "profile"))
+import community_files as community
+from repo_profile import read_profile
+import layout
+import release
 
+ROOT = Path(__file__).resolve().parents[1]
 PROFILE = json.loads((ROOT / "profile/verification/schema.json").read_text())
-PAYLOADS = {
-    "README.md",
-    "snapshot.json",
-    "activity.svg",
-    "assistance.svg",
-    "calendar.svg",
-    "counters.svg",
-    "languages.svg",
-    "world.svg",
-    "world-mobile.svg",
-}
 
 
 def git(*args):
@@ -43,58 +29,20 @@ def git(*args):
 
 
 def preview(output):
-    if output.exists():
-        raise ValueError(f"Preview requires a new output directory: {output}")
-    now = dt.datetime(2026, 1, 2, tzinfo=dt.timezone.utc)
-    repo = {
-        "nameWithOwner": "Jerome-Group/example",
-        "isPrivate": False,
-        "owner": {"login": "Jerome-Group"},
-    }
-    issue = {
-        "id": "example",
-        "createdAt": now.isoformat(),
-        "repository": repo,
-        "number": 1,
-        "title": "Synthetic activity",
-        "url": "https://github.com/Jerome-Group/example/issues/1",
-    }
-    row = {"code": 7, "files": 1, "blank": 0, "comment": 2}
-    aggregate = dashboard.validate_source_lines(
-        {
-            "schema": 1,
-            "updated": "2026-01-02T00:00:00Z",
-            "repository_count": 1,
-            "by_language": {"Python": row},
-            "totals": row,
-        }
-    )
+    d = layout.fixture()
     output.mkdir(parents=True)
-    dashboard.render_snapshot(output, ([repo], [issue], []), aggregate, now)
-    return inspect(output)
+    for name, data in release.articles(d).items():
+        (output / name).write_bytes(data)
+    return preview_readback(output)
 
 
-def inspect(output):
-    names = {path.name for path in output.iterdir()}
-    if names != PAYLOADS:
-        raise ValueError(f"Unexpected snapshot inventory: {sorted(names ^ PAYLOADS)}")
-    snapshot = json.loads((output / "snapshot.json").read_bytes())
-    source = dashboard.validate_source_lines(snapshot["source_lines"])
-    for name in sorted(PAYLOADS):
-        if (
-            name.endswith(".svg")
-            and ET.parse(output / name).getroot().tag
-            != "{http://www.w3.org/2000/svg}svg"
-        ):
-            raise ValueError(f"Expected SVG in {name}")
-    if "## Languages and code lines" not in (output / "README.md").read_text():
-        raise ValueError("Missing source-count section in snapshot text edition")
-    return {
-        "payloads": sorted(names),
-        "repositories": snapshot["repositories"],
-        "recent": snapshot["recent"],
-        "source_totals": source["totals"],
-    }
+def preview_readback(folder):
+    expected = release.articles(layout.fixture())
+    if {f.name for f in folder.iterdir()} != set(expected) or any(
+        (folder / n).read_bytes() != v for n, v in expected.items()
+    ):
+        raise ValueError("Preview differs from the fixed example")
+    return {"status": "example", "files": sorted(expected)}
 
 
 def repository_check(base, output, template_tree):
@@ -110,8 +58,13 @@ def repository_check(base, output, template_tree):
     ):
         raise ValueError("Use the exact trusted public base commit")
     git("merge-base", "--is-ancestor", base, head)
+    guard_source = base
     if not git("ls-tree", base, "--", "bin/check-template").startswith(b"100755 blob "):
-        raise ValueError("Missing executable guard in the protected base")
+        if not template_tree or git("ls-tree", base, "--", "bin/check-template"):
+            raise ValueError(
+                "On first adoption supply the independently reviewed starter tree"
+            )
+        guard_source = template_tree
     if template_tree is not None and template_tree != PROFILE["starter_tree"]:
         raise ValueError(
             "Approved upgrade tree differs from the repository's declared starter"
@@ -120,7 +73,7 @@ def repository_check(base, output, template_tree):
     if output.is_relative_to(ROOT) or output.exists():
         raise ValueError("Choose a new proof directory outside the checkout")
     output.mkdir(parents=True)
-    guard = git("show", f"{base}:bin/check-template")
+    guard = git("show", f"{guard_source}:bin/check-template")
     args = [sys.executable, "-I", "-B", "-", "--base", base, "--head", head]
     if template_tree:
         args += ["--template-tree", template_tree]
@@ -161,7 +114,7 @@ def repository_check(base, output, template_tree):
         "base": base,
         "tree": tree,
         "template_guard": {
-            "code_source": base,
+            "code_source": guard_source,
             "code_sha256": hashlib.sha256(guard).hexdigest(),
             "baseline": template_tree or base,
             "approved_upgrade_tree": template_tree,
@@ -184,7 +137,7 @@ def main():
         for area in PROFILE["subsystems"].values()
     }
     actions.add_parser("feature").add_argument("name", choices=features)
-    for name in ("preview", "inspect"):
+    for name in ("preview", "inspect", "check-example"):
         actions.add_parser(name).add_argument("directory", type=Path)
     actions.add_parser("suite").add_argument("owner", choices=PROFILE["subsystems"])
     verify = actions.add_parser("verify")
@@ -214,7 +167,9 @@ def main():
     elif args.action == "preview":
         result = preview(args.directory)
     elif args.action == "inspect":
-        result = inspect(args.directory)
+        result = release.inspect(args.directory)
+    elif args.action == "check-example":
+        result = preview_readback(args.directory)
     elif args.action == "community":
         result = community.routes(ROOT)
     elif args.action == "suite":
@@ -237,5 +192,11 @@ def main():
 if __name__ == "__main__":
     try:
         sys.exit(main())
-    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as error:
+    except (
+        OSError,
+        ValueError,
+        KeyError,
+        ET.ParseError,
+        subprocess.SubprocessError,
+    ) as error:
         sys.exit(f"Profile verification failed: {error}")

@@ -4,19 +4,19 @@
   "profile": "formal",
   "starter_tree": "48eed5ae9d9356af362f65fa46bd9d99dd890f3a",
   "subsystems": {
-    "public-activity": {
+    "public-records": {
       "journey": ".agents/skills/verify/features/refresh.md",
       "behavior": [
         "bin/profile-agent",
         "suite",
-        "public-activity"
+        "public-records"
       ],
       "formal": {
-        "skill": ".agents/skills/public-activity/SKILL.md",
-        "bindings": ".agents/skills/public-activity/source.sha256",
+        "skill": ".agents/skills/public-records/SKILL.md",
+        "bindings": ".agents/skills/public-records/source.sha256",
         "suite": "profile/checks/formal.py",
         "controls": [
-          "profile/checks/public_activity.py"
+          "profile/checks/public_records.py"
         ]
       }
     },
@@ -33,24 +33,8 @@
         "suite": "profile/checks/formal.py",
         "controls": [
           "profile/checks/profile_rendering.py"
-        ]
-      }
-    },
-    "snapshot-publication": {
-      "journey": ".agents/skills/verify/features/refresh.md",
-      "behavior": [
-        "bin/profile-agent",
-        "suite",
-        "snapshot-publication"
-      ],
-      "formal": {
-        "skill": ".agents/skills/snapshot-publication/SKILL.md",
-        "bindings": ".agents/skills/snapshot-publication/source.sha256",
-        "suite": "profile/checks/formal.py",
-        "controls": [
-          "profile/checks/snapshot_publication.py"
         ],
-        "chart": ".agents/skills/snapshot-publication/chart.mmd"
+        "chart": ".agents/skills/profile-rendering/chart.mmd"
       }
     },
     "community-files": {
@@ -75,6 +59,7 @@
     "verify_skill": ".agents/skills/verify/SKILL.md"
   },
   "important_flows": {
-    "refresh": "snapshot-publication"
-  }
+    "refresh": "profile-rendering"
+  },
+  "entry": "profile/README.md"
 }

@@ -1,20 +1,20 @@
-# Public profile refresh
+# Profile refresh
 
-The daily private workflow counts the default branches of every organisation
-repository. It dispatches language totals and the repository count to the
-public workflow. Private names, revisions and files stay with the private
-collector. The public workflow adds public activity, generates nine payloads
-and publishes them together on `profile-data`.
+The two GitHub pages share one edition. A private daily job counts both
+owners’ current public and private non-fork default branches and merges by
+all authors. Only aggregate counts, the four public projects and qualifying
+public upstream contributions reach the record. The latest six UTC calendar
+months include the current partial month.
 
-The [public workflow statechart](../.agents/skills/snapshot-publication/chart.mmd)
-starts when the public repository receives the aggregate. Run
-`bin/profile-agent suite snapshot-publication` to replay its success,
-failure and retry paths against an isolated Git remote.
+The job checks all four previous refs. It updates the personal
+`profile-data` mirror, publishes the organisation `profile-data` and its
+generated README together, and updates the personal generated README last.
+It advances each default branch only when the README changes. Retry an
+interrupted update to reconcile the refs, then compare both manifest hashes
+and both default READMEs with `auto.md`.
 
-A collection or publication failure leaves the previous snapshot available.
-The bounded model checks that each published snapshot uses public activity,
-a complete aggregate and all nine files. GitHub API accuracy, the runner's
-schedule and image rendering are observed independently.
-
-[Public refresh runs](https://github.com/Jerome-Group/.github/actions/workflows/profile.yml) ·
-[Latest snapshot](https://github.com/Jerome-Group/.github/tree/profile-data)
+GitHub stores native links in the generated Markdown. The upper controls
+open the latest automatic, light, dark and text editions. Both default
+pages link directly to all qualifying PRs from the latest observation.
+Both read the organisation’s `profile-data` images. A failed final push can
+leave the personal README on its previous links until a retry completes.

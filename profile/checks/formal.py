@@ -9,11 +9,10 @@ import sys
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / "profile/scripts"))
+sys.path.insert(0, str(ROOT / "profile"))
 OWNERS = (
-    "public-activity",
+    "public-records",
     "profile-rendering",
-    "snapshot-publication",
     "community-files",
 )
 
@@ -21,8 +20,7 @@ OWNERS = (
 def sources(owner, suite, product_inputs):
     checks = "profile/checks/"
     required = {checks + "formal.py", checks + suite + ".py"}
-    if owner != "community-files":
-        required.update({checks + "support.py", checks + "public_fixture.py"})
+    required.add("bin/profile-agent")
     required.update(product_inputs)
     manifest = ROOT / ".agents/skills" / owner / "source.sha256"
     pins = {}

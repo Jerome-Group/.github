@@ -6,16 +6,29 @@ import re
 import tempfile
 import shutil
 
-SOURCES = ("README.md", "profile/README.md")
+SCHEMA = "profile/verification/schema.json"
+PROFILE = json.loads(
+    (Path(__file__).resolve().parents[1] / "verification/schema.json").read_text()
+)["entry"]
+PAGES = tuple(dict.fromkeys(("README.md", PROFILE)))
+SOURCES = ("profile/layout.py", SCHEMA) + (
+    ("README.md",) if PROFILE != "README.md" else ()
+)
 POLICIES = ("CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "SECURITY.md")
 PUBLIC_MAIN = "https://github.com/Jerome-Group/.github/blob/main/"
 
 
 def routes(root):
     result = {}
-    for source, prefix in (("README.md", ""), ("profile/README.md", PUBLIC_MAIN)):
-        links = re.findall(
-            r"\]\(([^)]+)\)", (root / source).read_text(encoding="utf-8")
+    for source in PAGES:
+        path = root / source
+        text = path.read_text(encoding="utf-8")
+        profile = source == PROFILE
+        prefix = PUBLIC_MAIN if profile else ""
+        links = (
+            re.findall(r'<a href="([^"]+)">', text)
+            if profile
+            else re.findall(r"\]\(([^)]+)\)", text)
         )
         for name in POLICIES:
             if prefix + name not in links or not (root / name).is_file():
@@ -26,7 +39,6 @@ def routes(root):
 
 def check_routes(root, scratch):
     observed = routes(root)
-    # Remove each route in turn from the actual entry page in an isolated tree.
     fixture = scratch / "community"
     (fixture / "profile").mkdir(parents=True)
     for name in (*POLICIES, *observed):
@@ -36,8 +48,8 @@ def check_routes(root, scratch):
         source = fixture / page
         original = source.read_text(encoding="utf-8")
         for name in POLICIES:
-            target = (PUBLIC_MAIN if page.startswith("profile/") else "") + name
-            source.write_text(original.replace(f"]({target})", "](retired-policy.md)"))
+            target = PUBLIC_MAIN + name if page == PROFILE else name
+            source.write_text(original.replace(target, "retired-policy.md"))
             try:
                 routes(fixture)
             except ValueError as error:

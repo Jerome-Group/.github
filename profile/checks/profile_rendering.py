@@ -1,162 +1,163 @@
-"""Exercise the public renderer against independent schema and output properties."""
+"""Model browser mode selection, row coverage and recovery from stale anchors."""
 
-import copy
-import datetime as dt
-import json
+from html.parser import HTMLParser
+from itertools import product
 from pathlib import Path
-import tempfile
-import xml.etree.ElementTree as ET
+import json
+import re
+import layout
+from records import SOCIALS, PROJECTS
 
-import collect
-import dashboard
-from public_fixture import ORG, PAYLOADS, TITLE, aggregate, issue, repository, response
-from support import control, mutant, require
-
-SOURCES = tuple(
-    f"profile/scripts/{name}.py"
-    for name in ("assistance", "collect", "dashboard", "world")
+PROFILE = json.loads(
+    (Path(__file__).resolve().parents[1] / "verification/schema.json").read_text()
+)["entry"]
+CHART = ".agents/skills/profile-rendering/chart.mmd"
+SOURCES = (
+    "profile/records.py",
+    "profile/layout.py",
+    "profile/links.json",
+    "profile/release.py",
+    "profile/verification/schema.json",
+    CHART,
 )
-SVG = "{http://www.w3.org/2000/svg}"
 
 
-def rejected(module, data, label):
-    try:
-        module.validate_source_lines(data)
-    except ValueError:
-        return
-    require(False, f"aggregate accepted {label}")
+class Anchors(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.hrefs = []
+        self.captions = []
+        self.sources = []
+        self.width = 0
+        self.inside = False
+        self.rows = 1
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "a":
+            if self.inside:
+                raise ValueError("Nested link")
+            self.inside = True
+            self.hrefs.append(a["href"])
+        if tag == "source":
+            self.sources.append((a["media"], a["srcset"]))
+        if tag == "img":
+            if not self.inside or not a["alt"].strip() or a["align"] != "top":
+                raise ValueError("Missing link or caption")
+            self.width += int(a["width"].removesuffix("%"))
+            self.captions.append(a["src"])
+        if tag == "br":
+            if self.width != 100:
+                raise ValueError("Unfilled row")
+            self.rows += 1
+            self.width = 0
+
+    def handle_endtag(self, tag):
+        if tag == "a":
+            if len(self.hrefs) != len(self.captions):
+                raise ValueError("Image and link counts differ")
+            self.inside = False
 
 
-def aggregates(module):
-    data = aggregate()
-    require(module.validate_source_lines(data) == data, "valid aggregate changed")
-    for key in data:
-        rejected(module, {k: v for k, v in data.items() if k != key}, f"missing {key}")
-    rejected(module, dict(data, detail="fixture marker"), "per-repository detail")
-    rejected(module, dict(data, repository_count=True), "boolean count")
-    for kind in ("files", "code", "comment", "blank"):
-        counts = data["totals"]
-        rejected(
-            module,
-            dict(data, totals=dict(counts, **{kind: counts[kind] + 1})),
-            f"inconsistent {kind}",
-        )
-        rejected(
-            module, dict(data, totals=dict(counts, **{kind: -1})), f"negative {kind}"
-        )
-    rows = copy.deepcopy(data)
-    rows["by_language"]["Ink & Paper"]["path"] = "fixture marker"
-    rejected(module, rows, "per-file detail")
-
-
-def render(module, empty=False):
-    state = {}
-    repos, issues, pulls = collect.collect(
-        lambda query, **v: response(query, v, state, "empty" if empty else "stable")
-    )
-    hidden = repository("filtered-fixture", visible=False)
-    excluded = dict(
-        issue("filtered-fixture"), title="EXCLUDED FIXTURE RECORD", repository=hidden
-    )
-    if pulls:
-        pulls[0]["closingIssuesReferences"]["nodes"].append(excluded)
-    # A second boundary test passes rejected input directly to the summarizer.
-    repos.append(hidden)
-    issues.append(excluded)
-    with tempfile.TemporaryDirectory(prefix="profile-render-") as directory:
-        path = Path(directory)
-        source = module.validate_source_lines(aggregate())
-        module.render_snapshot(
-            path,
-            (repos, issues, pulls),
-            source,
-            dt.datetime(2026, 1, 6, tzinfo=dt.timezone.utc),
-        )
-        files = {p.name: p.read_text() for p in path.iterdir()}
-    require(files.keys() == PAYLOADS, "renderer payload inventory differs")
-    require(
-        all(
-            "filtered-fixture" not in s and "EXCLUDED FIXTURE RECORD" not in s
-            for s in files.values()
-        ),
-        "excluded record reached a public payload",
-    )
-    snapshot = json.loads(files["snapshot.json"])
-    count = 0 if empty else 2
-    require(
-        snapshot["counts"] == [count] * 3
-        and snapshot["assistance"]["Unassisted"] == count,
-        "snapshot counts disagree with public fixture",
-    )
-    require(snapshot["source_lines"] == source, "snapshot altered aggregate")
-    require(
-        snapshot["repositories"] == ([] if empty else [f"{ORG}/ink", f"{ORG}/paper"]),
-        "snapshot repository membership differs",
-    )
-    markdown = files["README.md"]
-    require(
-        f"| PRs merged | {count} |" in markdown
-        and "| Ink & Paper | 7 | 2 | 0 | 1 |" in markdown,
-        "Markdown activity or language totals differ",
-    )
-    if not empty:
-        require(
-            "Paper &amp; Ink &#91;v2&#93;" in markdown,
-            "Markdown title escaping is incomplete",
-        )
-    parsed = {}
-    for name in sorted(PAYLOADS):
-        if name.endswith(".svg"):
-            try:
-                parsed[name] = ET.fromstring(files[name])
-            except ET.ParseError as error:
-                raise ValueError(
-                    f"{name}: expected well-formed SVG: {error}"
-                ) from error
-            require(parsed[name].tag == SVG + "svg", f"non-SVG root in {name}")
-    for name, width in (("world.svg", "900"), ("world-mobile.svg", "480")):
-        graphic = parsed[name]
-        text = " ".join(graphic.itertext())
-        require(
-            graphic.get("width") == width and "Ink & Paper" in text,
-            f"{name}: world edition or language changed",
-        )
-        if empty:
-            require(
-                "No public events recorded." in text, f"{name}: missing empty state"
+def inspect(page, mode, groups):
+    observed = Anchors()
+    observed.feed(page)
+    if observed.inside or observed.width != 100:
+        raise ValueError("Incomplete page")
+    for target in [*SOCIALS.values(), *["https://github.com/" + k for k in PROJECTS]]:
+        if observed.hrefs.count(target) != 1:
+            raise ValueError("Missing project or social link")
+    provided = [h for h in observed.hrefs if "/pull/" in h]
+    expected = [
+        f"https://github.com/{g['repo']}/pull/{n}" for g in groups for n in g["prs"]
+    ]
+    if expected != provided:
+        raise ValueError("Stale anchor")
+    fallback = "night" if mode == "night" else "day"
+    if not all(
+        name.startswith(layout.RAW) and name.endswith("-" + fallback + ".svg")
+        for name in observed.captions
+    ):
+        raise ValueError("Broken image path")
+    sources = []
+    if mode == "auto":
+        for path in observed.captions:
+            sources.extend(
+                [
+                    (
+                        "(prefers-color-scheme: dark)",
+                        path.removesuffix("day.svg") + "night.svg",
+                    ),
+                    ("(prefers-color-scheme: light)", path),
+                ]
             )
-        else:
-            links = {a.get("href") for a in graphic.iter(SVG + "a")}
-            require(
-                TITLE in text and links == {e["url"] for e in snapshot["recent"]},
-                f"{name}: recent event text/links differ from snapshot",
-            )
+    if observed.sources != sources:
+        raise ValueError("Incorrect theme")
+    return observed
 
 
 def verify(root):
-    aggregates(dashboard)
-    render(dashboard)
-    render(dashboard, empty=True)
+    entry = (root / PROFILE).read_bytes().decode("utf-8")
+    inspect(entry, "auto", layout.page_groups(entry))
+    chart = set(
+        re.findall(
+            r"^    (\w+) --> (\w+) : ([a-z]+)$", (root / CHART).read_text(), re.M
+        )
+    )
+    trace = {("Published", "Readable", "readback")}
+    tests = 0
+    for mode, count in product(layout.MODES, range(1, 8)):
+        groups = [dict(repo="upstream/item", prs=list(range(1, count + 1)))]
+        page = layout.page(groups, mode)
+        trace.add(("Snapshot", "Assembled", "generate"))
+        result = inspect(page, mode, groups)
+        if mode == "auto" and layout.page_groups(page) != groups:
+            raise ValueError("Generated links failed round trip")
+        trace.add(("Assembled", "Readable", "validate"))
+        if result.rows != 12 + (count + 2) // 3:
+            raise ValueError("Unexpected row count")
+        for fault, value in [
+            ("Stale anchor", page.replace('/pull/1"', '/pull/0"', 1)),
+            ("Unfilled row", page.replace('width="25%"', 'width="20%"', 1)),
+            (
+                "Missing link or caption",
+                page.replace('alt="Automatic theme"', 'alt=""', 1),
+            ),
+        ]:
+            try:
+                inspect(value, mode, groups)
+            except ValueError as exc:
+                if str(exc) != fault:
+                    raise
+                trace.add(("Assembled", "Rejected", "reject"))
+            else:
+                raise ValueError("Negative control survived: " + fault)
+            inspect(layout.page(groups, mode), mode, groups)
+            trace.add(("Rejected", "Assembled", "regenerate"))
+        tests += 1
+    new_links = [
+        {"repo": "added/feature", "prs": [6]},
+        {"repo": "upstream/item", "prs": [7]},
+    ]
+    changed = layout.page(new_links)
+    if layout.page_groups(changed) != new_links:
+        raise ValueError("Changed links failed round trip")
+    try:
+        layout.page_groups(changed.replace('/pull/6"', '/pull/16"', 1))
+    except ValueError as exc:
+        if str(exc) != "Unexpected content in generated profile README":
+            raise
+    else:
+        raise ValueError("Mismatched caption and anchor survived round trip")
+    if chart != trace or len(trace) != 5:
+        raise ValueError("Statechart does not match replay")
     print(
-        "Model/runtime agreement: 17 aggregate inputs; empty and populated filtered snapshots; 9 payloads per render"
-    )
-    loosened = mutant(
-        dashboard,
-        '!= {"schema", "updated", "repository_count", "by_language", "totals"}',
-        '< {"schema", "updated", "repository_count", "by_language", "totals"}',
-    )
-    control(
-        "allow extra aggregate fields",
-        lambda: rejected(
-            loosened,
-            dict(aggregate(), detail="fixture marker"),
-            "per-repository detail",
-        ),
-        "accepted per-repository detail",
-    )
-    unescaped = mutant(dashboard, 'html.escape(item["title"])', 'item["title"]')
-    control(
-        "omit Markdown title escaping",
-        lambda: render(unescaped),
-        "Markdown title escaping",
+        json.dumps(
+            dict(
+                pages=tests,
+                mutations=tests * 3 + 1,
+                transitions=sorted(trace),
+                unreplayed=[],
+            )
+        )
     )

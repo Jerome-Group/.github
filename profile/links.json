@@ -1,0 +1,32 @@
+[
+  {
+    "prs": [
+      130275,
+      189784,
+      189855,
+      189960,
+      189993,
+      190257,
+      190282,
+      190299,
+      191609,
+      192478,
+      192745,
+      196709
+    ],
+    "repo": "openclaw/openclaw"
+  },
+  {
+    "prs": [
+      71474,
+      71484
+    ],
+    "repo": "freeCodeCamp/freeCodeCamp"
+  },
+  {
+    "prs": [
+      3737
+    ],
+    "repo": "vorssaint/vorssaint-utils"
+  }
+]
