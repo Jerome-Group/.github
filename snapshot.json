@@ -2,23 +2,24 @@
   "repositories": [
     "Jerome-Group/.github",
     "Jerome-Group/academic-os",
+    "Jerome-Group/formalith",
     "Jerome-Group/ntulearn"
   ],
   "counts": [
-    628,
-    607,
-    551
+    639,
+    619,
+    553
   ],
   "assistance": {
     "Claude": 105,
-    "Codex / OpenAI": 409,
+    "Codex / OpenAI": 412,
     "Both": 2,
     "Other / mixed": 0,
     "Unassisted": 1,
-    "Undeclared": 90
+    "Undeclared": 99
   },
-  "start": "2025-12-29",
-  "end": "2026-12-28",
+  "start": "2025-12-30",
+  "end": "2026-12-29",
   "days": {
     "2026-08-10": 63,
     "2026-08-11": 88,
@@ -107,7 +108,9 @@
     "2026-12-12": 41,
     "2026-12-21": 2,
     "2026-12-26": 20,
-    "2026-12-27": 79
+    "2026-12-27": 79,
+    "2026-12-28": 6,
+    "2026-12-29": 21
   },
   "merge_months": {
     "2025-12": 0,
@@ -122,45 +125,45 @@
     "2026-09": 25,
     "2026-10": 157,
     "2026-11": 95,
-    "2026-12": 176
+    "2026-12": 188
   },
   "event_kinds": {
-    "Issue opened": 656,
-    "Linked issue resolved": 551,
-    "PR merged": 607,
-    "PR opened": 628
+    "Issue opened": 658,
+    "Linked issue resolved": 553,
+    "PR merged": 619,
+    "PR opened": 639
   },
   "recent": [
     {
-      "date": "2026-12-27T19:49:11Z",
+      "date": "2026-12-29T04:28:35Z",
       "action": "PR merged",
-      "title": "test(cheatsheet): check the preparation steps within their section",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/911",
-      "repository": "Jerome-Group/academic-os",
-      "number": 911
+      "title": "fix(mac): honor full screen on delayed activation",
+      "url": "https://github.com/Jerome-Group/formalith/pull/4",
+      "repository": "Jerome-Group/formalith",
+      "number": 4
     },
     {
-      "date": "2026-12-27T19:46:59Z",
+      "date": "2026-12-29T04:26:19Z",
       "action": "PR opened",
-      "title": "test(cheatsheet): check the preparation steps within their section",
-      "url": "https://github.com/Jerome-Group/academic-os/pull/911",
-      "repository": "Jerome-Group/academic-os",
-      "number": 911
+      "title": "fix(mac): honor full screen on delayed activation",
+      "url": "https://github.com/Jerome-Group/formalith/pull/4",
+      "repository": "Jerome-Group/formalith",
+      "number": 4
     }
   ],
   "source_lines": {
     "by_language": {
       "Bourne Again Shell": {
-        "blank": 44,
-        "code": 514,
+        "blank": 58,
+        "code": 807,
         "comment": 32,
-        "files": 9
+        "files": 14
       },
       "Bourne Shell": {
-        "blank": 173,
-        "code": 1496,
+        "blank": 176,
+        "code": 1515,
         "comment": 115,
-        "files": 28
+        "files": 29
       },
       "C#": {
         "blank": 129,
@@ -169,10 +172,10 @@
         "files": 14
       },
       "CSS": {
-        "blank": 10,
-        "code": 3962,
+        "blank": 11,
+        "code": 4025,
         "comment": 0,
-        "files": 6
+        "files": 7
       },
       "CSV": {
         "blank": 0,
@@ -188,9 +191,9 @@
       },
       "HTML": {
         "blank": 10,
-        "code": 1004,
+        "code": 1056,
         "comment": 4,
-        "files": 8
+        "files": 10
       },
       "INI": {
         "blank": 14,
@@ -200,15 +203,21 @@
       },
       "JSON": {
         "blank": 0,
-        "code": 19135,
+        "code": 19317,
         "comment": 0,
-        "files": 101
+        "files": 105
       },
       "JavaScript": {
-        "blank": 666,
-        "code": 31667,
+        "blank": 678,
+        "code": 31944,
         "comment": 410,
-        "files": 137
+        "files": 139
+      },
+      "Lean": {
+        "blank": 2,
+        "code": 7,
+        "comment": 0,
+        "files": 1
       },
       "Lua": {
         "blank": 154,
@@ -223,46 +232,52 @@
         "files": 3
       },
       "Markdown": {
-        "blank": 5180,
-        "code": 20642,
-        "comment": 154,
-        "files": 373
+        "blank": 5472,
+        "code": 21689,
+        "comment": 165,
+        "files": 385
       },
       "Python": {
-        "blank": 17871,
-        "code": 150906,
-        "comment": 3557,
-        "files": 536
+        "blank": 18662,
+        "code": 160755,
+        "comment": 3637,
+        "files": 547
       },
-      "SVG": {
-        "blank": 0,
-        "code": 36,
-        "comment": 0,
-        "files": 7
-      },
-      "Swift": {
-        "blank": 70,
-        "code": 882,
-        "comment": 0,
-        "files": 6
-      },
-      "TLA+": {
-        "blank": 890,
-        "code": 5013,
-        "comment": 15,
-        "files": 60
-      },
-      "TOML": {
-        "blank": 7,
-        "code": 28,
+      "Rust": {
+        "blank": 13,
+        "code": 188,
         "comment": 0,
         "files": 1
       },
+      "SVG": {
+        "blank": 0,
+        "code": 56,
+        "comment": 0,
+        "files": 8
+      },
+      "Swift": {
+        "blank": 1885,
+        "code": 28284,
+        "comment": 25,
+        "files": 147
+      },
+      "TLA+": {
+        "blank": 905,
+        "code": 5068,
+        "comment": 15,
+        "files": 61
+      },
+      "TOML": {
+        "blank": 9,
+        "code": 41,
+        "comment": 0,
+        "files": 2
+      },
       "TeX": {
-        "blank": 131,
-        "code": 2930,
+        "blank": 140,
+        "code": 3004,
         "comment": 122,
-        "files": 26
+        "files": 27
       },
       "Text": {
         "blank": 46,
@@ -271,16 +286,16 @@
         "files": 13
       },
       "TypeScript": {
-        "blank": 6456,
-        "code": 149697,
+        "blank": 6477,
+        "code": 150483,
         "comment": 158,
-        "files": 680
+        "files": 681
       },
       "XML": {
         "blank": 0,
-        "code": 55,
+        "code": 125,
         "comment": 0,
-        "files": 2
+        "files": 5
       },
       "YAML": {
         "blank": 44,
@@ -301,15 +316,15 @@
         "files": 2
       }
     },
-    "repository_count": 12,
+    "repository_count": 13,
     "schema": 1,
     "totals": {
-      "blank": 31970,
-      "code": 400523,
-      "comment": 4910,
-      "files": 2090
+      "blank": 34960,
+      "code": 440920,
+      "comment": 5026,
+      "files": 2279
     },
-    "updated": "2026-12-28T11:54:20Z"
+    "updated": "2026-12-29T11:21:09Z"
   },
-  "updated": "28 Dec 2026 11:54 UTC"
+  "updated": "29 Dec 2026 11:21 UTC"
 }
