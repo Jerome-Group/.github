@@ -25,6 +25,9 @@ Our [Code of Conduct](CODE_OF_CONDUCT.md) uses the [Contributor Covenant](https:
 v2.1 with the organisation enforcement contact. A project may add local
 instructions in its designated section. Each project chooses its own license.
 
+Both profiles list every qualifying repository with its stars and merged
+PRs. Each number opens its PR directly.
+
 ## Verify the public profile
 
 Use `bin/profile-agent features` to find the [verification guide](.agents/skills/verify/SKILL.md)

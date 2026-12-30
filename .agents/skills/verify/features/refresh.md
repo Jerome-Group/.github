@@ -10,6 +10,7 @@ Inspect a clean export of `profile-data` with `bin/profile-agent inspect PATH`.
 Look for identical manifests in both repositories and byte-identical default READMEs matching `auto.md`, a common UTC and SGT
 observation, six monthly counts and reconciliation of every line. Visit
 both GitHub profiles in light and dark at phone and desktop widths. Check
-all four project links, each numbered PR and the social links. Verify Auto,
-Light, Dark and Text. Check narrow type, contrast, seams and reduced motion.
+all four project links, each numbered PR and the social and policy links.
+Confirm that the contribution total and every repository row are visible on
+load. Check full names, counts and stars. Verify Auto, Light, Dark and Text. Check narrow type, contrast, seams and reduced motion.
 Record the exact source and data revisions with screenshots and link results.

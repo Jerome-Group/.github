@@ -1,10 +1,10 @@
 """Generate GitHub-native links for one continuous image in three viewing modes."""
 
 import hashlib
-from html import escape
 import json
-from pathlib import Path
 import re
+from html import escape
+from pathlib import Path
 from typing import NamedTuple
 
 from records import (
@@ -15,9 +15,9 @@ from records import (
     exact,
     order,
     owner,
+    timestamp,
     validate,
     window,
-    timestamp,
 )
 
 REPO = "https://github.com/Jerome-Group/.github"
@@ -32,9 +32,10 @@ SELECTION = Path(__file__).with_name("links.json")
 
 class Link(NamedTuple):
     name: str
-    url: str
+    url: str | None
     alt: str
     width: int = 100
+    full_plate: bool = False
 
 
 def check_groups(groups):
@@ -93,6 +94,19 @@ def shelf(repo):
     return "index-" + hashlib.sha256(repo.casefold().encode()).hexdigest()[:16]
 
 
+def pull_links(slug, url, repo, numbers, span):
+    size = len(numbers)
+    return [
+        Link(
+            f"{slug}-{number}",
+            f"{url}/pull/{number}",
+            f"{repo} #{number}",
+            round((index + 1) * span / size) - round(index * span / size),
+        )
+        for index, number in enumerate(numbers)
+    ]
+
+
 def rows(groups, mode):
     check_groups(groups)
     active = MODES.index(mode)
@@ -113,72 +127,78 @@ def rows(groups, mode):
             "Jerome Queck · Jerome Group. Mathematics & software. Updated in UTC and SGT. Open the dated record.",
         )
     ]
+    projects = []
     for slug, (repo, (name, why)) in zip(
         ("academic-os", "formalith", "ntulearn", "alperin"),
         PROJECTS.items(),
         strict=True,
     ):
-        yield [
+        projects.append(
             Link(
                 slug,
                 "https://github.com/" + repo,
                 f"{name}. {why} View project, merged PRs and stars.",
+                50,
+                full_plate=True,
             )
-        ]
+        )
+    yield projects[:2]
+    yield projects[2:]
     yield [
         Link(
             "clock",
             TEXT + "#pull-requests",
             "All merged pull requests across both owners, public and private, excluding forks. Six-month UTC merge clock including this month. Open exact counts.",
-        )
-    ]
-    yield [
+            50,
+            full_plate=True,
+        ),
         Link(
             "languages",
             TEXT + "#languages",
             "Code lines by language across the same repositories. Open the complete table.",
-        )
+            50,
+            full_plate=True,
+        ),
     ]
     yield [
         Link(
             "ocean",
-            PUBLISHED + "auto.md",
-            "Open-source contributions. Open the full current index of merged pull requests.",
+            None,
+            f"Open-source contributions · {sum(len(group['prs']) for group in groups):,} merged.",
         )
     ]
     for group in groups:
         repo = group["repo"]
         slug = shelf(repo)
         url = "https://github.com/" + repo
+        numbers = group["prs"]
         yield [
             Link(
                 slug,
                 url,
                 f"{repo} · Merged contributions and stars. View project.",
-            )
+                49,
+            ),
+            *pull_links(slug, url, repo, numbers[:3], 51),
         ]
-        numbers = group["prs"]
-        for start in range(0, len(numbers), 3):
-            chunk = numbers[start : start + 3]
-            widths = {1: (100,), 2: (50, 50), 3: (37, 26, 37)}[len(chunk)]
-            yield [
-                Link(f"{slug}-{n}", f"{url}/pull/{n}", f"{repo} #{n}", width)
-                for width, n in zip(widths, chunk, strict=True)
-            ]
+        for start in range(3, len(numbers), 6):
+            yield pull_links(slug, url, repo, numbers[start : start + 6], 100)
     yield [
-        Link(f"social-{i}", value, key, 25)
-        for i, (key, value) in enumerate(SOCIALS.items())
-    ]
-    yield [
-        Link(f"policy-{i}", REPO + "/blob/main/" + name, label, w)
-        for i, (name, label, w) in enumerate(
-            zip(
-                POLICIES,
-                ("Contributing", "Code of conduct", "Security"),
-                (34, 38, 28),
-                strict=True,
+        *(
+            Link(f"social-{i}", value, key, 11)
+            for i, (key, value) in enumerate(SOCIALS.items())
+        ),
+        *(
+            Link(f"policy-{i}", REPO + "/blob/main/" + name, label, w)
+            for i, (name, label, w) in enumerate(
+                zip(
+                    POLICIES,
+                    ("Contributing", "Code of conduct", "Security"),
+                    (19, 22, 15),
+                    strict=True,
+                )
             )
-        )
+        ),
     ]
 
 
@@ -192,6 +212,10 @@ def tile(link, mode):
     )
     if mode == "auto":
         img = f'<picture><source media="(prefers-color-scheme: dark)" srcset="{url("night")}"><source media="(prefers-color-scheme: light)" srcset="{url("day")}">{img}</picture>'
+    elif link.url is None:
+        img = f"<picture>{img}</picture>"
+    if link.url is None:
+        return img
     return f'<a href="{escape(link.url)}">{img}</a>'
 
 
@@ -227,7 +251,7 @@ def articles(data):
 def assets(data):
     groups = current(data)
     return {
-        f"{link.name}-{theme}.svg": link.width
+        f"{link.name}-{theme}.svg": 100 if link.full_plate else link.width
         for mode in MODES
         for row in rows(groups, mode)
         for link in row
