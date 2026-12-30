@@ -12,20 +12,20 @@
 <rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#021820"/>
 <polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#e6d0a2" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#e6d0a2" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="0.94500" cy="0.88900" r="0.32900" fill="#fff9ee" opacity="1"/>
+<circle cx="0.94500" cy="0.88900" r="0.25004" fill="#fff9ee" opacity="1"/>
 <circle cx="1.08200" cy="0.75700" r="0.26000" fill="#021820" opacity="1"/>
 <polygon points="1.15000,0.54400 1.18445,0.65855 1.29900,0.69300 1.18445,0.72745 1.15000,0.84200 1.11555,0.72745 1.00100,0.69300 1.11555,0.65855" fill="#fff9ee" opacity="1"/>
-<g fill="#fff9ee" transform="translate(1.692313 1.114000) scale(0.0003125000 -0.0003125000)" aria-label="Dark"><use xlink:href="#bold31" x="0" y="0"/><use xlink:href="#bold168" x="1419" y="0"/><use xlink:href="#bold283" x="2584" y="0"/><use xlink:href="#bold243" x="3407" y="0"/></g>
+<g fill="#fff9ee" transform="translate(1.912175 1.043800) scale(0.0002150000 -0.0002150000)" aria-label="Dark"><use xlink:href="#bold31" x="0" y="0"/><use xlink:href="#bold168" x="1419" y="0"/><use xlink:href="#bold283" x="2584" y="0"/><use xlink:href="#bold243" x="3407" y="0"/></g>
 <rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#ffe0a1"/>
 </g>
 <g id="compact" display="none">
 <rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#021820"/>
 <polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#e6d0a2" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#e6d0a2" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<circle cx="0.94500" cy="0.88900" r="0.32900" fill="#fff9ee" opacity="1"/>
+<circle cx="0.94500" cy="0.88900" r="0.25004" fill="#fff9ee" opacity="1"/>
 <circle cx="1.08200" cy="0.75700" r="0.26000" fill="#021820" opacity="1"/>
 <polygon points="1.15000,0.54400 1.18445,0.65855 1.29900,0.69300 1.18445,0.72745 1.15000,0.84200 1.11555,0.72745 1.00100,0.69300 1.11555,0.65855" fill="#fff9ee" opacity="1"/>
-<g fill="#fff9ee" transform="translate(1.501765 1.174840) scale(0.0003970000 -0.0003970000)" aria-label="Dark"><use xlink:href="#bold31" x="0" y="0"/><use xlink:href="#bold168" x="1419" y="0"/><use xlink:href="#bold283" x="2584" y="0"/><use xlink:href="#bold243" x="3407" y="0"/></g>
+<g fill="#fff9ee" transform="translate(1.590838 1.146400) scale(0.0003575000 -0.0003575000)" aria-label="Dark"><use xlink:href="#bold31" x="0" y="0"/><use xlink:href="#bold168" x="1419" y="0"/><use xlink:href="#bold283" x="2584" y="0"/><use xlink:href="#bold243" x="3407" y="0"/></g>
 <rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#ffe0a1"/>
 </g>
 </g>

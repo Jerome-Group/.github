@@ -13,16 +13,16 @@
 <rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#021820"/>
 <polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#e6d0a2" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#e6d0a2" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#fff9ee" transform="translate(0.635004 1.194200) scale(0.0004360000 -0.0004360000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
-<g fill="#fff9ee" transform="translate(1.733406 1.114000) scale(0.0003125000 -0.0003125000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
+<g fill="#fff9ee" transform="translate(0.674820 1.155000) scale(0.0003800000 -0.0003800000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
+<g fill="#fff9ee" transform="translate(1.940448 1.043800) scale(0.0002150000 -0.0002150000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
 <rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#ffe0a1"/>
 </g>
 <g id="compact" display="none">
 <rect x="0.000000" y="0.000000" width="4.000000" height="1.750000" rx="0.000000" opacity="1" fill="#021820"/>
 <polyline points="0.01200,0.07700 3.99100,0.07700" fill="none" stroke="#e6d0a2" stroke-width="0.0350" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="0.01100,0.17900 0.01100,1.54600" fill="none" stroke="#e6d0a2" stroke-width="0.0270" opacity="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g fill="#fff9ee" transform="translate(0.635004 1.194200) scale(0.0004360000 -0.0004360000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
-<g fill="#fff9ee" transform="translate(1.553971 1.174840) scale(0.0003970000 -0.0003970000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
+<g fill="#fff9ee" transform="translate(0.674820 1.155000) scale(0.0003800000 -0.0003800000)" aria-label="T"><use xlink:href="#sign22" x="0" y="0"/></g>
+<g fill="#fff9ee" transform="translate(1.637849 1.146400) scale(0.0003575000 -0.0003575000)" aria-label="Text"><use xlink:href="#bold125" x="0" y="0"/><use xlink:href="#bold202" x="1060" y="0"/><use xlink:href="#bold324" x="2235" y="0"/><use xlink:href="#bold294" x="3360" y="0"/></g>
 <rect x="0.000000" y="1.692000" width="4.000000" height="0.058000" rx="0.000000" opacity="0.58" fill="#ffe0a1"/>
 </g>
 </g>
