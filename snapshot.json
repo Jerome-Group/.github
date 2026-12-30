@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-29T22:44:03Z",
-  "code_lines": 2126728,
+  "as_of": "2026-12-30T10:58:38Z",
+  "code_lines": 1656299,
   "languages": {
-    "ANTLR Grammar": 3947,
+    "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1297,
     "Bourne Shell": 7469,
     "C": 213,
@@ -14,47 +14,47 @@
     "Go": 680,
     "HTML": 10123,
     "INI": 58,
-    "JSON": 1029204,
+    "JSON": 550644,
     "Java": 95,
-    "JavaScript": 41172,
+    "JavaScript": 41153,
     "Jupyter Notebook": 0,
-    "Lean": 117350,
+    "Lean": 123657,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 146408,
+    "Markdown": 146965,
     "OCaml": 20,
-    "Python": 459602,
+    "Python": 460125,
     "Rust": 188,
     "SQL": 5,
     "SVG": 309,
-    "Swift": 38972,
-    "TLA+": 9924,
+    "Swift": 39094,
+    "TLA+": 9831,
     "TOML": 579,
     "TeX": 29581,
-    "Text": 32885,
-    "TypeScript": 173789,
+    "Text": 32934,
+    "TypeScript": 173947,
     "XML": 161,
-    "YAML": 4786,
+    "YAML": 4769,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2445,
+  "merged": 2479,
   "months": {
     "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
-    "2026-11": 281,
-    "2026-12": 865
+    "2026-11": 279,
+    "2026-12": 901
   },
   "projects": {
     "Jerome-Group/academic-os": {
-      "merged": 440,
+      "merged": 441,
       "stars": 0
     },
     "Jerome-Group/formalith": {
-      "merged": 12,
+      "merged": 14,
       "stars": 0
     },
     "Jerome-Group/ntulearn": {
@@ -66,7 +66,7 @@
       "stars": 0
     }
   },
-  "repositories": 29,
+  "repositories": 28,
   "upstream": [
     {
       "prs": [
@@ -84,7 +84,7 @@
         196709
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397044
+      "stars": 397080
     },
     {
       "prs": [
@@ -92,14 +92,21 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460708
+      "stars": 460718
+    },
+    {
+      "prs": [
+        4618
+      ],
+      "repo": "markedjs/marked",
+      "stars": 37390
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40499
+      "stars": 40535
     }
   ],
   "version": 2
