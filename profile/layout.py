@@ -36,6 +36,7 @@ class Link(NamedTuple):
     alt: str
     width: int = 100
     full_plate: bool = False
+    phone: int | None = None
 
 
 def check_groups(groups):
@@ -91,20 +92,58 @@ def fixture():
 
 
 def shelf(repo):
-    return "index-" + hashlib.sha256(repo.casefold().encode()).hexdigest()[:16]
+    return "table-" + hashlib.sha256(repo.casefold().encode()).hexdigest()[:16]
 
 
-def pull_links(slug, url, repo, numbers, span):
-    size = len(numbers)
-    return [
-        Link(
-            f"{slug}-{number}",
-            f"{url}/pull/{number}",
-            f"{repo} #{number}",
-            round((index + 1) * span / size) - round(index * span / size),
-        )
-        for index, number in enumerate(numbers)
-    ]
+def table(groups):
+    if groups:
+        yield [
+            Link(
+                "table-head",
+                None,
+                "Repository · Stars · Merged · Pull requests",
+                phone=0,
+            )
+        ]
+    for group in groups:
+        repo = group["repo"]
+        numbers = group["prs"]
+        key = shelf(repo)
+        url = "https://github.com/" + repo
+        lines = (len(numbers) + 2) // 3
+        for line in range(lines):
+            if line == 0:
+                label = Link(
+                    key,
+                    url,
+                    f"{repo} · Stars and merged PRs. View repository.",
+                    59,
+                    phone=100,
+                )
+            else:
+                label = Link(
+                    f"table-gap-{key.removeprefix('table-')}-{line}",
+                    None,
+                    "",
+                    59,
+                    phone=0,
+                )
+            batch = numbers[3 * line : 3 * line + 3]
+            yield [
+                label,
+                *(
+                    Link(
+                        f"{key}-{n}",
+                        f"{url}/pull/{n}",
+                        f"{repo} #{n}" + ("," if n != numbers[-1] else ""),
+                        13 if i + 1 < len(batch) else 41 - i * 13,
+                        phone=25
+                        if n != numbers[-1]
+                        else 100 - 25 * ((len(numbers) - 1) % 4),
+                    )
+                    for i, n in enumerate(batch)
+                ),
+            ]
 
 
 def rows(groups, mode):
@@ -167,22 +206,7 @@ def rows(groups, mode):
             f"Open-source contributions · {sum(len(group['prs']) for group in groups):,} merged.",
         )
     ]
-    for group in groups:
-        repo = group["repo"]
-        slug = shelf(repo)
-        url = "https://github.com/" + repo
-        numbers = group["prs"]
-        yield [
-            Link(
-                slug,
-                url,
-                f"{repo} · Merged contributions and stars. View project.",
-                49,
-            ),
-            *pull_links(slug, url, repo, numbers[:3], 51),
-        ]
-        for start in range(3, len(numbers), 6):
-            yield pull_links(slug, url, repo, numbers[start : start + 6], 100)
+    yield from table(groups)
     yield [
         *(
             Link(f"social-{i}", value, key, 11)
@@ -203,17 +227,29 @@ def rows(groups, mode):
 
 
 def tile(link, mode):
-    def url(theme):
-        return f"{RAW}{link.name}-{theme}.svg"
+    def url(theme, narrow=False):
+        name = link.name + ("-phone" if narrow and link.phone else "")
+        return f"{RAW}{name}-{theme}.svg"
 
-    src = url("day" if mode == "auto" else mode)
-    img = (
-        f'<img align="top" width="{link.width}%" alt="{escape(link.alt)}" src="{src}">'
-    )
+    def source(media, theme, narrow=False):
+        width = f' width="{link.phone}%"' if narrow else ""
+        return f'<source media="{media}" srcset="{url(theme, narrow)}"{width}>'
+
+    fallback = "night" if mode == "night" else "day"
+    dark = "(prefers-color-scheme: dark)"
+    small = "(max-width: 520px)"
+    sources = ""
+    if link.phone is not None:
+        if mode == "auto" and link.phone:
+            sources += source(f"{dark} and {small}", "night", True)
+        sources += source(small, fallback, True)
     if mode == "auto":
-        img = f'<picture><source media="(prefers-color-scheme: dark)" srcset="{url("night")}"><source media="(prefers-color-scheme: light)" srcset="{url("day")}">{img}</picture>'
-    elif link.url is None:
-        img = f"<picture>{img}</picture>"
+        sources += source(dark, "night")
+        if link.phone is None:
+            sources += source("(prefers-color-scheme: light)", "day")
+    img = f'<img align="top" width="{link.width}%" alt="{escape(link.alt)}" src="{url(fallback)}">'
+    if sources or link.url is None:
+        img = f"<picture>{sources}{img}</picture>"
     if link.url is None:
         return img
     return f'<a href="{escape(link.url)}">{img}</a>'
@@ -221,10 +257,16 @@ def tile(link, mode):
 
 def page(groups, mode="auto"):
     parts = []
+    previous = None
     for row in rows(groups, mode):
         if sum(link.width for link in row) != 100:
             raise ValueError("Each row must fill the profile")
-        parts.append("".join(tile(link, mode) for link in row))
+        if row[0].name.startswith("table-gap-") or previous == "table-head":
+            parts[-1].extend(row)
+        else:
+            parts.append(row)
+        previous = row[0].name
+    parts = ["".join(tile(link, mode) for link in run) for run in parts]
     return '<p align="center">\n' + "<br>\n".join(parts) + "\n</p>\n"
 
 
@@ -251,9 +293,12 @@ def articles(data):
 def assets(data):
     groups = current(data)
     return {
-        f"{link.name}-{theme}.svg": 100 if link.full_plate else link.width
+        f"{link.name}{variant}-{theme}.svg": link.phone
+        if variant
+        else (100 if link.full_plate else link.width)
         for mode in MODES
         for row in rows(groups, mode)
         for link in row
+        for variant in (("", "-phone") if link.phone else ("",))
         for theme in THEMES
     }

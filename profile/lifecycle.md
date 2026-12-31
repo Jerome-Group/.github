@@ -21,7 +21,8 @@ and both default READMEs with `auto.md`.
 GitHub stores native links in the generated Markdown. The upper controls
 open the latest automatic, light, dark and text editions. Both default
 pages pair the four projects and the charts in two columns. The illustrated
-contributions heading shows the total. The rows below show full repository
-names, merge counts, stars and a direct link for each merged PR.
+contributions heading shows the total. The table pairs full repository names with stars,
+merged counts and comma-separated PR links. At 520 pixels or narrower
+the name and counts stack above the same links. Text has a Markdown table.
 Both read the organisation’s `profile-data` images. A failed final push can
 leave the personal README on its previous links until a retry completes.

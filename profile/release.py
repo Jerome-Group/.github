@@ -107,7 +107,11 @@ def svg(name, payload, percent):
             if key != "g" or node.find(SVG + "use") is None:
                 raise ValueError("Missing outlined label")
             labels.append(node.get("aria-label"))
-    if not references or not references.issubset(ids) or not labels:
+    gap = name.startswith("table-gap-")
+    if gap:
+        if references or labels or root.findtext(SVG + "title"):
+            raise ValueError("Unexpected copy in table background")
+    elif not references or not references.issubset(ids) or not labels:
         raise ValueError("Missing glyphs")
     if images != int(not name.startswith(("nav-", "policy-"))):
         raise ValueError(f"Missing or duplicate plate in {name}")
@@ -168,12 +172,17 @@ def required(data):
         ],
     )
     yield "ocean", [f"{sum(len(g['prs']) for g in data['upstream']):,} merged PRs"]
-    for group in data["upstream"]:
-        name = group["repo"]
-        slug = layout.shelf(name)
-        yield slug, [name, f"{len(group['prs']):,} merged", f"{group['stars']:,}"]
-        for n in group["prs"]:
-            yield f"{slug}-{n}", [f"#{n}"]
+    if data["upstream"]:
+        yield "table-head", ["REPOSITORY", "STARS", "MERGED", "PULL REQUESTS"]
+    for variant in ("", "-phone"):
+        for group in data["upstream"]:
+            name = group["repo"]
+            slug = layout.shelf(name)
+            merged = f"{len(group['prs']):,}" + (" merged" if variant else "")
+            yield slug + variant, [name, f"{group['stars']:,}", merged]
+            for n in group["prs"]:
+                comma = "," if n != group["prs"][-1] else ""
+                yield f"{slug}-{n}{variant}", [f"#{n}{comma}"]
 
 
 def images(data, art):

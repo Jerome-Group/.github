@@ -32,6 +32,7 @@ class Anchors(HTMLParser):
         self.rows = []
         self.row = []
         self.blocks = 0
+        self.phone = []
         self.href = None
         self.linked_image = False
 
@@ -61,7 +62,7 @@ class Anchors(HTMLParser):
         elif tag == "picture" and self.stack in (["p"], ["p", "a"]):
             pass
         elif tag == "source" and self.stack[-1:] == ["picture"]:
-            self.sources.append((a["media"], a["srcset"]))
+            self.sources.append((a["media"], a["srcset"], a.get("width")))
             return
         elif tag == "img" and self.stack and self.stack[0] == "p":
             self.image(a)
@@ -81,30 +82,51 @@ class Anchors(HTMLParser):
             raise ValueError("Broken image path")
         name = src.removeprefix(layout.RAW).removesuffix(suffix)
         alt = attrs["alt"]
-        if not alt.strip() or attrs["align"] != "top":
+        cell = name.startswith("table-")
+        spacer = name.startswith("table-gap-")
+        if (bool(alt.strip()) == spacer) or attrs["align"] != "top":
             raise ValueError("Missing link or caption")
-        if name == "ocean":
+        static = name in ("ocean", "table-head") or spacer
+        if static:
             if self.stack != ["p", "picture"]:
                 raise ValueError("Contribution heading must be static")
         elif not self.href or self.linked_image:
             raise ValueError("Missing link or caption")
         elif self.stack != (
-            ["p", "a", "picture"] if self.mode == "auto" else ["p", "a"]
+            ["p", "a", "picture"] if self.mode == "auto" or cell else ["p", "a"]
         ):
             raise ValueError("Incorrect theme")
         expected_sources = []
+        dark = "(prefers-color-scheme: dark)"
+        if cell:
+            query = "(max-width: 520px)"
+            width = "0%" if static else self.sources[0][2] if self.sources else None
+            if not static and width not in {"25%", "50%", "75%", "100%"}:
+                raise ValueError("Incorrect phone width")
+            phone = src if static else src.removesuffix(suffix) + "-phone" + suffix
+            if not static and self.mode == "auto":
+                expected_sources.append(
+                    (
+                        dark + " and " + query,
+                        phone.removesuffix("day.svg") + "night.svg",
+                        width,
+                    )
+                )
+            expected_sources.append((query, phone, width))
+            if not static:
+                self.phone.append((self.href, int(width[:-1])))
         if self.mode == "auto":
-            expected_sources = [
-                (
-                    "(prefers-color-scheme: dark)",
-                    src.removesuffix("day.svg") + "night.svg",
-                ),
-                ("(prefers-color-scheme: light)", src),
-            ]
+            expected_sources.append(
+                (dark, src.removesuffix("day.svg") + "night.svg", None)
+            )
+            if not cell:
+                expected_sources.append(("(prefers-color-scheme: light)", src, None))
         if self.sources != expected_sources:
             raise ValueError("Incorrect theme")
         self.sources = []
         self.linked_image = True
+        if sum(width for _, width, _, _ in self.row) == 100:
+            self.finish_row()
         self.row.append((name, int(attrs["width"].removesuffix("%")), self.href, alt))
 
     def handle_endtag(self, tag):
@@ -146,40 +168,53 @@ def inspect(page, mode, groups):
     ):
         raise ValueError("Incorrect contribution total")
     expected = []
-    first_widths = {1: (51,), 2: (26, 25), 3: (17, 17, 17)}
-    later_widths = {
-        1: (100,),
-        2: (50, 50),
-        3: (33, 34, 33),
-        4: (25, 25, 25, 25),
-        5: (20, 20, 20, 20, 20),
-        6: (17, 16, 17, 17, 16, 17),
-    }
+    phone = []
+    if groups:
+        expected.append(
+            [("table-head", 100, None, "Repository · Stars · Merged · Pull requests")]
+        )
+    widths = {1: (41,), 2: (13, 28), 3: (13, 13, 15)}
     for g in groups:
         repo, numbers = g["repo"], g["prs"]
         slug = layout.shelf(repo)
         url = "https://github.com/" + repo
-        first = numbers[:3]
-        expected.append(
-            [
-                (
-                    slug,
-                    49,
-                    url,
-                    f"{repo} · Merged contributions and stars. View project.",
-                ),
-                *[
-                    (f"{slug}-{n}", width, f"{url}/pull/{n}", f"{repo} #{n}")
-                    for n, width in zip(first, first_widths[len(first)], strict=True)
-                ],
+        phone.append((url, 100))
+        for i in range(0, len(numbers), 4):
+            part = numbers[i : i + 4]
+            spans = {1: (100,), 2: (25, 75), 3: (25, 25, 50), 4: (25, 25, 25, 25)}[
+                len(part)
             ]
-        )
-        for start in range(3, len(numbers), 6):
-            chunk = numbers[start : start + 6]
+            phone.extend(
+                (f"{url}/pull/{n}", width) for n, width in zip(part, spans, strict=True)
+            )
+        for i in range(0, len(numbers), 3):
+            part = numbers[i : i + 3]
+            if i:
+                label = (
+                    f"table-gap-{slug.removeprefix('table-')}-{i // 3}",
+                    59,
+                    None,
+                    "",
+                )
+            else:
+                label = (
+                    slug,
+                    59,
+                    url,
+                    f"{repo} · Stars and merged PRs. View repository.",
+                )
             expected.append(
                 [
-                    (f"{slug}-{n}", width, f"{url}/pull/{n}", f"{repo} #{n}")
-                    for n, width in zip(chunk, later_widths[len(chunk)], strict=True)
+                    label,
+                    *[
+                        (
+                            f"{slug}-{n}",
+                            width,
+                            f"{url}/pull/{n}",
+                            f"{repo} #{n}" + ("," if n != numbers[-1] else ""),
+                        )
+                        for n, width in zip(part, widths[len(part)], strict=True)
+                    ],
                 ]
             )
     actual = observed.rows[6:-1]
@@ -187,6 +222,8 @@ def inspect(page, mode, groups):
         [item[2] for item in row] for row in expected
     ]:
         raise ValueError("Stale anchor")
+    if observed.phone != phone:
+        raise ValueError("Incorrect phone rows")
     if actual != expected:
         raise ValueError("Incorrect contribution tiles")
     if observed.rows[-1] != [
@@ -242,9 +279,15 @@ def verify(root):
         if mode == "auto" and layout.page_groups(page) != groups:
             raise ValueError("Generated links failed round trip")
         trace.add(("Assembled", "Readable", "validate"))
-        if len(result.rows) != 8 + (max(0, count - 3) + 5) // 6:
+        if len(result.rows) != 8 + (count + 2) // 3:
             raise ValueError("Unexpected row count")
         for fault, value in [
+            (
+                "Incorrect phone width",
+                page.replace('width="100%"><source', 'width="9%"><source', 1)
+                if mode == "auto"
+                else page.replace('width="100%"><img', 'width="9%"><img', 1),
+            ),
             ("Stale anchor", page.replace('/pull/1"', '/pull/0"', 1)),
             ("Unfilled row", page.replace('width="25%"', 'width="20%"', 1)),
             (
@@ -298,7 +341,7 @@ def verify(root):
         json.dumps(
             {
                 "pages": len(mutation_cases) + len(additional_cases),
-                "mutations": len(mutation_cases) * 6 + 1,
+                "mutations": len(mutation_cases) * 7 + 1,
                 "transitions": sorted(trace),
                 "unreplayed": [],
             }

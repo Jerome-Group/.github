@@ -194,15 +194,18 @@ def text_view(data):
         f"**{total:,} merged** public pull requests by jerome-queck in other owners’ repositories. Stars are measured at refresh time.",
         "",
     ]
+    if data["upstream"]:
+        out.extend(
+            [
+                "| Repository | Stars | Merged | Pull requests |",
+                "| --- | ---: | ---: | --- |",
+            ]
+        )
     for row in data["upstream"]:
         repo = row["repo"]
         url = f"https://github.com/{repo}"
-        out += [
-            f"### [{repo}]({url})",
-            "",
-            f"{len(row['prs']):,} merged · {row['stars']:,} stars",
-            "",
-            " · ".join(f"[#{n}]({url}/pull/{n})" for n in row["prs"]),
-            "",
-        ]
+        links = ", ".join(f"[#{n}]({url}/pull/{n})" for n in row["prs"])
+        out.append(
+            f"| [{repo}]({url}) | {row['stars']:,} | {len(row['prs']):,} | {links} |"
+        )
     return "\n".join(out).rstrip() + "\n"
