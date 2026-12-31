@@ -1,6 +1,6 @@
 # Jerome Queck · Jerome Group
 
-Updated 31 Dec 2026, 03:55:51 UTC · 31 Dec 2026, 11:55:51 SGT
+Updated 31 Dec 2026, 11:58:08 UTC · 31 Dec 2026, 19:58:08 SGT
 
 [Website](https://jeromegroup.org/) · [LinkedIn](https://www.linkedin.com/in/jeromequeck) · [Instagram](https://www.instagram.com/jeromequeck/) · [X](https://x.com/jeromeq2004)
 
@@ -77,9 +77,9 @@ The current UTC month is partial.
 
 | Repository | Stars | Merged | Pull requests |
 | --- | ---: | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,157 | 13 | [#130275](https://github.com/openclaw/openclaw/pull/130275), [#189784](https://github.com/openclaw/openclaw/pull/189784), [#189855](https://github.com/openclaw/openclaw/pull/189855), [#189960](https://github.com/openclaw/openclaw/pull/189960), [#189993](https://github.com/openclaw/openclaw/pull/189993), [#190257](https://github.com/openclaw/openclaw/pull/190257), [#190282](https://github.com/openclaw/openclaw/pull/190282), [#190299](https://github.com/openclaw/openclaw/pull/190299), [#191609](https://github.com/openclaw/openclaw/pull/191609), [#192478](https://github.com/openclaw/openclaw/pull/192478), [#192745](https://github.com/openclaw/openclaw/pull/192745), [#196709](https://github.com/openclaw/openclaw/pull/196709), [#196719](https://github.com/openclaw/openclaw/pull/196719) |
-| [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,968 | 3 | [#14321](https://github.com/react-hook-form/react-hook-form/pull/14321), [#14325](https://github.com/react-hook-form/react-hook-form/pull/14325), [#14331](https://github.com/react-hook-form/react-hook-form/pull/14331) |
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,594 | 3 | [#20178](https://github.com/sveltejs/svelte/pull/20178), [#20180](https://github.com/sveltejs/svelte/pull/20180), [#20188](https://github.com/sveltejs/svelte/pull/20188) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,737 | 2 | [#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474), [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) |
-| [markedjs/marked](https://github.com/markedjs/marked) | 37,389 | 1 | [#4618](https://github.com/markedjs/marked/pull/4618) |
-| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,601 | 1 | [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,187 | 13 | [#130275](https://github.com/openclaw/openclaw/pull/130275), [#189784](https://github.com/openclaw/openclaw/pull/189784), [#189855](https://github.com/openclaw/openclaw/pull/189855), [#189960](https://github.com/openclaw/openclaw/pull/189960), [#189993](https://github.com/openclaw/openclaw/pull/189993), [#190257](https://github.com/openclaw/openclaw/pull/190257), [#190282](https://github.com/openclaw/openclaw/pull/190282), [#190299](https://github.com/openclaw/openclaw/pull/190299), [#191609](https://github.com/openclaw/openclaw/pull/191609), [#192478](https://github.com/openclaw/openclaw/pull/192478), [#192745](https://github.com/openclaw/openclaw/pull/192745), [#196709](https://github.com/openclaw/openclaw/pull/196709), [#196719](https://github.com/openclaw/openclaw/pull/196719) |
+| [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,970 | 3 | [#14321](https://github.com/react-hook-form/react-hook-form/pull/14321), [#14325](https://github.com/react-hook-form/react-hook-form/pull/14325), [#14331](https://github.com/react-hook-form/react-hook-form/pull/14331) |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,601 | 3 | [#20178](https://github.com/sveltejs/svelte/pull/20178), [#20180](https://github.com/sveltejs/svelte/pull/20180), [#20188](https://github.com/sveltejs/svelte/pull/20188) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,750 | 2 | [#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474), [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) |
+| [markedjs/marked](https://github.com/markedjs/marked) | 37,390 | 1 | [#4618](https://github.com/markedjs/marked/pull/4618) |
+| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,620 | 1 | [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737) |

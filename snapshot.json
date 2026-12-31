@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T03:55:51Z",
+  "as_of": "2026-12-31T11:58:08Z",
   "code_lines": 1674234,
   "languages": {
     "ANTLR Grammar": 4491,
@@ -85,7 +85,7 @@
         196719
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397157
+      "stars": 397187
     },
     {
       "prs": [
@@ -94,7 +94,7 @@
         14331
       ],
       "repo": "react-hook-form/react-hook-form",
-      "stars": 44968
+      "stars": 44970
     },
     {
       "prs": [
@@ -103,7 +103,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90594
+      "stars": 90601
     },
     {
       "prs": [
@@ -111,21 +111,21 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460737
+      "stars": 460750
     },
     {
       "prs": [
         4618
       ],
       "repo": "markedjs/marked",
-      "stars": 37389
+      "stars": 37390
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40601
+      "stars": 40620
     }
   ],
   "version": 2
