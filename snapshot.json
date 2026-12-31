@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-31T00:39:07Z",
-  "code_lines": 1670414,
+  "as_of": "2026-12-31T03:55:51Z",
+  "code_lines": 1674234,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1297,
@@ -8,49 +8,49 @@
     "C": 213,
     "C#": 1531,
     "C++": 852,
-    "CSS": 5832,
+    "CSS": 5839,
     "CSV": 5944,
     "Dockerfile": 350,
-    "Go": 2398,
-    "HTML": 10217,
+    "Go": 3633,
+    "HTML": 10224,
     "INI": 58,
-    "JSON": 551581,
+    "JSON": 551635,
     "Java": 95,
-    "JavaScript": 42913,
+    "JavaScript": 42971,
     "Jupyter Notebook": 0,
     "Lean": 124463,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 147396,
+    "Markdown": 147532,
     "OCaml": 20,
-    "Python": 467093,
+    "Python": 467261,
     "Rust": 188,
     "SQL": 5,
     "SVG": 321,
     "Swift": 39094,
-    "TLA+": 9908,
+    "TLA+": 9923,
     "TOML": 579,
     "TeX": 29581,
-    "Text": 32934,
-    "TypeScript": 173947,
+    "Text": 32936,
+    "TypeScript": 176085,
     "XML": 161,
     "YAML": 4778,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2508,
+  "merged": 2514,
   "months": {
     "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
-    "2026-12": 930
+    "2026-12": 936
   },
   "projects": {
     "Jerome-Group/academic-os": {
-      "merged": 441,
+      "merged": 444,
       "stars": 0
     },
     "Jerome-Group/formalith": {
@@ -58,7 +58,7 @@
       "stars": 0
     },
     "Jerome-Group/ntulearn": {
-      "merged": 188,
+      "merged": 190,
       "stars": 0
     },
     "jerome-queck/alperins-weight-conjecture": {
@@ -81,10 +81,11 @@
         191609,
         192478,
         192745,
-        196709
+        196709,
+        196719
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397143
+      "stars": 397157
     },
     {
       "prs": [
@@ -102,7 +103,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90589
+      "stars": 90594
     },
     {
       "prs": [
@@ -110,7 +111,7 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460733
+      "stars": 460737
     },
     {
       "prs": [
@@ -124,7 +125,7 @@
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40593
+      "stars": 40601
     }
   ],
   "version": 2
