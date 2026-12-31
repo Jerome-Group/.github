@@ -1,14 +1,14 @@
 {
   "sha256": {
-    "README.md": "2134ae123376ae8e5df96cdf469d17ac878317e9b229a173d6f6a3bbda18c28b",
+    "README.md": "6a28ea3d3d447c32b2f37a9e13211cf36ca8b50830f7b3e9055590d2e464bcc3",
     "art/academic-os-day.svg": "60b5f7f67c679bb2ae476c31fc8eb4e372663a3694592796d6f563debfa5c91f",
     "art/academic-os-night.svg": "52f07a959660dd9b45adf2b4eebc8893ed391b96bdbd97446bfea68732989720",
     "art/alperin-day.svg": "15236c198c71d598ee415abdb583d99d124d811708c7682af019794b6b45a111",
     "art/alperin-night.svg": "7c866a491c367c18a58bac7462c32875165568c40e471a508e1e8b328d38f341",
-    "art/atrium-day.svg": "16e4426e7d681b515bb98e8ad4dc1de18af14b84bb078c349a890acf5cba0bf0",
-    "art/atrium-night.svg": "fa05d81bf722c2bc6cea8c0a0c2e7fa3e84eb9d40145a95db6376fc467c5b83d",
-    "art/clock-day.svg": "7e0c97867eab263fe8fa5668d536df9dd158bc8d7f7ee843eb3aef15002f5fa7",
-    "art/clock-night.svg": "6669898d3b413f3e9e5d71d08f2dd2a993393a67e9077b97ce15e96fe6565f64",
+    "art/atrium-day.svg": "0acc9d59011532bc215145f31dc741bcd913865f32d0bcebdfa85e280cd9e925",
+    "art/atrium-night.svg": "30efd142d292176ac07ded1c8a78311cecc3d0a4035fb3c759a4443dc8b831c1",
+    "art/clock-day.svg": "574c7e47caed52f5edc4082383c470a62351c0d8d6e78a23dbc7f909b19149f0",
+    "art/clock-night.svg": "d8a668c3c338ba30275a4e7308e04e77d17af8e50840ce3f2314e2dafcfc2b0a",
     "art/formalith-day.svg": "b6db74d47af9f1c48d30a41d5f82540b03b9edcdf53790c6b77e51dd8aab15a0",
     "art/formalith-night.svg": "6d7bd8db8fb063f344670d450482f198365a2606775d896d1f8d5e814bddb0d9",
     "art/index-0be0ad180714f57c-71474-day.svg": "bb019aa4ab8f8083ee5afe1256cfbad669e4fa1a8e5cca01e91ec70fff1454b2",
@@ -49,8 +49,8 @@
     "art/index-5dcd5a46c4da9d02-192745-night.svg": "3080433646bf0d08612788433bbbede1a6da37f16d0fb88db8a078f1d10a8391",
     "art/index-5dcd5a46c4da9d02-196709-day.svg": "a6567ae6231ffd4b47a19ee17458601faa566e8939b15054215ce9234642b324",
     "art/index-5dcd5a46c4da9d02-196709-night.svg": "918f1e8c086458ecf370eee24ce5218f035df5b1f320f30157cda63db71fbbab",
-    "art/index-5dcd5a46c4da9d02-day.svg": "98bcd1e25ad8a0794f5f1d1f785b655b60358f99bc4ef215b7370260017907ad",
-    "art/index-5dcd5a46c4da9d02-night.svg": "fc7162fdf453d275b95511203fb5fb96408343c32df38fd17f85ac6e8ecc7671",
+    "art/index-5dcd5a46c4da9d02-day.svg": "027b281b773c3eddaaf0dc9292e2bc94f1932635c38d43f819d043a7ce108475",
+    "art/index-5dcd5a46c4da9d02-night.svg": "e8c216ea8b7e7caae13dda6d500c2f6b6bab12f90bcfc5cd83bb7ab123ed8288",
     "art/index-695d5ac692569ae5-14321-day.svg": "720f5a5215de4d3483898911ec50562146f230a01fdf8d83282c751c3cf8d0df",
     "art/index-695d5ac692569ae5-14321-night.svg": "e5cdc51caf96f7f60cf44a199fea04960c92d28f0adb01ddbfe1f5cf58c6588b",
     "art/index-695d5ac692569ae5-14325-day.svg": "00a1fde88090fbd1ffbec230054a17903c63ae1d8aaae7bfcfca6a0e317b7bbf",
@@ -67,8 +67,8 @@
     "art/index-eeafbaabc1c56a0e-3737-night.svg": "9b199134aca0443c8421098ec2c857d73ff2138abdd124b72d7ba83a6a30f201",
     "art/index-eeafbaabc1c56a0e-day.svg": "e2e202848c9771cd27fb062d6804e76c38781661ef0df43a5b4e00682e76f84e",
     "art/index-eeafbaabc1c56a0e-night.svg": "a360118a718ea38a7de54ef9d35dc0b66d39989eb9a5b3e761b8d77427151f89",
-    "art/languages-day.svg": "be7a708eef41aee7aedadae92952e0c6ca94c3eea0125938553debaf444597bd",
-    "art/languages-night.svg": "ba86e94c86ea9f3ab675d632d3543d44b3ff27563e56fa500fdca6bdb2411c00",
+    "art/languages-day.svg": "1a84c4bca29efab5bdce23893d95186e6b0281be2fbb7e3f12d0f81b74c1cf34",
+    "art/languages-night.svg": "9e8e44c61f9e00c29018e8b6d0fb34455789cfc48d1042db1c071a7391062a69",
     "art/nav-0-day.svg": "592f5e3c65aae473f30b36df980c1e680b3d02e7045f244e5c45ec7714d44913",
     "art/nav-0-night.svg": "53c02de5c63d8793d7dabfc084739443d8815ca1d7461000243763c592a0e750",
     "art/nav-0-selected-day.svg": "fbc742dfc7f39ed46bded586c68933997b1ca55518d39e365e3f2333da35e38a",
@@ -104,7 +104,7 @@
     "auto.md": "c2d29f808ed91f431059c202887ea0c9079b0ed24a8b655252717a907588fc46",
     "day.md": "27bc10d630559df1979d821529d21ca7cef8338f76a3767463e30e0e579c7d23",
     "night.md": "703d888bfb3899fcf2ab998ea41ffc80084e04f3df64acadafe36130f472ab22",
-    "snapshot.json": "dd16231a8932f55d359628123851dfaa9ceac5d0567d345fd6843f906ff140b1"
+    "snapshot.json": "9620cd37e913c21b66f0f65c0593b506cc464c2435a3a7b551796751dc37db69"
   },
   "version": 2
 }

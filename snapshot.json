@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30T23:50:11Z",
-  "code_lines": 1669452,
+  "as_of": "2026-12-30T23:59:11Z",
+  "code_lines": 1669455,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1297,
@@ -21,9 +21,9 @@
     "Lean": 124463,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 147365,
+    "Markdown": 147369,
     "OCaml": 20,
-    "Python": 466681,
+    "Python": 466680,
     "Rust": 188,
     "SQL": 5,
     "SVG": 321,
@@ -39,14 +39,14 @@
     "make": 83,
     "zsh": 176
   },
-  "merged": 2503,
+  "merged": 2504,
   "months": {
     "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
-    "2026-12": 925
+    "2026-12": 926
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -84,7 +84,7 @@
         196709
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397139
+      "stars": 397140
     },
     {
       "prs": [
