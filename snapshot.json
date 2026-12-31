@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-30T23:59:11Z",
-  "code_lines": 1669455,
+  "as_of": "2026-12-31T00:39:07Z",
+  "code_lines": 1670414,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1297,
@@ -8,22 +8,22 @@
     "C": 213,
     "C#": 1531,
     "C++": 852,
-    "CSS": 5831,
+    "CSS": 5832,
     "CSV": 5944,
     "Dockerfile": 350,
-    "Go": 1817,
+    "Go": 2398,
     "HTML": 10217,
     "INI": 58,
-    "JSON": 551607,
+    "JSON": 551581,
     "Java": 95,
-    "JavaScript": 42950,
+    "JavaScript": 42913,
     "Jupyter Notebook": 0,
     "Lean": 124463,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 147369,
+    "Markdown": 147396,
     "OCaml": 20,
-    "Python": 466680,
+    "Python": 467093,
     "Rust": 188,
     "SQL": 5,
     "SVG": 321,
@@ -39,14 +39,14 @@
     "make": 83,
     "zsh": 176
   },
-  "merged": 2504,
+  "merged": 2508,
   "months": {
     "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
-    "2026-12": 926
+    "2026-12": 930
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -84,7 +84,7 @@
         196709
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397140
+      "stars": 397143
     },
     {
       "prs": [
@@ -102,7 +102,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90588
+      "stars": 90589
     },
     {
       "prs": [
@@ -124,7 +124,7 @@
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40592
+      "stars": 40593
     }
   ],
   "version": 2

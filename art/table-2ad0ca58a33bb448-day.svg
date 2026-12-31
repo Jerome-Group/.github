@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="2417" height="251" viewBox="0 0 9.44000000 0.98000000" preserveAspectRatio="none">
-<title>sveltejs/svelte · 90,588 · 3</title>
+<title>sveltejs/svelte · 90,589 · 3</title>
 <defs>
 <path id="print222" d="M422 906Q497 906 552 893Q607 881 669 854L683 612H625L505 855L584 772Q545 800 507 813Q470 826 430 826Q355 826 314 798Q274 770 274 718Q274 681 294 654Q313 628 359 605Q404 582 481 555Q539 536 584 510Q629 484 660 449Q690 415 706 371Q723 326 723 270Q723 173 674 108Q624 42 540 8Q456 -25 350 -25Q278 -25 217 -14Q155 -2 102 21L68 278H124L272 14L145 93Q181 78 210 69Q240 61 268 57Q296 54 323 54Q410 54 464 87Q517 121 517 190Q517 222 503 245Q489 269 461 287Q434 306 392 323Q351 341 296 360Q223 385 175 423Q128 460 105 512Q82 564 82 631Q82 719 128 780Q175 841 252 873Q330 906 422 906Z"/>
 <path id="print225" d="M952 798 620 -10H475L102 789L-17 838V880H501V837L385 798L665 170L605 166L844 799L729 837V880H1053V837Z"/>
@@ -20,7 +20,7 @@
 <rect x="0.000000" y="0.000000" width="9.440000" height="0.980000" rx="0.000000" opacity="0.7" fill="#002c2d"/>
 <polyline points="0.49000,0.01200 9.44000,0.01200" fill="none" stroke="#e6d0a2" stroke-width="0.0180" opacity="0.42" stroke-linecap="round" stroke-linejoin="round"/>
 <g fill="#fffcf2" transform="translate(0.510000 0.616965) scale(0.0001895000 -0.0001895000)" aria-label="sveltejs/svelte"><use xlink:href="#print222" x="0" y="0"/><use xlink:href="#print225" x="733" y="0"/><use xlink:href="#print208" x="1707" y="0"/><use xlink:href="#print215" x="2612" y="0"/><use xlink:href="#print223" x="3150" y="0"/><use xlink:href="#print208" x="3849" y="0"/><use xlink:href="#print213" x="4754" y="0"/><use xlink:href="#print222" x="5265" y="0"/><use xlink:href="#print505" x="6020" y="0"/><use xlink:href="#print222" x="6637" y="0"/><use xlink:href="#print225" x="7370" y="0"/><use xlink:href="#print208" x="8344" y="0"/><use xlink:href="#print215" x="9249" y="0"/><use xlink:href="#print223" x="9787" y="0"/><use xlink:href="#print208" x="10486" y="0"/></g>
-<g fill="#ffe299" transform="translate(6.255522 0.605920) scale(0.0001610000 -0.0001610000)" aria-label="90,588"><use xlink:href="#body560" x="0" y="0"/><use xlink:href="#body551" x="1240" y="0"/><use xlink:href="#body586" x="2480" y="0"/><use xlink:href="#body556" x="3078" y="0"/><use xlink:href="#body559" x="4318" y="0"/><use xlink:href="#body559" x="5558" y="0"/></g>
+<g fill="#ffe299" transform="translate(6.255522 0.605920) scale(0.0001610000 -0.0001610000)" aria-label="90,589"><use xlink:href="#body560" x="0" y="0"/><use xlink:href="#body551" x="1240" y="0"/><use xlink:href="#body586" x="2480" y="0"/><use xlink:href="#body556" x="3078" y="0"/><use xlink:href="#body559" x="4318" y="0"/><use xlink:href="#body560" x="5558" y="0"/></g>
 <g fill="#fffcf2" transform="translate(8.328400 0.619600) scale(0.0001800000 -0.0001800000)" aria-label="3"><use xlink:href="#bold554" x="0" y="0"/></g>
 </g>
 </svg>
