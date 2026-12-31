@@ -75,38 +75,11 @@ The current UTC month is partial.
 
 **22 merged** public pull requests by jerome-queck in other owners’ repositories. Stars are measured at refresh time.
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw)
-
-12 merged · 397,140 stars
-
-[#130275](https://github.com/openclaw/openclaw/pull/130275) · [#189784](https://github.com/openclaw/openclaw/pull/189784) · [#189855](https://github.com/openclaw/openclaw/pull/189855) · [#189960](https://github.com/openclaw/openclaw/pull/189960) · [#189993](https://github.com/openclaw/openclaw/pull/189993) · [#190257](https://github.com/openclaw/openclaw/pull/190257) · [#190282](https://github.com/openclaw/openclaw/pull/190282) · [#190299](https://github.com/openclaw/openclaw/pull/190299) · [#191609](https://github.com/openclaw/openclaw/pull/191609) · [#192478](https://github.com/openclaw/openclaw/pull/192478) · [#192745](https://github.com/openclaw/openclaw/pull/192745) · [#196709](https://github.com/openclaw/openclaw/pull/196709)
-
-### [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form)
-
-3 merged · 44,968 stars
-
-[#14321](https://github.com/react-hook-form/react-hook-form/pull/14321) · [#14325](https://github.com/react-hook-form/react-hook-form/pull/14325) · [#14331](https://github.com/react-hook-form/react-hook-form/pull/14331)
-
-### [sveltejs/svelte](https://github.com/sveltejs/svelte)
-
-3 merged · 90,588 stars
-
-[#20178](https://github.com/sveltejs/svelte/pull/20178) · [#20180](https://github.com/sveltejs/svelte/pull/20180) · [#20188](https://github.com/sveltejs/svelte/pull/20188)
-
-### [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
-
-2 merged · 460,733 stars
-
-[#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474) · [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484)
-
-### [markedjs/marked](https://github.com/markedjs/marked)
-
-1 merged · 37,389 stars
-
-[#4618](https://github.com/markedjs/marked/pull/4618)
-
-### [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils)
-
-1 merged · 40,592 stars
-
-[#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737)
+| Repository | Stars | Merged | Pull requests |
+| --- | ---: | ---: | --- |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,140 | 12 | [#130275](https://github.com/openclaw/openclaw/pull/130275), [#189784](https://github.com/openclaw/openclaw/pull/189784), [#189855](https://github.com/openclaw/openclaw/pull/189855), [#189960](https://github.com/openclaw/openclaw/pull/189960), [#189993](https://github.com/openclaw/openclaw/pull/189993), [#190257](https://github.com/openclaw/openclaw/pull/190257), [#190282](https://github.com/openclaw/openclaw/pull/190282), [#190299](https://github.com/openclaw/openclaw/pull/190299), [#191609](https://github.com/openclaw/openclaw/pull/191609), [#192478](https://github.com/openclaw/openclaw/pull/192478), [#192745](https://github.com/openclaw/openclaw/pull/192745), [#196709](https://github.com/openclaw/openclaw/pull/196709) |
+| [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,968 | 3 | [#14321](https://github.com/react-hook-form/react-hook-form/pull/14321), [#14325](https://github.com/react-hook-form/react-hook-form/pull/14325), [#14331](https://github.com/react-hook-form/react-hook-form/pull/14331) |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,588 | 3 | [#20178](https://github.com/sveltejs/svelte/pull/20178), [#20180](https://github.com/sveltejs/svelte/pull/20180), [#20188](https://github.com/sveltejs/svelte/pull/20188) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,733 | 2 | [#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474), [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) |
+| [markedjs/marked](https://github.com/markedjs/marked) | 37,389 | 1 | [#4618](https://github.com/markedjs/marked/pull/4618) |
+| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,592 | 1 | [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737) |
