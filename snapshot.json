@@ -1,52 +1,52 @@
 {
-  "as_of": "2026-12-31T11:58:08Z",
-  "code_lines": 1674234,
+  "as_of": "2027-01-01T00:59:41Z",
+  "code_lines": 1748910,
   "languages": {
     "ANTLR Grammar": 4491,
-    "Bourne Again Shell": 1297,
-    "Bourne Shell": 7469,
+    "Bourne Again Shell": 1377,
+    "Bourne Shell": 7471,
     "C": 213,
     "C#": 1531,
     "C++": 852,
-    "CSS": 5839,
+    "CSS": 8956,
     "CSV": 5944,
     "Dockerfile": 350,
     "Go": 3633,
-    "HTML": 10224,
+    "HTML": 10948,
     "INI": 58,
-    "JSON": 551635,
+    "JSON": 558301,
     "Java": 95,
-    "JavaScript": 42971,
+    "JavaScript": 46025,
     "Jupyter Notebook": 0,
-    "Lean": 124463,
+    "Lean": 139466,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 147532,
+    "Markdown": 150195,
     "OCaml": 20,
-    "Python": 467261,
+    "Python": 491934,
     "Rust": 188,
     "SQL": 5,
-    "SVG": 321,
-    "Swift": 39094,
-    "TLA+": 9923,
+    "SVG": 301,
+    "Swift": 57663,
+    "TLA+": 9983,
     "TOML": 579,
-    "TeX": 29581,
+    "TeX": 29649,
     "Text": 32936,
     "TypeScript": 176085,
-    "XML": 161,
+    "XML": 178,
     "YAML": 4778,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2514,
+  "merged": 2627,
   "months": {
-    "2026-07": 89,
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
-    "2026-12": 936
+    "2026-12": 1040,
+    "2027-01": 9
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -54,7 +54,7 @@
       "stars": 0
     },
     "Jerome-Group/formalith": {
-      "merged": 14,
+      "merged": 73,
       "stars": 0
     },
     "Jerome-Group/ntulearn": {
@@ -62,7 +62,7 @@
       "stars": 0
     },
     "jerome-queck/alperins-weight-conjecture": {
-      "merged": 5,
+      "merged": 6,
       "stars": 0
     }
   },
@@ -85,7 +85,7 @@
         196719
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397187
+      "stars": 397213
     },
     {
       "prs": [
@@ -103,7 +103,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90601
+      "stars": 90653
     },
     {
       "prs": [
@@ -111,21 +111,28 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460750
+      "stars": 460762
     },
     {
       "prs": [
         4618
       ],
       "repo": "markedjs/marked",
-      "stars": 37390
+      "stars": 37393
+    },
+    {
+      "prs": [
+        9008
+      ],
+      "repo": "recharts/recharts",
+      "stars": 28001
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40620
+      "stars": 40643
     }
   ],
   "version": 2
