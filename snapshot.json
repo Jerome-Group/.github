@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01T00:59:41Z",
-  "code_lines": 1748910,
+  "as_of": "2027-01-01T07:54:19Z",
+  "code_lines": 1755447,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1377,
@@ -8,26 +8,26 @@
     "C": 213,
     "C#": 1531,
     "C++": 852,
-    "CSS": 8956,
+    "CSS": 9159,
     "CSV": 5944,
     "Dockerfile": 350,
     "Go": 3633,
-    "HTML": 10948,
+    "HTML": 11072,
     "INI": 58,
-    "JSON": 558301,
+    "JSON": 558463,
     "Java": 95,
-    "JavaScript": 46025,
+    "JavaScript": 46096,
     "Jupyter Notebook": 0,
-    "Lean": 139466,
+    "Lean": 139744,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 150195,
+    "Markdown": 150290,
     "OCaml": 20,
-    "Python": 491934,
+    "Python": 492032,
     "Rust": 188,
     "SQL": 5,
     "SVG": 301,
-    "Swift": 57663,
+    "Swift": 63169,
     "TLA+": 9983,
     "TOML": 579,
     "TeX": 29649,
@@ -39,14 +39,14 @@
     "make": 83,
     "zsh": 176
   },
-  "merged": 2627,
+  "merged": 2664,
   "months": {
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
     "2026-12": 1040,
-    "2027-01": 9
+    "2027-01": 46
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -54,7 +54,7 @@
       "stars": 0
     },
     "Jerome-Group/formalith": {
-      "merged": 73,
+      "merged": 109,
       "stars": 0
     },
     "Jerome-Group/ntulearn": {
@@ -85,7 +85,7 @@
         196719
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397213
+      "stars": 397223
     },
     {
       "prs": [
@@ -94,7 +94,7 @@
         14331
       ],
       "repo": "react-hook-form/react-hook-form",
-      "stars": 44970
+      "stars": 44973
     },
     {
       "prs": [
@@ -103,7 +103,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90653
+      "stars": 90663
     },
     {
       "prs": [
@@ -111,7 +111,7 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460762
+      "stars": 460772
     },
     {
       "prs": [
@@ -122,17 +122,24 @@
     },
     {
       "prs": [
+        70164
+      ],
+      "repo": "pingdotgg/t3code",
+      "stars": 119771
+    },
+    {
+      "prs": [
         9008
       ],
       "repo": "recharts/recharts",
-      "stars": 28001
+      "stars": 28000
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40643
+      "stars": 40654
     }
   ],
   "version": 2
