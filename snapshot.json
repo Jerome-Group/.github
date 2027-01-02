@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-02T02:52:03Z",
-  "code_lines": 1769701,
+  "as_of": "2027-01-02T09:57:57Z",
+  "code_lines": 1774789,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1377,
@@ -14,39 +14,39 @@
     "Go": 3633,
     "HTML": 11072,
     "INI": 58,
-    "JSON": 560230,
+    "JSON": 560534,
     "Java": 95,
-    "JavaScript": 46192,
+    "JavaScript": 46292,
     "Jupyter Notebook": 0,
     "Lean": 139744,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 152047,
+    "Markdown": 152407,
     "OCaml": 20,
-    "Python": 498109,
+    "Python": 501922,
     "Rust": 188,
     "SQL": 5,
     "SVG": 301,
     "Swift": 63188,
-    "TLA+": 10181,
+    "TLA+": 10690,
     "TOML": 608,
     "TeX": 29649,
     "Text": 32936,
     "TypeScript": 180331,
     "XML": 178,
-    "YAML": 4778,
+    "YAML": 4780,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2693,
+  "merged": 2743,
   "months": {
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
     "2026-12": 1040,
-    "2027-01": 75
+    "2027-01": 125
   },
   "projects": {
     "Jerome-Group/academic-os": {
@@ -86,7 +86,7 @@
         237872
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397272
+      "stars": 397285
     },
     {
       "prs": [
@@ -95,7 +95,7 @@
         14331
       ],
       "repo": "react-hook-form/react-hook-form",
-      "stars": 44977
+      "stars": 44978
     },
     {
       "prs": [
@@ -104,7 +104,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90683
+      "stars": 90686
     },
     {
       "prs": [
@@ -112,7 +112,7 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460802
+      "stars": 460826
     },
     {
       "prs": [
@@ -126,7 +126,7 @@
         70164
       ],
       "repo": "pingdotgg/t3code",
-      "stars": 120620
+      "stars": 120877
     },
     {
       "prs": [
@@ -140,14 +140,14 @@
         9008
       ],
       "repo": "recharts/recharts",
-      "stars": 28001
+      "stars": 28000
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40714
+      "stars": 40722
     }
   ],
   "version": 2
