@@ -1,19 +1,19 @@
 # Jerome Queck · Jerome Group
 
-Updated 01 Jan 2027, 22:25:42 UTC · 02 Jan 2027, 06:25:42 SGT
+Updated 02 Jan 2027, 02:52:03 UTC · 02 Jan 2027, 10:52:03 SGT
 
 [Website](https://jeromegroup.org/) · [LinkedIn](https://www.linkedin.com/in/jeromequeck) · [Instagram](https://www.instagram.com/jeromequeck/) · [X](https://x.com/jeromeq2004)
 
 ## Projects
 
-- [Academic OS](https://github.com/Jerome-Group/academic-os) · Coursework, research and deadlines in one place. 447 merged PRs · 0 stars
+- [Academic OS](https://github.com/Jerome-Group/academic-os) · Coursework, research and deadlines in one place. 450 merged PRs · 0 stars
 - [Formalith](https://github.com/Jerome-Group/formalith) · Read papers, test ideas and write proofs on Mac. 109 merged PRs · 0 stars
 - [NTULearn](https://github.com/Jerome-Group/ntulearn) · Sync course files, recordings and transcripts. 190 merged PRs · 0 stars
 - [Alperin’s weight conjecture](https://github.com/jerome-queck/alperins-weight-conjecture) · A proof in Lean 4 for finite groups. 6 merged PRs · 0 stars
 
 ## Pull requests
 
-**2,682 merged** across 31 public and private repositories owned by jerome-queck and Jerome-Group. Includes all authors. Excludes forks and work in other owners’ repositories.
+**2,693 merged** across 31 public and private repositories owned by jerome-queck and Jerome-Group. Includes all authors. Excludes forks and work in other owners’ repositories.
 
 ### Merge clock
 
@@ -26,25 +26,25 @@ The current UTC month is partial.
 | 2026-10 | 473 |
 | 2026-11 | 279 |
 | 2026-12 | 1,040 |
-| 2027-01 | 64 |
+| 2027-01 | 75 |
 
 ## Languages
 
-**1,765,796 code lines** on the same repositories’ default branches. Counts use cloc 2.10. They include classified markup, data and configuration, exclude comments and blank lines, skip known generated and dependency directories, and count duplicates. All authors are included.
+**1,769,701 code lines** on the same repositories’ default branches. Counts use cloc 2.10. They include classified markup, data and configuration, exclude comments and blank lines, skip known generated and dependency directories, and count duplicates. All authors are included.
 
 | Language | Code lines |
 | --- | ---: |
-| JSON | 559,882 |
-| Python | 495,754 |
-| TypeScript | 179,460 |
-| Markdown | 151,917 |
+| JSON | 560,230 |
+| Python | 498,109 |
+| TypeScript | 180,331 |
+| Markdown | 152,047 |
 | Lean | 139,744 |
-| Swift | 63,169 |
-| JavaScript | 46,162 |
+| Swift | 63,188 |
+| JavaScript | 46,192 |
 | Text | 32,936 |
 | TeX | 29,649 |
 | HTML | 11,072 |
-| TLA+ | 10,029 |
+| TLA+ | 10,181 |
 | CSS | 9,222 |
 | Bourne Shell | 7,473 |
 | CSV | 5,944 |
@@ -73,15 +73,16 @@ The current UTC month is partial.
 
 ## Open-source contributions
 
-**25 merged** public pull requests by jerome-queck in other owners’ repositories. Stars are measured at refresh time.
+**27 merged** public pull requests by jerome-queck in other owners’ repositories. Stars are measured at refresh time.
 
 | Repository | Stars | Merged | Pull requests |
 | --- | ---: | ---: | --- |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,253 | 13 | [#130275](https://github.com/openclaw/openclaw/pull/130275), [#189784](https://github.com/openclaw/openclaw/pull/189784), [#189855](https://github.com/openclaw/openclaw/pull/189855), [#189960](https://github.com/openclaw/openclaw/pull/189960), [#189993](https://github.com/openclaw/openclaw/pull/189993), [#190257](https://github.com/openclaw/openclaw/pull/190257), [#190282](https://github.com/openclaw/openclaw/pull/190282), [#190299](https://github.com/openclaw/openclaw/pull/190299), [#191609](https://github.com/openclaw/openclaw/pull/191609), [#192478](https://github.com/openclaw/openclaw/pull/192478), [#192745](https://github.com/openclaw/openclaw/pull/192745), [#196709](https://github.com/openclaw/openclaw/pull/196709), [#196719](https://github.com/openclaw/openclaw/pull/196719) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 397,272 | 14 | [#130275](https://github.com/openclaw/openclaw/pull/130275), [#189784](https://github.com/openclaw/openclaw/pull/189784), [#189855](https://github.com/openclaw/openclaw/pull/189855), [#189960](https://github.com/openclaw/openclaw/pull/189960), [#189993](https://github.com/openclaw/openclaw/pull/189993), [#190257](https://github.com/openclaw/openclaw/pull/190257), [#190282](https://github.com/openclaw/openclaw/pull/190282), [#190299](https://github.com/openclaw/openclaw/pull/190299), [#191609](https://github.com/openclaw/openclaw/pull/191609), [#192478](https://github.com/openclaw/openclaw/pull/192478), [#192745](https://github.com/openclaw/openclaw/pull/192745), [#196709](https://github.com/openclaw/openclaw/pull/196709), [#196719](https://github.com/openclaw/openclaw/pull/196719), [#237872](https://github.com/openclaw/openclaw/pull/237872) |
 | [react-hook-form/react-hook-form](https://github.com/react-hook-form/react-hook-form) | 44,977 | 3 | [#14321](https://github.com/react-hook-form/react-hook-form/pull/14321), [#14325](https://github.com/react-hook-form/react-hook-form/pull/14325), [#14331](https://github.com/react-hook-form/react-hook-form/pull/14331) |
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,679 | 3 | [#20178](https://github.com/sveltejs/svelte/pull/20178), [#20180](https://github.com/sveltejs/svelte/pull/20180), [#20188](https://github.com/sveltejs/svelte/pull/20188) |
-| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,796 | 2 | [#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474), [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) |
-| [markedjs/marked](https://github.com/markedjs/marked) | 37,395 | 1 | [#4618](https://github.com/markedjs/marked/pull/4618) |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 120,447 | 1 | [#70164](https://github.com/pingdotgg/t3code/pull/70164) |
-| [recharts/recharts](https://github.com/recharts/recharts) | 28,002 | 1 | [#9008](https://github.com/recharts/recharts/pull/9008) |
-| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,702 | 1 | [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737) |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | 90,683 | 3 | [#20178](https://github.com/sveltejs/svelte/pull/20178), [#20180](https://github.com/sveltejs/svelte/pull/20180), [#20188](https://github.com/sveltejs/svelte/pull/20188) |
+| [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) | 460,802 | 2 | [#71474](https://github.com/freeCodeCamp/freeCodeCamp/pull/71474), [#71484](https://github.com/freeCodeCamp/freeCodeCamp/pull/71484) |
+| [markedjs/marked](https://github.com/markedjs/marked) | 37,394 | 1 | [#4618](https://github.com/markedjs/marked/pull/4618) |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | 120,620 | 1 | [#70164](https://github.com/pingdotgg/t3code/pull/70164) |
+| [py-pdf/fpdf2](https://github.com/py-pdf/fpdf2) | 1,563 | 1 | [#2533](https://github.com/py-pdf/fpdf2/pull/2533) |
+| [recharts/recharts](https://github.com/recharts/recharts) | 28,001 | 1 | [#9008](https://github.com/recharts/recharts/pull/9008) |
+| [vorssaint/vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) | 40,714 | 1 | [#3737](https://github.com/vorssaint/vorssaint-utils/pull/3737) |

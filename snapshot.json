@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01T22:25:42Z",
-  "code_lines": 1765796,
+  "as_of": "2027-01-02T02:52:03Z",
+  "code_lines": 1769701,
   "languages": {
     "ANTLR Grammar": 4491,
     "Bourne Again Shell": 1377,
@@ -14,43 +14,43 @@
     "Go": 3633,
     "HTML": 11072,
     "INI": 58,
-    "JSON": 559882,
+    "JSON": 560230,
     "Java": 95,
-    "JavaScript": 46162,
+    "JavaScript": 46192,
     "Jupyter Notebook": 0,
     "Lean": 139744,
     "Lua": 3729,
     "MSBuild script": 43,
-    "Markdown": 151917,
+    "Markdown": 152047,
     "OCaml": 20,
-    "Python": 495754,
+    "Python": 498109,
     "Rust": 188,
     "SQL": 5,
     "SVG": 301,
-    "Swift": 63169,
-    "TLA+": 10029,
+    "Swift": 63188,
+    "TLA+": 10181,
     "TOML": 608,
     "TeX": 29649,
     "Text": 32936,
-    "TypeScript": 179460,
+    "TypeScript": 180331,
     "XML": 178,
     "YAML": 4778,
     "diff": 674,
     "make": 83,
     "zsh": 176
   },
-  "merged": 2682,
+  "merged": 2693,
   "months": {
     "2026-08": 396,
     "2026-09": 341,
     "2026-10": 473,
     "2026-11": 279,
     "2026-12": 1040,
-    "2027-01": 64
+    "2027-01": 75
   },
   "projects": {
     "Jerome-Group/academic-os": {
-      "merged": 447,
+      "merged": 450,
       "stars": 0
     },
     "Jerome-Group/formalith": {
@@ -82,10 +82,11 @@
         192478,
         192745,
         196709,
-        196719
+        196719,
+        237872
       ],
       "repo": "openclaw/openclaw",
-      "stars": 397253
+      "stars": 397272
     },
     {
       "prs": [
@@ -103,7 +104,7 @@
         20188
       ],
       "repo": "sveltejs/svelte",
-      "stars": 90679
+      "stars": 90683
     },
     {
       "prs": [
@@ -111,35 +112,42 @@
         71484
       ],
       "repo": "freeCodeCamp/freeCodeCamp",
-      "stars": 460796
+      "stars": 460802
     },
     {
       "prs": [
         4618
       ],
       "repo": "markedjs/marked",
-      "stars": 37395
+      "stars": 37394
     },
     {
       "prs": [
         70164
       ],
       "repo": "pingdotgg/t3code",
-      "stars": 120447
+      "stars": 120620
+    },
+    {
+      "prs": [
+        2533
+      ],
+      "repo": "py-pdf/fpdf2",
+      "stars": 1563
     },
     {
       "prs": [
         9008
       ],
       "repo": "recharts/recharts",
-      "stars": 28002
+      "stars": 28001
     },
     {
       "prs": [
         3737
       ],
       "repo": "vorssaint/vorssaint-utils",
-      "stars": 40702
+      "stars": 40714
     }
   ],
   "version": 2
